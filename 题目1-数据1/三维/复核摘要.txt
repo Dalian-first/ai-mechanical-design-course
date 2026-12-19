@@ -1,0 +1,12 @@
+STEP reimport: T1_open.step 123 solids, invalid 0. T1_closed.step 158 solids, invalid 0.
+Closed bounding dimensions, mm: 523 x 474 x 360.
+CadQuery 2.6.1 nominal-position group interference > 0.001 mm^3: 0.
+SolidWorks 2024 SP5.0. Fresh reopen, read-only, fully resolved validation:
+start ['resolvedoc']
+SW 32.5.0 True Count 0
+reopen T1_open.SLDASM 0 0
+resolve True remaining lightweight 0
+components_checked 123 paths 42 resolved 123 missing [] mismatch [] states {2}
+reopen T1_closed.SLDASM 0 0
+resolve True remaining lightweight 0
+components_checked 158 paths 48 resolved 158 missing [] mismatch [] states {2}

@@ -1,0 +1,52 @@
+{
+  "T11A": {
+    "pages": 406,
+    "nonempty": 406,
+    "characters": 291792
+  },
+  "T11B": {
+    "pages": 44,
+    "nonempty": 44,
+    "characters": 30249
+  },
+  "T10": {
+    "pages": 454,
+    "nonempty": 443,
+    "characters": 316843
+  },
+  "H1": {
+    "pages": 1666,
+    "nonempty": 1665,
+    "characters": 1339224
+  },
+  "H2": {
+    "pages": 1753,
+    "nonempty": 1751,
+    "characters": 1719799
+  },
+  "H3": {
+    "pages": 1633,
+    "nonempty": 1630,
+    "characters": 1356316
+  },
+  "H4": {
+    "pages": 1797,
+    "nonempty": 1795,
+    "characters": 1304975
+  },
+  "H5": {
+    "pages": 1246,
+    "nonempty": 1241,
+    "characters": 1331671
+  },
+  "H6": {
+    "pages": 1394,
+    "nonempty": 1386,
+    "characters": 1579140
+  },
+  "H7": {
+    "pages": 924,
+    "nonempty": 910,
+    "characters": 1244632
+  }
+}

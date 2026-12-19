@@ -1,0 +1,4 @@
+interface:
+  display_name: "机械设计师"
+  short_description: "结合本地教材与手册，拆解课程任务书、计算选型并复核图纸与说明书"
+  default_prompt: "请用 $mechanical-designer 阅读我的机械设计任务书，先梳理已知数据、待确认项和设计步骤。"

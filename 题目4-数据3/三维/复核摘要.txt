@@ -1,0 +1,35 @@
+CadQuery 2.6.1. STEP re-import, units mm.
+Volume threshold 0.001 mm^3
+   4.2s Group count 60
+  21.4s Overlaps 0
+open solids 107 invalid [] unique shapes 38 size 440.0 604.0 268.447 extent -160.0 -120.0 -175.0 280.0 484.0 93.447
+closed solids 126 invalid [] unique shapes 44 size 440.0 604.0 350.0 extent -160.0 -120.0 -175.0 280.0 484.0 175.0
+pair 1-2, pitch 0/4, common volume 0.000000 mm3
+pair 1-2, pitch 1/4, common volume 0.000000 mm3
+pair 1-2, pitch 2/4, common volume 0.000000 mm3
+pair 1-2, pitch 3/4, common volume 0.000000 mm3
+pair 3-4, pitch 0/4, common volume 0.000000 mm3
+pair 3-4, pitch 1/4, common volume 0.000000 mm3
+pair 3-4, pitch 2/4, common volume 0.000000 mm3
+pair 3-4, pitch 3/4, common volume 0.000000 mm3
+SolidWorks 2024 SP5.0. The first reopen is for viewport export. The second reopen fully resolves each component.
+SW 32.5.0 True Count 0
+assembly_saved True 0 0
+assembly_saved True 0 0
+assembly_saved True 0 0
+assembly_saved True 0 0
+SW 32.5.0 True Count 0
+reopen T4D3_open.SLDASM 0 0
+count 107 lightweight_or_unloaded 107 fixed 107
+capture SW_mesh.bmp True
+capture SW_open.bmp True
+reopen T4D3_closed.SLDASM 0 0
+count 126 lightweight_or_unloaded 126 fixed 126
+capture SW_closed.bmp True
+SW 32.5.0 True Count 0
+reopen T4D3_open.SLDASM 0 0
+resolve True remaining lightweight 0
+components_checked 107 paths 38 resolved 107 missing [] mismatch [] states {2}
+reopen T4D3_closed.SLDASM 0 0
+resolve True remaining lightweight 0
+components_checked 126 paths 44 resolved 126 missing [] mismatch [] states {2}

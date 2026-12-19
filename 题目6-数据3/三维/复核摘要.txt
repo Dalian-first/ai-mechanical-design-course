@@ -1,0 +1,81 @@
+题目 6 数据 3  |  链式运输机用圆锥－圆柱齿轮减速器
+
+一、名义装配及齿圈抽检
+
+使用 CadQuery 2.6.1，单位 mm，相交体积判定阈值 0.001 mm³。
+reducer.py --verify 按 91 个几何部件组检验标称装配。
+
+2.7s Gear surfaces completed
+   4.1s Gear shafts completed
+   6.7s Casting completed
+   7.2s Group count 91
+   8.6s T6D3_open.step 11985420
+  10.5s T6D3_closed.step 14110690
+  26.2s Overlaps 0
+
+check_mesh.py 按理想传动比转动，每级取一个齿距内的 8 个相位。
+1-2 为直齿锥齿轮副，3-4 为斜齿圆柱齿轮副。
+
+pair 1-2, pitch 0/8, common volume 0.000000 mm³
+pair 1-2, pitch 1/8, common volume 0.000000 mm³
+pair 1-2, pitch 2/8, common volume 0.000000 mm³
+pair 1-2, pitch 3/8, common volume 0.000000 mm³
+pair 1-2, pitch 4/8, common volume 0.000000 mm³
+pair 1-2, pitch 5/8, common volume 0.000000 mm³
+pair 1-2, pitch 6/8, common volume 0.000000 mm³
+pair 1-2, pitch 7/8, common volume 0.000000 mm³
+pair 3-4, pitch 0/8, common volume 0.000000 mm³
+pair 3-4, pitch 1/8, common volume 0.000000 mm³
+pair 3-4, pitch 2/8, common volume 0.000000 mm³
+pair 3-4, pitch 3/8, common volume 0.000000 mm³
+pair 3-4, pitch 4/8, common volume 0.000000 mm³
+pair 3-4, pitch 5/8, common volume 0.000000 mm³
+pair 3-4, pitch 6/8, common volume 0.000000 mm³
+pair 3-4, pitch 7/8, common volume 0.000000 mm³
+
+二、STEP 导入有效性及单件定位
+
+check_components.py 重读总装 STEP 与 49 个单件，按组件位置表复算重心、体积及外廓。
+坐标按总装 STEP 的 x、y、z 顺序排列。
+
+Valid unique parts 49
+closed solids 157 invalid [] size 647.0 497.0 360.0 extent -337.0 -211.0 -175.0 310.0 286.0 185.0
+Matches 157 max centre error mm: 4.869e-08 max relative volume error: 3.408e-12
+open solids 122 invalid [] size 647.0 497.0 284.154 extent -337.0 -211.0 -175.0 310.0 286.0 109.154
+Matches 122 max centre error mm: 4.869e-08 max relative volume error: 2.719e-12
+
+三、闭盖总装逐实体干涉与局部间隙
+
+check_clearance.py 将轴承拆分到套圈与钢球，复核不同实体。
+12246 对实体经包围盒筛选，506 对需进一步计算相交体积。
+下列距离为标称位置的几何最短距离，未计入公差、变形和温升。
+
+T6D3_closed.step solids 157 pairs 12246 candidates 506 overlaps 0
+Gear_Z51_bevel ↔ S3_output = 4.103564 mm
+Gear_Z51_bevel ↔ Oil_slinger_3_2 = 5.000000 mm
+Gear_Z51_bevel ↔ Lower_housing = 11.000000 mm
+Gear_Z69_RH ↔ Lower_housing = 14.000000 mm
+Endcap_1_0 ↔ Endcap_2_0 = 3.000000 mm
+Endcap_1_1 ↔ Endcap_2_1 = 3.000000 mm
+S1_bevel_Z19 ↔ Spacer_2 = 47.562261 mm
+S1_bevel_Z19 ↔ S2_Z22_LH = 47.401988 mm
+
+四、SolidWorks 2024 SP5.0 装配复核
+
+49 个单件分别另存为 SLDPRT，按组件位置表插入两套 SLDASM，保存并关闭。
+以完全解析、只读模式重新打开并逐项检查，开盖引用 43 个不同零件，闭盖引用 49 个。
+开盖和闭盖的组件数分别为 122、157，没有缺失路径或引用目录不一致。
+全部组件固定，未施加运动配合。原始视图见 SW_open.png、SW_mesh.png、SW_closed.png 和 SW_detail.png。
+
+assembly_saved True 0 0
+assembly_saved True 0 0
+assembly_saved True 0 0
+assembly_saved True 0 0
+reopen T6D3_open.SLDASM 0 0
+resolve True remaining lightweight 0
+components_checked 122 paths 43 resolved 122 missing [] mismatch [] states {2}
+reopen T6D3_closed.SLDASM 0 0
+resolve True remaining lightweight 0
+components_checked 157 paths 49 resolved 157 missing [] mismatch [] states {2}
+count 122 lightweight_or_unloaded 0 fixed 122
+count 157 lightweight_or_unloaded 0 fixed 157

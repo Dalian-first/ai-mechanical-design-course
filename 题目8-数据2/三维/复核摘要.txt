@@ -1,0 +1,44 @@
+CadQuery 2.6.1. Unit mm; interference threshold 0.001 mm3.
+   6.5s Group count 92
+  26.3s Overlaps 0
+pair 1-2, pitch 0/4, common volume 0.000000 mm3
+pair 1-2, pitch 1/4, common volume 0.000000 mm3
+pair 1-2, pitch 2/4, common volume 0.000000 mm3
+pair 1-2, pitch 3/4, common volume 0.000000 mm3
+pair 3-4, pitch 0/4, common volume 0.000000 mm3
+pair 3-4, pitch 1/4, common volume 0.000000 mm3
+pair 3-4, pitch 2/4, common volume 0.000000 mm3
+pair 3-4, pitch 3/4, common volume 0.000000 mm3
+
+STEP assembly re-import and comparison with individual STEP solids via components.json.
+Valid unique parts 47
+closed solids 158 invalid [] size 523.0 402.0 360.0 extent -95.0 -38.0 -175.0 428.0 364.0 185.0
+Matches 158 max centre error mm: 4.87e-08 max relative volume error: 5.026e-13
+open solids 123 invalid [] size 523.0 402.0 284.154 extent -95.0 -38.0 -175.0 428.0 364.0 109.154
+Matches 123 max centre error mm: 4.87e-08 max relative volume error: 3.1e-13
+
+SolidWorks 2024. Part imports saved successfully: 47 of 47.
+SW 32.5.0 True Count 0
+assembly 123
+assembled 123
+assembly_saved True 0 0
+assembly_saved True 0 0
+assembly 158
+assembled 158
+assembly_saved True 0 0
+assembly_saved True 0 0
+SW 32.5.0 True Count 0
+reopen T8D2_open.SLDASM 0 0
+count 123 lightweight_or_unloaded 123 fixed 123
+capture SW_mesh.bmp True
+capture SW_open.bmp True
+reopen T8D2_closed.SLDASM 0 0
+count 158 lightweight_or_unloaded 158 fixed 158
+capture SW_closed.bmp True
+SW 32.5.0 True Count 0
+reopen T8D2_open.SLDASM 0 0
+resolve True remaining lightweight 0
+components_checked 123 paths 41 resolved 123 missing [] mismatch [] states {2}
+reopen T8D2_closed.SLDASM 0 0
+resolve True remaining lightweight 0
+components_checked 158 paths 47 resolved 158 missing [] mismatch [] states {2}

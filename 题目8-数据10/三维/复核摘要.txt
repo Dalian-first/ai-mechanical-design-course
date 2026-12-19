@@ -1,0 +1,70 @@
+题目 8 数据 10  |  减速器几何与组件复核
+
+一、同规格箱内几何的既有验证记录
+与已验证几何逐个核对，两份总装和 47 个单件 STEP 除代号外内容一致。外部开式级和卷筒均不计入此项。
+CadQuery 2.6.1. Unit mm; interference threshold 0.001 mm3.
+   6.5s Group count 92
+  26.3s Overlaps 0
+pair 1-2, pitch 0/4, common volume 0.000000 mm3
+pair 1-2, pitch 1/4, common volume 0.000000 mm3
+pair 1-2, pitch 2/4, common volume 0.000000 mm3
+pair 1-2, pitch 3/4, common volume 0.000000 mm3
+pair 3-4, pitch 0/4, common volume 0.000000 mm3
+pair 3-4, pitch 1/4, common volume 0.000000 mm3
+pair 3-4, pitch 2/4, common volume 0.000000 mm3
+pair 3-4, pitch 3/4, common volume 0.000000 mm3
+
+STEP assembly re-import and comparison with individual STEP solids via components.json.
+Valid unique parts 47
+closed solids 158 invalid [] size 523.0 402.0 360.0 extent -95.0 -38.0 -175.0 428.0 364.0 185.0
+Matches 158 max centre error mm: 4.87e-08 max relative volume error: 5.026e-13
+open solids 123 invalid [] size 523.0 402.0 284.154 extent -95.0 -38.0 -175.0 428.0 364.0 109.154
+Matches 123 max centre error mm: 4.87e-08 max relative volume error: 3.1e-13
+
+
+二、第 10 组原生装配生成和重新加载实测
+SW 32.5.0 True Count 0
+interconnect True
+assembly 123
+interface 0
+assembled 123
+assembly_saved True 0 0
+assembly_saved True 0 0
+assembly 158
+interface 0
+assembled 158
+assembly_saved True 0 0
+assembly_saved True 0 0
+SW 32.5.0 True Count 0
+reopen T8D10_open.SLDASM 0 0
+resolve True remaining lightweight 0
+components_checked 123 paths 41 resolved 123 missing [] mismatch [] states {2}
+reopen T8D10_closed.SLDASM 0 0
+resolve True remaining lightweight 0
+components_checked 158 paths 47 resolved 158 missing [] mismatch [] states {2}
+
+三、完全还原后的实际视图导出
+SW 32.5.0 True Count 0
+reopen T8D10_open.SLDASM 0 0
+count 123 lightweight_or_unloaded 0 fixed 123
+capture SW_mesh1.bmp True
+capture SW_mesh2.bmp True
+capture SW_mesh3.bmp True
+capture SW_mesh4.bmp True
+capture SW_mesh5.bmp True
+capture SW_mesh6.bmp True
+capture SW_open1.bmp True
+capture SW_open2.bmp True
+capture SW_open3.bmp True
+capture SW_open4.bmp True
+capture SW_open5.bmp True
+capture SW_open6.bmp True
+reopen T8D10_closed.SLDASM 0 0
+count 158 lightweight_or_unloaded 0 fixed 158
+capture SW_closed1.bmp True
+capture SW_closed2.bmp True
+capture SW_closed3.bmp True
+capture SW_closed4.bmp True
+capture SW_closed5.bmp True
+capture SW_closed6.bmp True
+本组使用 SW_mesh1、SW_open1、SW_closed1 三张全视图，保存为同名无数字后缀的 PNG。
