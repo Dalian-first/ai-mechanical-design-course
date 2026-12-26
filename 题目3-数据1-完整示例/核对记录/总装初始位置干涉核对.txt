@@ -1,0 +1,4 @@
+   1.6s Gear lofts completed
+   2.6s Gear shafts completed
+   4.8s Casting completed
+  20.3s Overlaps 0

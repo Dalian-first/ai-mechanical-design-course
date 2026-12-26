@@ -1,0 +1,63 @@
+题目 3 · 数据 1　模型核对与装配重开记录摘录
+
+reducer
+   1.5s Gear lofts completed
+   2.5s Gear shafts completed
+   4.4s Casting completed
+   4.7s Group count 92
+   5.6s T3D1_open.step 11666637
+   6.7s T3D1_closed.step 13894483
+  20.2s Overlaps 0
+
+split_parts
+   1.5s Gear lofts completed
+   2.4s Gear shafts completed
+   4.3s Casting completed
+48 158
+
+check_components
+Valid unique parts 48
+closed solids 158 invalid [] size 523.0 474.0 360.0 extent -95.0 -110.0 -175.0 428.0 364.0 185.0
+Matches 158 max centre error mm: 4.87e-08 max relative volume error: 5.026e-13
+open solids 123 invalid [] size 523.0 474.0 282.615 extent -95.0 -110.0 -175.0 428.0 364.0 107.615
+Matches 123 max centre error mm: 4.87e-08 max relative volume error: 3.1e-13
+
+check_mesh
+pair 1-2, pitch 0/8, common volume 0.000000 mm3
+pair 1-2, pitch 1/8, common volume 0.000000 mm3
+pair 1-2, pitch 2/8, common volume 0.000000 mm3
+pair 1-2, pitch 3/8, common volume 0.000000 mm3
+pair 1-2, pitch 4/8, common volume 0.000000 mm3
+pair 1-2, pitch 5/8, common volume 0.000000 mm3
+pair 1-2, pitch 6/8, common volume 0.000000 mm3
+pair 1-2, pitch 7/8, common volume 0.000000 mm3
+pair 3-4, pitch 0/8, common volume 0.000000 mm3
+pair 3-4, pitch 1/8, common volume 0.000000 mm3
+pair 3-4, pitch 2/8, common volume 0.000000 mm3
+pair 3-4, pitch 3/8, common volume 0.000000 mm3
+pair 3-4, pitch 4/8, common volume 0.000000 mm3
+pair 3-4, pitch 5/8, common volume 0.000000 mm3
+pair 3-4, pitch 6/8, common volume 0.000000 mm3
+pair 3-4, pitch 7/8, common volume 0.000000 mm3
+
+sw
+SW 32.5.0 True Count 0
+assembly_saved True 0 0
+assembly_saved True 0 0
+assembly_saved True 0 0
+assembly_saved True 0 0
+SW 32.5.0 True Count 0
+reopen T3D1_open.SLDASM 0 0
+resolve True remaining lightweight 0
+components_checked 123 paths 42 resolved 123 missing [] mismatch [] states {2}
+reopen T3D1_closed.SLDASM 0 0
+resolve True remaining lightweight 0
+components_checked 158 paths 48 resolved 158 missing [] mismatch [] states {2}
+SW 32.5.0 True Count 0
+reopen T3D1_open.SLDASM 0 0
+count 123 lightweight_or_unloaded 0 fixed 123
+capture SW_mesh.bmp True
+capture SW_open.bmp True
+reopen T3D1_closed.SLDASM 0 0
+count 158 lightweight_or_unloaded 0 fixed 158
+capture SW_closed.bmp True

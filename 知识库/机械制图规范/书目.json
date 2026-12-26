@@ -1,0 +1,100 @@
+{
+ "D01": {
+  "file": "机械制图规范/原件/工程图标准化规范A0》.pdf",
+  "original": "工程图标准化规范A0》.pdf",
+  "pages": 4,
+  "sha256": "d0bfb597bcb69574824cb9cfa3d341d0d28019c4faf824da5b75921eb13e58ec"
+ },
+ "D02": {
+  "file": "机械制图规范/原件/零件工程图的设计规范SOP.pdf",
+  "original": "零件工程图的设计规范SOP.pdf",
+  "pages": 11,
+  "sha256": "428a355f7fcafb6f48593a0ee9b52db6e20cd7867567b92d7e5c080324289d5f"
+ },
+ "D03": {
+  "file": "机械制图规范/原件/机械装配图的出图规范SOP.pdf",
+  "original": "机械装配图的出图规范SOP.pdf",
+  "pages": 3,
+  "sha256": "101eccc5197d4ca63503b9198454dc1f209319bff1bd627391c7968045443493"
+ },
+ "D04": {
+  "file": "机械制图规范/原件/04-《典型结构图纸尺寸标注范例》.pdf",
+  "original": "04-《典型结构图纸尺寸标注范例》.pdf",
+  "pages": 8,
+  "sha256": "654389eb82c8ed23b12eb19890596edaa3055ca92a3ceecddf49778c12dc9ac0"
+ },
+ "D05": {
+  "file": "机械制图规范/演示文稿预览/机械工程制图零件图尺寸标注2.pdf",
+  "original": "机械工程制图零件图尺寸标注2.ppt",
+  "pages": 50,
+  "sha256": "d5d2896c4edcf7f1889afca1f42a73461da7aea70f9cece7caa80ec4a832a9e9"
+ },
+ "D06": {
+  "file": "机械制图规范/原件/尺寸公差与配合选择参考规范SOP.pdf",
+  "original": "尺寸公差与配合选择参考规范SOP.pdf",
+  "pages": 6,
+  "sha256": "b2b940134f2b66bbf4e3377f8443a97c20d8a206b1746e9b19d560b0ecdd65af"
+ },
+ "D07": {
+  "file": "机械制图规范/原件/公差符号及用法.pdf",
+  "original": "公差符号及用法.pdf",
+  "pages": 5,
+  "sha256": "9ae180a0170cc36b236090730ae5b5692deb744442f11455a991090f60fbadcc"
+ },
+ "D08": {
+  "file": "机械制图规范/原件/表面粗糙度的应用.pdf",
+  "original": "表面粗糙度的应用.pdf",
+  "pages": 2,
+  "sha256": "6d4d0c96dbd76b5a69a0e6eb1775cad89661d4a2eebf339b521028b2f29e7d4f"
+ },
+ "D09": {
+  "file": "机械制图规范/原件/《机加件常用材料和表面处理加工规范A1》.pdf",
+  "original": "《机加件常用材料和表面处理加工规范A1》.pdf",
+  "pages": 6,
+  "sha256": "006f3b73bb048147992ff8b59f977a44361a91a7a56036aa310060dfaa5e51d2"
+ },
+ "D10": {
+  "file": "机械制图规范/演示文稿预览/机壳类2D图纸标注参考规范.pdf",
+  "original": "机壳类2D图纸标注参考规范.ppt",
+  "pages": 46,
+  "sha256": "91202abbd5ba2583ff03583f06a87fee3f95930a6efb6c63cdcd045107fd7a30"
+ },
+ "D11": {
+  "file": "机械制图规范/原件/SOP-024《极耳切割机机加件加工技术规范A0》.pdf",
+  "original": "SOP-024《极耳切割机机加件加工技术规范A0》.pdf",
+  "pages": 3,
+  "sha256": "fea48d70cd2dc6c823c08d197134b9fd7aade9a18b91764e8f09babd611c2b59"
+ },
+ "D12": {
+  "file": "机械制图规范/原件/最新标准机械图图集.pdf",
+  "original": "最新标准机械图图集.pdf",
+  "pages": 260,
+  "sha256": "e6d4cc754f0c1ffbe4d6a755e2e216ee0141c153136745fb719d1da71bb00782"
+ },
+ "D13": {
+  "file": "机械制图规范/原件/机械制图常见错误经典示例图册.pdf",
+  "original": "机械制图常见错误经典示例图册.pdf",
+  "pages": 62,
+  "sha256": "dcdf7df9c8960357dfe6ac7bc38c58dc3e64d6403cd243009632930dec3fb193"
+ },
+ "D14": {
+  "file": "机械制图规范/原件/机械制图符号与作图示范（九图合订）.pdf",
+  "original": "机械制图符号与作图示范（九图合订）.pdf",
+  "pages": 9,
+  "sha256": "dfce35e6cbc2bce29d42f36f25944659b65ad08547acab32cc007da357349116"
+ },
+ "D15": {
+  "file": "机械制图规范/原件/机械制图手册 (第六版).pdf",
+  "original": "机械制图手册 (第六版).pdf",
+  "pages": 718,
+  "sha256": "39c194ae1e3f136214ed7e841f369f6eae7c5a05afa11e0635a0a50049e4d9e7",
+  "title": "机械制图手册（第六版）",
+  "authors": "焦永和、张彤、张昊 主编",
+  "publisher": "机械工业出版社",
+  "edition": 6,
+  "year": 2022,
+  "isbn": "978-7-111-70838-4",
+  "bookmarks": 646,
+  "text_pages": 717
+ }
+}

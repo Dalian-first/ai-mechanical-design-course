@@ -1,0 +1,74 @@
+题目 5 · 数据 4　模型核对与装配重开记录摘录
+
+reducer
+   2.8s Gear surfaces completed
+   4.2s Gear shafts completed
+   6.2s Casting completed
+   6.6s Group count 91
+   7.7s T5D4_open.step 11985420
+   8.9s T5D4_closed.step 14110690
+  21.2s Overlaps 0
+
+split_parts
+   2.7s Gear surfaces completed
+   4.1s Gear shafts completed
+   6.0s Casting completed
+49 157
+
+check_components
+Valid unique parts 49
+closed solids 157 invalid [] size 647.0 497.0 360.0 extent -337.0 -211.0 -175.0 310.0 286.0 185.0
+Matches 157 max centre error mm: 4.869e-08 max relative volume error: 3.408e-12
+open solids 122 invalid [] size 647.0 497.0 284.154 extent -337.0 -211.0 -175.0 310.0 286.0 109.154
+Matches 122 max centre error mm: 4.869e-08 max relative volume error: 2.719e-12
+
+check_clearance
+T5D4_closed.step solids 157 pairs 12246 candidates 506 overlaps 0
+Gear_Z51_bevel ↔ S3_output = 4.103564 mm
+Gear_Z51_bevel ↔ Oil_slinger_3_2 = 5.000000 mm
+Gear_Z51_bevel ↔ Lower_housing = 11.000000 mm
+Gear_Z69_RH ↔ Lower_housing = 14.000000 mm
+Endcap_1_0 ↔ Endcap_2_0 = 3.000000 mm
+Endcap_1_1 ↔ Endcap_2_1 = 3.000000 mm
+S1_bevel_Z19 ↔ Spacer_2 = 47.562261 mm
+S1_bevel_Z19 ↔ S2_Z22_LH = 47.401988 mm
+
+check_mesh
+pair 1-2, pitch 0/8, common volume 0.000000 mm3
+pair 1-2, pitch 1/8, common volume 0.000000 mm3
+pair 1-2, pitch 2/8, common volume 0.000000 mm3
+pair 1-2, pitch 3/8, common volume 0.000000 mm3
+pair 1-2, pitch 4/8, common volume 0.000000 mm3
+pair 1-2, pitch 5/8, common volume 0.000000 mm3
+pair 1-2, pitch 6/8, common volume 0.000000 mm3
+pair 1-2, pitch 7/8, common volume 0.000000 mm3
+pair 3-4, pitch 0/8, common volume 0.000000 mm3
+pair 3-4, pitch 1/8, common volume 0.000000 mm3
+pair 3-4, pitch 2/8, common volume 0.000000 mm3
+pair 3-4, pitch 3/8, common volume 0.000000 mm3
+pair 3-4, pitch 4/8, common volume 0.000000 mm3
+pair 3-4, pitch 5/8, common volume 0.000000 mm3
+pair 3-4, pitch 6/8, common volume 0.000000 mm3
+pair 3-4, pitch 7/8, common volume 0.000000 mm3
+
+sw
+SW 32.5.0 True Count 0
+assembly_saved True 0 0
+assembly_saved True 0 0
+assembly_saved True 0 0
+assembly_saved True 0 0
+SW 32.5.0 True Count 0
+reopen T5D4_open.SLDASM 0 0
+resolve True remaining lightweight 0
+components_checked 122 paths 43 resolved 122 missing [] mismatch [] states {2}
+reopen T5D4_closed.SLDASM 0 0
+resolve True remaining lightweight 0
+components_checked 157 paths 49 resolved 157 missing [] mismatch [] states {2}
+SW 32.5.0 True Count 0
+reopen T5D4_open.SLDASM 0 0
+count 122 lightweight_or_unloaded 0 fixed 122
+capture SW_mesh.bmp True
+capture SW_open.bmp True
+reopen T5D4_closed.SLDASM 0 0
+count 157 lightweight_or_unloaded 0 fixed 157
+capture SW_closed.bmp True

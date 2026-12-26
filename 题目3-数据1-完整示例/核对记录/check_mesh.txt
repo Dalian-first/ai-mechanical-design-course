@@ -1,0 +1,16 @@
+pair 1-2, pitch 0/8, common volume 0.000000 mm3
+pair 1-2, pitch 1/8, common volume 0.000000 mm3
+pair 1-2, pitch 2/8, common volume 0.000000 mm3
+pair 1-2, pitch 3/8, common volume 0.000000 mm3
+pair 1-2, pitch 4/8, common volume 0.000000 mm3
+pair 1-2, pitch 5/8, common volume 0.000000 mm3
+pair 1-2, pitch 6/8, common volume 0.000000 mm3
+pair 1-2, pitch 7/8, common volume 0.000000 mm3
+pair 3-4, pitch 0/8, common volume 0.000000 mm3
+pair 3-4, pitch 1/8, common volume 0.000000 mm3
+pair 3-4, pitch 2/8, common volume 0.000000 mm3
+pair 3-4, pitch 3/8, common volume 0.000000 mm3
+pair 3-4, pitch 4/8, common volume 0.000000 mm3
+pair 3-4, pitch 5/8, common volume 0.000000 mm3
+pair 3-4, pitch 6/8, common volume 0.000000 mm3
+pair 3-4, pitch 7/8, common volume 0.000000 mm3

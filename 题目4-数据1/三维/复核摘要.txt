@@ -1,0 +1,51 @@
+题目 4 · 第 1 组　几何及装配检查摘录
+
+STEP 与齿轮离散采样
+44 126
+   1.3s Gear lofts completed
+   2.1s Gear shafts completed
+   3.6s Casting completed
+   3.6s Group count 60
+   4.4s T4D1_open.step 10177336
+   5.3s T4D1_closed.step 11754018
+  16.4s Overlaps 0
+Valid unique parts 44
+closed solids 126 invalid [] size 440.0 604.0 350.0 extent -160.0 -120.0 -175.0 280.0 484.0 175.0
+Matches 126 max centre error mm: 5.776e-08 max relative volume error: 2.737e-12
+open solids 107 invalid [] size 440.0 604.0 268.447 extent -160.0 -120.0 -175.0 280.0 484.0 93.447
+Matches 107 max centre error mm: 5.776e-08 max relative volume error: 2.737e-12
+pair 1-2, pitch 0/8, common volume 0.000000 mm3
+pair 1-2, pitch 1/8, common volume 0.000000 mm3
+pair 1-2, pitch 2/8, common volume 0.000000 mm3
+pair 1-2, pitch 3/8, common volume 0.000000 mm3
+pair 1-2, pitch 4/8, common volume 0.000000 mm3
+pair 1-2, pitch 5/8, common volume 0.000000 mm3
+pair 1-2, pitch 6/8, common volume 0.000000 mm3
+pair 1-2, pitch 7/8, common volume 0.000000 mm3
+pair 3-4, pitch 0/8, common volume 0.000000 mm3
+pair 3-4, pitch 1/8, common volume 0.000000 mm3
+pair 3-4, pitch 2/8, common volume 0.000000 mm3
+pair 3-4, pitch 3/8, common volume 0.000000 mm3
+pair 3-4, pitch 4/8, common volume 0.000000 mm3
+pair 3-4, pitch 5/8, common volume 0.000000 mm3
+pair 3-4, pitch 6/8, common volume 0.000000 mm3
+pair 3-4, pitch 7/8, common volume 0.000000 mm3
+
+SolidWorks 2024 重开、解析与组件检查
+SW 32.5.0 True Count 0
+assembly_saved True 0 0
+assembly_saved True 0 0
+assembly_saved True 0 0
+assembly_saved True 0 0
+SW 32.5.0 True Count 0
+reopen T4D1_open.SLDASM 0 0
+resolve True remaining lightweight 0
+components_checked 107 paths 38 resolved 107 missing [] mismatch [] states {2}
+reopen T4D1_closed.SLDASM 0 0
+resolve True remaining lightweight 0
+components_checked 126 paths 44 resolved 126 missing [] mismatch [] states {2}
+SW 32.5.0 True Count 0
+reopen T4D1_open.SLDASM 0 0
+count 107 lightweight_or_unloaded 0 fixed 107
+reopen T4D1_closed.SLDASM 0 0
+count 126 lightweight_or_unloaded 0 fixed 126

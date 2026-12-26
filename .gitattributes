@@ -1,0 +1,10 @@
+# Preserve downloaded CAD drawings and hide line-by-line geometry diffs.
+*.dxf -diff
+/题目3-数据1-完整示例/**/*.dxf -text
+/题目4-数据1/**/*.dxf -text
+/题目5-数据4/**/*.dxf -text
+/题目6-数据2/**/*.dxf -text
+*.SLDPRT binary
+*.SLDASM binary
+*.docx binary
+*.pdf binary

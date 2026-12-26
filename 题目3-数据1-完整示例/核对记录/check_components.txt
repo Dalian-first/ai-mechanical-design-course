@@ -1,0 +1,5 @@
+Valid unique parts 48
+closed solids 158 invalid [] size 523.0 474.0 360.0 extent -95.0 -110.0 -175.0 428.0 364.0 185.0
+Matches 158 max centre error mm: 4.87e-08 max relative volume error: 5.026e-13
+open solids 123 invalid [] size 523.0 474.0 282.615 extent -95.0 -110.0 -175.0 428.0 364.0 107.615
+Matches 123 max centre error mm: 4.87e-08 max relative volume error: 3.1e-13

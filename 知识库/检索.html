@@ -17,19 +17,20 @@ mark{background:#ffe4a0;color:#2d322a}p{margin:5px 0;overflow-wrap:anywhere;font
 </style>
 <main>
 <header><span class="brand">机械设计师</span><small id="totals"></small></header>
-<h1>教材与手册检索</h1>
+<h1>教材与设计、制图手册检索</h1>
 <div class="row"><small>课程资料</small><a href="课程资料/课程要求与样例辨析.md" target="_blank">要求与样例辨析</a>　<a href="课程资料/机械设计课程设计20250622更新.ppt">课件</a>　<a href="课程资料/减速齿轮箱设计.doc">样例</a>　<a href="课程资料/题目1原图.jpg" target="_blank">题目 1</a></div>
 <form id="search"><input type="search" id="q" placeholder="按关键词查找，例如 齿轮 强度" aria-label="检索关键词" autofocus>
-<select id="book" aria-label="选择资料"><option value="">全部资料</option><option value="T">仅教材</option><option value="H">仅手册</option></select>
+<select id="book" aria-label="选择资料"><option value="">全部资料</option><option value="T">仅教材</option><option value="H">机械设计手册各卷</option><option value="D">机械制图规范</option></select>
 <button class="go">检索</button></form>
 <div class="row" id="suggest"><small>常查</small></div>
-<div class="row"><button id="byTitle" aria-pressed="true">章节目录</button><button id="byText" aria-pressed="false">扫描正文</button><span id="stats" aria-live="polite"></span></div>
+<div class="row"><button id="byTitle" aria-pressed="true">章节目录</button><button id="byText" aria-pressed="false">正文与主题词</button><span id="stats" aria-live="polite"></span></div>
 <p class="sub" id="tip"></p>
 <section id="results"></section><button id="more" hidden>再显示 30 条</button>
-<footer>本地离线检索 · 页码从 PDF 第一页起算。若阅读器没有跳页，请输入结果右侧的 PDF 页码。原书与索引须保留在同一知识库目录下。</footer>
+<footer>本地离线检索 · 页码从 PDF 第一页起算。若阅读器没有跳页，请输入结果右侧的 PDF 页码。原书请按书目另行配置。</footer>
 </main>
 <script src="索引/目录.js"></script>
 <script src="索引/正文.js"></script>
+<script src="索引/制图手册.js"></script>
 <script>
 'use strict';
 const el=id=>document.getElementById(id);
@@ -59,7 +60,7 @@ function draw(){
  const slice=hits.slice(limit,limit+30);limit+=slice.length;
  for(const {r:[id,p,context,title]} of slice){
   const box=node('article',''),link=node('a','');
-  link.href='原书/'+id+'.pdf#page='+p;link.target='_blank';link.rel='noopener';
+  link.href=(drawingFiles[id] || '原书/'+id+'.pdf')+'#page='+p;link.target='_blank';link.rel='noopener';
   link.append(node('strong','PDF '+p+' ↗'),node('small',id+' · '+books[id]));
   if(full){
    const pos=Math.max(0,norm(context).indexOf(terms[0])),start=Math.max(0,pos-50);
@@ -75,19 +76,21 @@ function run(){
  const key=el('q').value;terms=key.trim().split(/\s+/).filter(Boolean).map(norm);
  hits=find(key,el('book').value,full);limit=0;el('results').replaceChildren();
  el('byTitle').setAttribute('aria-pressed',String(!full));el('byText').setAttribute('aria-pressed',String(full));
- el('tip').textContent=full?'正文由本机 OCR 识别，可能错字、漏字或混合表格列。点击结果查看原页，核对数值、公式和单位。':'多个词用空格分开，匹配同一目录路径。点击条目打开原书。';
- el('stats').textContent=full&&!terms.length?'请输入正文关键词':hits.length?'共 '+hits.length.toLocaleString()+(full?' 页':' 条'):'没有匹配项，请缩短关键词或切换检索范围';
+ el('tip').textContent=full?'制图资料查目录和主题词，教材与设计手册查 OCR。配好本地 PDF 后可打开原页。':'多个词用空格分开，匹配同一目录路径。配好本地 PDF 后点击条目可打开原书。';
+ el('stats').textContent=full&&!terms.length?'请输入关键词':hits.length?'共 '+hits.length.toLocaleString()+(full?' 页':' 条'):'没有匹配项，请缩短关键词或切换检索范围';
  draw()
 }
 for(const [id,title] of Object.entries(books)){
  const shortTitle=id.startsWith('H')?'手册 '+id[1]+' 卷 · '+title.split(' · ').pop():title.replace('机械设计 · ','');
  const option=new Option(id+' · '+shortTitle,id);option.title=title;el('book').add(option)
 }
-for(const term of ['传动比','齿轮 强度','轴的计算','轴承 寿命','平键','联轴器','箱体','公差']){
+for(const term of ['传动比','齿轮 强度','轴的计算','轴承 寿命','平键','联轴器','箱体','公差','锥销孔','键槽长度','标题栏']){
  const btn=node('button',term);btn.onclick=()=>{el('q').value=term;run()};el('suggest').append(btn)
 }
-el('totals').textContent=Object.keys(books).length+' 份 PDF　'+pages.length.toLocaleString()+' 页　'+toc.length.toLocaleString()+' 条目录';
+el('totals').textContent=Object.keys(books).length+' 份 PDF　'+pages.length.toLocaleString()+' 页　'+toc.length.toLocaleString()+' 条检索入口';
 el('search').onsubmit=e=>{e.preventDefault();run()};el('book').onchange=run;el('q').onsearch=run;
-el('byTitle').onclick=()=>{full=false;run()};el('byText').onclick=()=>{full=true;run()};el('more').onclick=draw;run();
+el('byTitle').onclick=()=>{full=false;run()};el('byText').onclick=()=>{full=true;run()};el('more').onclick=draw;
+if(location.hash==='#D15'){el('book').value='D15'}
+run();
 </script>
 </html>

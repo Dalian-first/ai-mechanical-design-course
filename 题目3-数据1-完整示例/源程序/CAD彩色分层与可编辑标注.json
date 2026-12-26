@@ -1,0 +1,121 @@
+{
+  "名称": "CAD彩色分层与可编辑标注",
+  "范围": "项目默认显示与标注约定",
+  "基准样张": "题目3-数据1-完整示例/图纸/03-中间轴.dxf",
+  "单位": "mm",
+  "图元属性": {
+    "color": 256,
+    "linetype": "BYLAYER",
+    "lineweight": -1
+  },
+  "自定义线型": {
+    "AXIS_ISO": [
+      17,
+      12,
+      -2,
+      1,
+      -2
+    ]
+  },
+  "图层": [
+    {
+      "name": "轮廓线",
+      "aci": 7,
+      "linetype": "CONTINUOUS",
+      "lineweight_mm": 0.5
+    },
+    {
+      "name": "中心线",
+      "aci": 1,
+      "linetype": "AXIS_ISO",
+      "lineweight_mm": 0.25
+    },
+    {
+      "name": "尺寸标注",
+      "aci": 3,
+      "linetype": "CONTINUOUS",
+      "lineweight_mm": 0.25
+    },
+    {
+      "name": "剖面线",
+      "aci": 4,
+      "linetype": "CONTINUOUS",
+      "lineweight_mm": 0.18
+    },
+    {
+      "name": "齿形细线",
+      "aci": 7,
+      "linetype": "CONTINUOUS",
+      "lineweight_mm": 0.18
+    },
+    {
+      "name": "形位公差",
+      "aci": 2,
+      "linetype": "CONTINUOUS",
+      "lineweight_mm": 0.25
+    },
+    {
+      "name": "表面结构",
+      "aci": 2,
+      "linetype": "CONTINUOUS",
+      "lineweight_mm": 0.25
+    },
+    {
+      "name": "视图符号",
+      "aci": 4,
+      "linetype": "CONTINUOUS",
+      "lineweight_mm": 0.25
+    },
+    {
+      "name": "剖切位置",
+      "aci": 1,
+      "linetype": "CONTINUOUS",
+      "lineweight_mm": 0.5
+    },
+    {
+      "name": "技术说明",
+      "aci": 7,
+      "linetype": "CONTINUOUS",
+      "lineweight_mm": 0.25
+    },
+    {
+      "name": "表格文字",
+      "aci": 4,
+      "linetype": "CONTINUOUS",
+      "lineweight_mm": 0.25
+    },
+    {
+      "name": "表格细线",
+      "aci": 7,
+      "linetype": "CONTINUOUS",
+      "lineweight_mm": 0.18
+    },
+    {
+      "name": "表格粗线",
+      "aci": 7,
+      "linetype": "CONTINUOUS",
+      "lineweight_mm": 0.5
+    },
+    {
+      "name": "图框",
+      "aci": 7,
+      "linetype": "CONTINUOUS",
+      "lineweight_mm": 0.7
+    },
+    {
+      "name": "图签",
+      "aci": 7,
+      "linetype": "CONTINUOUS",
+      "lineweight_mm": 0.25
+    },
+    {
+      "name": "虚线",
+      "aci": 2,
+      "linetype": "DASHED",
+      "lineweight_mm": 0.25
+    }
+  ],
+  "主要尺寸": "DIMENSION",
+  "断面填充": "HATCH",
+  "出图": "CAD 彩色分层，正式 PDF 默认黑白，按图幅复核线型和线宽"
+}
