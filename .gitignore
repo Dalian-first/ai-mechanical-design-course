@@ -35,3 +35,7 @@ stdu_laser_badge_*
 **/sw2024.log
 *.SLDASM
 *.SLDPRT
+
+# 本地 SOLIDWORKS 重建结果
+*.SLDDRW
+/R05/T*/生成结果/

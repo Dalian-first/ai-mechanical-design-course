@@ -1,0 +1,550 @@
+[
+ {
+  "entry": "X",
+  "component": 0,
+  "method": "force",
+  "start": {
+   "origin_mm": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "delta_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "maximum_mm": 0.0,
+   "rotation": 0.0,
+   "command": 90.0,
+   "state": [
+    3,
+    3,
+    3
+   ],
+   "needs": 0
+  },
+  "name": "T301_高速轴组-1",
+  "y_mm": 0.5,
+  "defaults": {
+   "UseAbsoluteTransform": false,
+   "DragMode": 3,
+   "IsDragSpecific": false,
+   "IsRelaxationEval": false,
+   "TransformType": 0,
+   "IsDragByRay": true,
+   "CollisionDetectionEnabled": false
+  },
+  "setup": {
+   "UseAbsoluteTransform": false,
+   "DragMode": 1,
+   "IsDragSpecific": false,
+   "IsRelaxationEval": false,
+   "TransformType": 0,
+   "IsDragByRay": true,
+   "CollisionDetectionEnabled": false
+  },
+  "added": true,
+  "begin": true,
+  "accepted": true,
+  "corrected": true,
+  "interim": 0.5,
+  "end": true,
+  "rebuilt": true,
+  "after": {
+   "origin_mm": [
+    0.0,
+    0.6373581997933139,
+    0.46708406890346615
+   ],
+   "delta_deg": [
+    0.0,
+    0.3043164817524506,
+    -0.10293057471039488
+   ],
+   "maximum_mm": 0.637358199793327,
+   "rotation": 0.005311299602473652,
+   "command": 90.0,
+   "state": [
+    3,
+    3,
+    3
+   ],
+   "needs": 0
+  },
+  "stable": false,
+  "deviation_at_unchanged_command": true,
+  "retest_states": [
+   {
+    "origin_mm": [
+     0.0,
+     3.965526749595507,
+     2.9062261834058036
+    ],
+    "delta_deg": [
+     8.000000000000005,
+     -1.8934857160497465,
+     0.6404436980756376
+    ],
+    "maximum_mm": 9.148651254383438,
+    "rotation": 0.13917310096006555,
+    "command": 82.0,
+    "state": [
+     3,
+     3,
+     3
+    ],
+    "needs": 0
+   },
+   {
+    "origin_mm": [
+     0.0,
+     0.6373581997932809,
+     0.46708406890370674
+    ],
+    "delta_deg": [
+     0.0,
+     0.30431648175245424,
+     -0.10293057471043725
+    ],
+    "maximum_mm": 0.6373581997933596,
+    "rotation": 0.005311299602473715,
+    "command": 90.0,
+    "state": [
+     3,
+     3,
+     3
+    ],
+    "needs": 0
+   }
+  ]
+ },
+ {
+  "entry": "X",
+  "component": 0,
+  "method": "UI",
+  "start": {
+   "origin_mm": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "delta_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "maximum_mm": 0.0,
+   "rotation": 0.0,
+   "command": 90.0,
+   "state": [
+    3,
+    3,
+    3
+   ],
+   "needs": 0
+  },
+  "name": "T301_高速轴组-1",
+  "y_mm": 0.5,
+  "defaults": {
+   "UseAbsoluteTransform": false,
+   "DragMode": 3,
+   "IsDragSpecific": false,
+   "IsRelaxationEval": false,
+   "TransformType": 0,
+   "IsDragByRay": true,
+   "CollisionDetectionEnabled": false
+  },
+  "setup": {
+   "UseAbsoluteTransform": false,
+   "DragMode": 1,
+   "IsDragSpecific": false,
+   "IsRelaxationEval": false,
+   "TransformType": 0,
+   "IsDragByRay": false,
+   "CollisionDetectionEnabled": false
+  },
+  "added": true,
+  "begin": true,
+  "accepted": true,
+  "interim": 0.5,
+  "end": true,
+  "rebuilt": true,
+  "after": {
+   "origin_mm": [
+    0.0,
+    0.6373581997933139,
+    0.46708406890346615
+   ],
+   "delta_deg": [
+    0.0,
+    0.3043164817524506,
+    -0.10293057471039488
+   ],
+   "maximum_mm": 0.637358199793327,
+   "rotation": 0.005311299602473652,
+   "command": 90.0,
+   "state": [
+    3,
+    3,
+    3
+   ],
+   "needs": 0
+  },
+  "stable": false,
+  "deviation_at_unchanged_command": true,
+  "retest_states": [
+   {
+    "origin_mm": [
+     0.0,
+     3.965526749595507,
+     2.9062261834058036
+    ],
+    "delta_deg": [
+     8.000000000000005,
+     -1.8934857160497465,
+     0.6404436980756376
+    ],
+    "maximum_mm": 9.148651254383438,
+    "rotation": 0.13917310096006555,
+    "command": 82.0,
+    "state": [
+     3,
+     3,
+     3
+    ],
+    "needs": 0
+   },
+   {
+    "origin_mm": [
+     0.0,
+     0.6373581997932809,
+     0.46708406890370674
+    ],
+    "delta_deg": [
+     0.0,
+     0.30431648175245424,
+     -0.10293057471043725
+    ],
+    "maximum_mm": 0.6373581997933596,
+    "rotation": 0.005311299602473715,
+    "command": 90.0,
+    "state": [
+     3,
+     3,
+     3
+    ],
+    "needs": 0
+   }
+  ]
+ },
+ {
+  "entry": "X",
+  "component": 0,
+  "method": "possible",
+  "start": {
+   "origin_mm": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "delta_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "maximum_mm": 0.0,
+   "rotation": 0.0,
+   "command": 90.0,
+   "state": [
+    3,
+    3,
+    3
+   ],
+   "needs": 0
+  },
+  "name": "T301_高速轴组-1",
+  "y_mm": 0.5,
+  "defaults": {
+   "UseAbsoluteTransform": false,
+   "DragMode": 3,
+   "IsDragSpecific": false,
+   "IsRelaxationEval": false,
+   "TransformType": 0,
+   "IsDragByRay": true,
+   "CollisionDetectionEnabled": false
+  },
+  "setup": {
+   "UseAbsoluteTransform": false,
+   "DragMode": 1,
+   "IsDragSpecific": false,
+   "IsRelaxationEval": false,
+   "TransformType": 0,
+   "IsDragByRay": false,
+   "CollisionDetectionEnabled": false
+  },
+  "added": true,
+  "begin": true,
+  "accepted": true,
+  "corrected": true,
+  "interim": 0.5,
+  "end": true,
+  "rebuilt": true,
+  "after": {
+   "origin_mm": [
+    0.0,
+    0.6373581997933139,
+    0.46708406890346615
+   ],
+   "delta_deg": [
+    0.0,
+    0.3043164817524506,
+    -0.10293057471039488
+   ],
+   "maximum_mm": 0.637358199793327,
+   "rotation": 0.005311299602473652,
+   "command": 90.0,
+   "state": [
+    3,
+    3,
+    3
+   ],
+   "needs": 0
+  },
+  "stable": false,
+  "deviation_at_unchanged_command": true,
+  "retest_states": [
+   {
+    "origin_mm": [
+     0.0,
+     3.965526749595507,
+     2.9062261834058036
+    ],
+    "delta_deg": [
+     8.000000000000005,
+     -1.8934857160497465,
+     0.6404436980756376
+    ],
+    "maximum_mm": 9.148651254383438,
+    "rotation": 0.13917310096006555,
+    "command": 82.0,
+    "state": [
+     3,
+     3,
+     3
+    ],
+    "needs": 0
+   },
+   {
+    "origin_mm": [
+     0.0,
+     0.6373581997932809,
+     0.46708406890370674
+    ],
+    "delta_deg": [
+     0.0,
+     0.30431648175245424,
+     -0.10293057471043725
+    ],
+    "maximum_mm": 0.6373581997933596,
+    "rotation": 0.005311299602473715,
+    "command": 90.0,
+    "state": [
+     3,
+     3,
+     3
+    ],
+    "needs": 0
+   }
+  ]
+ },
+ {
+  "entry": "X",
+  "component": 0,
+  "method": "solve",
+  "start": {
+   "origin_mm": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "delta_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "maximum_mm": 0.0,
+   "rotation": 0.0,
+   "command": 90.0,
+   "state": [
+    3,
+    3,
+    3
+   ],
+   "needs": 0
+  },
+  "name": "T301_高速轴组-1",
+  "y_mm": 0.5,
+  "solution": true,
+  "rebuilt": true,
+  "after": {
+   "origin_mm": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "delta_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "maximum_mm": 0.0,
+   "rotation": 0.0,
+   "command": 90.0,
+   "state": [
+    3,
+    3,
+    3
+   ],
+   "needs": 0
+  },
+  "stable": true
+ },
+ {
+  "entry": "X",
+  "component": 0,
+  "method": "angle",
+  "start": {
+   "origin_mm": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "delta_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "maximum_mm": 0.0,
+   "rotation": 0.0,
+   "command": 90.0,
+   "state": [
+    3,
+    3,
+    3
+   ],
+   "needs": 0
+  },
+  "name": "T301_高速轴组-1",
+  "y_mm": 0.5,
+  "states": [
+   {
+    "origin_mm": [
+     0.0,
+     4.602783957208573,
+     3.3733017849692097
+    ],
+    "delta_deg": [
+     8.000000000000005,
+     -2.197802197802197,
+     0.7433742727860325
+    ],
+    "maximum_mm": 8.649802744278265,
+    "rotation": 0.13917310096006555,
+    "command": 82.0,
+    "state": [
+     3,
+     3,
+     3
+    ],
+    "needs": 0
+   },
+   {
+    "origin_mm": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "delta_deg": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "maximum_mm": 1.6653345369377348e-13,
+    "rotation": 7.389922007661198e-16,
+    "command": 90.0,
+    "state": [
+     3,
+     3,
+     3
+    ],
+    "needs": 0
+   },
+   {
+    "origin_mm": [
+     0.0,
+     8.05385341001413,
+     5.903192726210801
+    ],
+    "delta_deg": [
+     13.999999999999995,
+     -3.846153846153856,
+     1.300904977375523
+    ],
+    "maximum_mm": 15.11179858225003,
+    "rotation": 0.24192189559966767,
+    "command": 76.0,
+    "state": [
+     3,
+     3,
+     3
+    ],
+    "needs": 0
+   },
+   {
+    "origin_mm": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "delta_deg": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "maximum_mm": 4.002966042486721e-13,
+    "rotation": 1.2628786905111156e-15,
+    "command": 90.0,
+    "state": [
+     3,
+     3,
+     3
+    ],
+    "needs": 0
+   }
+  ],
+  "rebuilt": true,
+  "after": {
+   "origin_mm": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "delta_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "maximum_mm": 4.002966042486721e-13,
+   "rotation": 1.2628786905111156e-15,
+   "command": 90.0,
+   "state": [
+    3,
+    3,
+    3
+   ],
+   "needs": 0
+  },
+  "stable": true
+ }
+]

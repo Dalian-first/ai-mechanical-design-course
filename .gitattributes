@@ -8,3 +8,11 @@
 *.SLDASM binary
 *.docx binary
 *.pdf binary
+
+# Preserve SOLIDWORKS materials and use Windows checkouts for rebuild inputs.
+*.SLDDRW binary
+*.sldmat binary
+/R05/**/*.csv text eol=crlf
+/R05/**/SW/*.py text eol=crlf
+/R05/**/SW/*.json text eol=crlf
+/R05/**/SW/*.txt text eol=crlf

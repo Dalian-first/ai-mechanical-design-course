@@ -1,0 +1,36 @@
+{
+ "code": "603",
+ "entries": [
+  [
+   "X",
+   "T603_链式运输机传动总成.SLDASM",
+   "32.5.0",
+   215,
+   393.63951810005193,
+   0.0,
+   0.0
+  ],
+  [
+   "R",
+   "T603_圆锥-圆柱齿轮减速器.SLDASM",
+   "32.5.0",
+   191,
+   140.55855515388063,
+   0.0,
+   0.0
+  ]
+ ],
+ "references": 406,
+ "totals": 91,
+ "steps": 10,
+ "interf": 6,
+ "maxErr": 2.435033508163542e-09,
+ "testI": 25.25598086153314,
+ "views": 10,
+ "draw": 17,
+ "maxDrawing": 0.0,
+ "deltas": 2030,
+ "toplevel": 52,
+ "attempts": 0,
+ "signature": "fbf926c58482d61f0ea71a643eba2f57756ac5f5725fcbfddb5adb41e9a468b0"
+}
