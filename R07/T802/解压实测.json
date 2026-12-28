@@ -1,0 +1,46 @@
+{
+ "id": "T802",
+ "assemblies": [
+  {
+   "file": "T802_卷扬机传动总成.SLDASM",
+   "components": 241,
+   "mass_kg": 474.569204045178,
+   "initial_interference": 0,
+   "references_inside": true
+  },
+  {
+   "file": "T802_展开式二级斜齿减速器.SLDASM",
+   "components": 200,
+   "mass_kg": 119.29061678677155,
+   "initial_interference": 0,
+   "references_inside": true
+  }
+ ],
+ "drawings": [
+  {
+   "file": "T802_展开式二级斜齿减速器.SLDDRW",
+   "views": 3,
+   "dimensions": 6,
+   "model": "T802_展开式二级斜齿减速器.SLDASM"
+  },
+  {
+   "file": "T802_98_下箱座.SLDDRW",
+   "views": 3,
+   "dimensions": 7,
+   "model": "T802_98_下箱座.SLDPRT"
+  },
+  {
+   "file": "T802_02_中间齿轮轴22.SLDDRW",
+   "views": 2,
+   "dimensions": 2,
+   "model": "T802_02_中间齿轮轴22.SLDPRT"
+  },
+  {
+   "file": "T802_05_低速大齿轮69.SLDDRW",
+   "views": 2,
+   "dimensions": 4,
+   "model": "T802_05_低速大齿轮69.SLDPRT"
+  }
+ ],
+ "version": "32.5.0"
+}

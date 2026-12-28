@@ -1,22 +1,18 @@
 # 机械设计师 · 用 AI 做机械设计课程设计
 
-从一张任务书开始，逐级计算传动比、转速、功率与转矩，再核对轴、齿轮、轴承和键。项目为 Codex 提供中文角色设定、查书工具与制图审查流程。已有 9 组课程案例，其中 **8 组已更新到 R05**，题目 1 数据 1 仍使用原版。
+从一张任务书开始，逐级计算传动比、转速、功率与转矩，再核对轴、齿轮、轴承和键。项目为 Codex 提供中文角色设定、查书工具与制图审查流程。九组的 A0 装配图已更新为 **R07**，包括题目 3 数据 1 和题目 1 数据 1。
 
-## [R05 · 八组新版](R05/README.md)
+## [R07 · 九组课程设计](R07/README.md)
 
-**[下载八组公开合包](https://github.com/Dalian-first/ai-mechanical-design-course/releases/download/course-r05/R05-8-sets.zip)**　·　[按题号下载](https://github.com/Dalian-first/ai-mechanical-design-course/releases/tag/course-r05)　·　[计算数据与图纸](R05/README.md)　·　[机械设计师使用指南](机械设计师使用指南.md)
+[按题号下载](R07/README.md)　·　[九张 A0 合订 PDF](R07/九组A0装配图.pdf)　·　[GitHub Release](https://github.com/Dalian-first/ai-mechanical-design-course/releases/tag/course-r07)　·　[检查方法](知识库/机械制图规范/装配图专项审查.md)
 
-从 [题目 3 数据 1](R05/T301/README.md) 可以直接查看[装配及零件图](R05/T301/四张正式图纸.pdf)、[十章计算说明书](R05/T301/计算说明书.pdf)和 [SW 2024 建模源码](R05/T301/SW/README.md)。各组 ZIP 含分层 DWG、DXF、PDF、Word、STEP、原生模型重建程序、工艺方案及复核记录。
+每组可单独下载。解压后打开 00-打开本组.html，查看带局部剖的装配图、三张零件图、计算说明书、三维模型和复核资料。两级啮合在原视图内表达。彩色分层图可编辑，黑白 PDF 供打印。公开包提供 STEP 和 SOLIDWORKS 2024 重建源码。原生关联页供核读模型尺寸。
 
-**看三维**　用 CAD 软件打开 STEP。需要在 SOLIDWORKS 里编辑草图、特征或配合时，请按[原生重建说明](R05/T301/SW/README.md)在本机生成 SLDPRT、SLDASM 和 SLDDRW。公开包不附带包含工作站身份信息的原生文件。
-
-| [展开式 · 题目 3](R05/T301/README.md) | [同轴式 · 题目 4](R05/T401/README.md) | [圆锥与圆柱齿轮 · 题目 6](R05/T602/README.md) |
+| [展开式 · 题目 3 数据 1](R07/T301/README.md) | [同轴式 · 题目 4 数据 1](R07/T401/README.md) | [圆锥与圆柱齿轮 · 题目 6 数据 2](R07/T602/README.md) |
 |---|---|---|
-| ![展开式开盖](R05/T301/装配.png) | ![同轴式开盖](R05/T401/装配.png) | ![锥齿轮减速器开盖](R05/T602/装配.png) |
+| ![展开式轴系](R07/T301/开盖检查.png) | ![同轴式轴系](R07/T401/开盖检查.png) | ![圆锥与圆柱齿轮轴系](R07/T602/开盖检查.png) |
 
-[知识库](知识库/README.md)　·　[机械制图规范](知识库/机械制图规范/README.md)　·　[SW 建模与装配审查](知识库/SW建模规范/README.md)　·　[按材料或型号找零件](知识库/SW模型库/README.md)　·　[八组复验方法](R05/原版复验/复验方法.md)
-
-本次更新 3·1、4·1、4·3、5·4、6·2、6·3、8·2 和 8·10。[题目 1 数据 1](https://github.com/Dalian-first/ai-mechanical-design-course/releases/tag/course-design-9-pack-v1)可继续从归档下载。题目 6 的新旧链轮齿数与速度不同，计算和图纸应使用同一版。
+[知识库](知识库/README.md)　·　[机械设计师使用指南](机械设计师使用指南.md)　·　[SW 建模与装配审查](知识库/SW建模规范/README.md)　·　[历史 R05 八组](R05/README.md)
 
 ## 开始使用
 

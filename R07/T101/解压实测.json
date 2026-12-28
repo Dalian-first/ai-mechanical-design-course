@@ -1,0 +1,46 @@
+{
+ "id": "T101",
+ "assemblies": [
+  {
+   "file": "T101_输送机传动总成.SLDASM",
+   "components": 253,
+   "mass_kg": 384.51082468742146,
+   "initial_interference": 0,
+   "references_inside": true
+  },
+  {
+   "file": "T101_展开式二级斜齿减速器.SLDASM",
+   "components": 200,
+   "mass_kg": 119.23690138411601,
+   "initial_interference": 0,
+   "references_inside": true
+  }
+ ],
+ "drawings": [
+  {
+   "file": "T101_展开式二级斜齿减速器.SLDDRW",
+   "views": 3,
+   "dimensions": 6,
+   "model": "T101_展开式二级斜齿减速器.SLDASM"
+  },
+  {
+   "file": "T101_98_下箱座.SLDDRW",
+   "views": 3,
+   "dimensions": 7,
+   "model": "T101_98_下箱座.SLDPRT"
+  },
+  {
+   "file": "T101_02_中间齿轮轴22.SLDDRW",
+   "views": 2,
+   "dimensions": 2,
+   "model": "T101_02_中间齿轮轴22.SLDPRT"
+  },
+  {
+   "file": "T101_05_低速大齿轮69.SLDDRW",
+   "views": 2,
+   "dimensions": 4,
+   "model": "T101_05_低速大齿轮69.SLDPRT"
+  }
+ ],
+ "version": "32.5.0"
+}

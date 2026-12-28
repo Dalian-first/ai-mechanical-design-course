@@ -39,3 +39,6 @@ stdu_laser_badge_*
 # 本地 SOLIDWORKS 重建结果
 *.SLDDRW
 /R05/T*/生成结果/
+/R07/T*/生成结果/
+/R07/T*/result/
+/R07/result/

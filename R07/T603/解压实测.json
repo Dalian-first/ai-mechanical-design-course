@@ -1,0 +1,46 @@
+{
+ "id": "T603",
+ "assemblies": [
+  {
+   "file": "T603_链式运输机传动总成.SLDASM",
+   "components": 229,
+   "mass_kg": 393.63951810005204,
+   "initial_interference": 0,
+   "references_inside": true
+  },
+  {
+   "file": "T603_圆锥-圆柱齿轮减速器.SLDASM",
+   "components": 205,
+   "mass_kg": 140.55855515388058,
+   "initial_interference": 0,
+   "references_inside": true
+  }
+ ],
+ "drawings": [
+  {
+   "file": "T603_圆锥-圆柱齿轮减速器.SLDDRW",
+   "views": 3,
+   "dimensions": 5,
+   "model": "T603_圆锥-圆柱齿轮减速器.SLDASM"
+  },
+  {
+   "file": "T603_98_下箱座.SLDDRW",
+   "views": 3,
+   "dimensions": 6,
+   "model": "T603_98_下箱座.SLDPRT"
+  },
+  {
+   "file": "T603_02_中间齿轮轴22.SLDDRW",
+   "views": 2,
+   "dimensions": 2,
+   "model": "T603_02_中间齿轮轴22.SLDPRT"
+  },
+  {
+   "file": "T603_05_低速斜齿轮69.SLDDRW",
+   "views": 2,
+   "dimensions": 4,
+   "model": "T603_05_低速斜齿轮69.SLDPRT"
+  }
+ ],
+ "version": "32.5.0"
+}

@@ -16,3 +16,12 @@
 /R05/**/SW/*.py text eol=crlf
 /R05/**/SW/*.json text eol=crlf
 /R05/**/SW/*.txt text eol=crlf
+
+# Preserve the R07 drawing hashes across platforms.
+/R07/**/*.dwg binary
+/R07/**/*.dxf binary
+/R07/**/*.png binary
+/R07/**/*.csv -text
+/R07/**/*.json -text
+/R07/**/*.py -text
+/R07/**/*.html -text

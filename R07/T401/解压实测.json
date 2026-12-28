@@ -1,0 +1,46 @@
+{
+ "id": "T401",
+ "assemblies": [
+  {
+   "file": "T401_带式运输机传动总成.SLDASM",
+   "components": 203,
+   "mass_kg": 422.0397003009494,
+   "initial_interference": 0,
+   "references_inside": true
+  },
+  {
+   "file": "T401_同轴式二级斜齿减速器.SLDASM",
+   "components": 174,
+   "mass_kg": 135.18840148736749,
+   "initial_interference": 0,
+   "references_inside": true
+  }
+ ],
+ "drawings": [
+  {
+   "file": "T401_同轴式二级斜齿减速器.SLDDRW",
+   "views": 3,
+   "dimensions": 5,
+   "model": "T401_同轴式二级斜齿减速器.SLDASM"
+  },
+  {
+   "file": "T401_98_下箱座.SLDDRW",
+   "views": 3,
+   "dimensions": 6,
+   "model": "T401_98_下箱座.SLDPRT"
+  },
+  {
+   "file": "T401_02_中间齿轮轴23.SLDDRW",
+   "views": 2,
+   "dimensions": 2,
+   "model": "T401_02_中间齿轮轴23.SLDPRT"
+  },
+  {
+   "file": "T401_05_低速斜齿轮72.SLDDRW",
+   "views": 2,
+   "dimensions": 4,
+   "model": "T401_05_低速斜齿轮72.SLDPRT"
+  }
+ ],
+ "version": "32.5.0"
+}

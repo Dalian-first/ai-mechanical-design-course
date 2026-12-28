@@ -1,0 +1,25298 @@
+  0
+SECTION
+  2
+HEADER
+  9
+$ACADVER
+  1
+AC1024
+  9
+$ACADMAINTVER
+ 70
+6
+  9
+$DWGCODEPAGE
+  3
+ANSI_1252
+  9
+$LASTSAVEDBY
+  1
+ezdxf
+  9
+$INSBASE
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+  9
+$EXTMIN
+ 10
+1e+20
+ 20
+1e+20
+ 30
+1e+20
+  9
+$EXTMAX
+ 10
+-1e+20
+ 20
+-1e+20
+ 30
+-1e+20
+  9
+$LIMMIN
+ 10
+0.0
+ 20
+0.0
+  9
+$LIMMAX
+ 10
+420.0
+ 20
+297.0
+  9
+$ORTHOMODE
+ 70
+0
+  9
+$REGENMODE
+ 70
+1
+  9
+$FILLMODE
+ 70
+1
+  9
+$QTEXTMODE
+ 70
+0
+  9
+$MIRRTEXT
+ 70
+1
+  9
+$LTSCALE
+ 40
+1.0
+  9
+$ATTMODE
+ 70
+1
+  9
+$TEXTSIZE
+ 40
+2.5
+  9
+$TRACEWID
+ 40
+1.0
+  9
+$TEXTSTYLE
+  7
+OpenSans
+  9
+$CLAYER
+  8
+轮廓线
+  9
+$CELTYPE
+  6
+ByLayer
+  9
+$CECOLOR
+ 62
+256
+  9
+$CELTSCALE
+ 40
+1.0
+  9
+$DISPSILH
+ 70
+0
+  9
+$DIMSCALE
+ 40
+1.0
+  9
+$DIMASZ
+ 40
+0.175
+  9
+$DIMEXO
+ 40
+0.125
+  9
+$DIMDLI
+ 40
+3.75
+  9
+$DIMRND
+ 40
+0.0
+  9
+$DIMDLE
+ 40
+0.0
+  9
+$DIMEXE
+ 40
+0.375
+  9
+$DIMTP
+ 40
+0.0
+  9
+$DIMTM
+ 40
+0.0
+  9
+$DIMTXT
+ 40
+0.25
+  9
+$DIMCEN
+ 40
+2.5
+  9
+$DIMTSZ
+ 40
+0.0
+  9
+$DIMTOL
+ 70
+0
+  9
+$DIMLIM
+ 70
+0
+  9
+$DIMTIH
+ 70
+0
+  9
+$DIMTOH
+ 70
+0
+  9
+$DIMSE1
+ 70
+0
+  9
+$DIMSE2
+ 70
+0
+  9
+$DIMTAD
+ 70
+1
+  9
+$DIMZIN
+ 70
+12
+  9
+$DIMBLK
+  1
+ARCHTICK
+  9
+$DIMASO
+ 70
+1
+  9
+$DIMSHO
+ 70
+1
+  9
+$DIMPOST
+  1
+
+  9
+$DIMAPOST
+  1
+
+  9
+$DIMALT
+ 70
+0
+  9
+$DIMALTD
+ 70
+3
+  9
+$DIMALTF
+ 40
+0.03937007874
+  9
+$DIMLFAC
+ 40
+100.0
+  9
+$DIMTOFL
+ 70
+1
+  9
+$DIMTVP
+ 40
+0.0
+  9
+$DIMTIX
+ 70
+0
+  9
+$DIMSOXD
+ 70
+0
+  9
+$DIMSAH
+ 70
+0
+  9
+$DIMBLK1
+  1
+
+  9
+$DIMBLK2
+  1
+
+  9
+$DIMSTYLE
+  2
+GB-A2
+  9
+$DIMCLRD
+ 70
+0
+  9
+$DIMCLRE
+ 70
+0
+  9
+$DIMCLRT
+ 70
+0
+  9
+$DIMTFAC
+ 40
+0.5
+  9
+$DIMGAP
+ 40
+0.1
+  9
+$DIMJUST
+ 70
+0
+  9
+$DIMSD1
+ 70
+0
+  9
+$DIMSD2
+ 70
+0
+  9
+$DIMTOLJ
+ 70
+0
+  9
+$DIMTZIN
+ 70
+8
+  9
+$DIMALTZ
+ 70
+0
+  9
+$DIMALTTZ
+ 70
+0
+  9
+$DIMUPT
+ 70
+1
+  9
+$DIMDEC
+ 70
+2
+  9
+$DIMTDEC
+ 70
+2
+  9
+$DIMALTU
+ 70
+2
+  9
+$DIMALTTD
+ 70
+3
+  9
+$DIMTXSTY
+  7
+OpenSansCondensed-Light
+  9
+$DIMAUNIT
+ 70
+0
+  9
+$DIMADEC
+ 70
+2
+  9
+$DIMALTRND
+ 40
+0.0
+  9
+$DIMAZIN
+ 70
+3
+  9
+$DIMDSEP
+ 70
+46
+  9
+$DIMATFIT
+ 70
+3
+  9
+$DIMFRAC
+ 70
+0
+  9
+$DIMLDRBLK
+  1
+
+  9
+$DIMLUNIT
+ 70
+2
+  9
+$DIMLWD
+ 70
+-2
+  9
+$DIMLWE
+ 70
+-2
+  9
+$DIMTMOVE
+ 70
+2
+  9
+$DIMFXL
+ 40
+1.0
+  9
+$DIMFXLON
+ 70
+0
+  9
+$DIMJOGANG
+ 40
+0.785398163397
+  9
+$DIMTFILL
+ 70
+0
+  9
+$DIMTFILLCLR
+ 70
+0
+  9
+$DIMARCSYM
+ 70
+0
+  9
+$DIMLTYPE
+  6
+
+  9
+$DIMLTEX1
+  6
+
+  9
+$DIMLTEX2
+  6
+
+  9
+$DIMTXTDIRECTION
+ 70
+0
+  9
+$LUNITS
+ 70
+2
+  9
+$LUPREC
+ 70
+4
+  9
+$SKETCHINC
+ 40
+1.0
+  9
+$FILLETRAD
+ 40
+10.0
+  9
+$AUNITS
+ 70
+0
+  9
+$AUPREC
+ 70
+2
+  9
+$MENU
+  1
+.
+  9
+$ELEVATION
+ 40
+0.0
+  9
+$PELEVATION
+ 40
+0.0
+  9
+$THICKNESS
+ 40
+0.0
+  9
+$LIMCHECK
+ 70
+0
+  9
+$CHAMFERA
+ 40
+0.0
+  9
+$CHAMFERB
+ 40
+0.0
+  9
+$CHAMFERC
+ 40
+0.0
+  9
+$CHAMFERD
+ 40
+0.0
+  9
+$SKPOLY
+ 70
+0
+  9
+$TDCREATE
+ 40
+2461402.91787037
+  9
+$TDUCREATE
+ 40
+2458532.153996898
+  9
+$TDUPDATE
+ 40
+2461402.91787037
+  9
+$TDUUPDATE
+ 40
+2458532.1544311
+  9
+$TDINDWG
+ 40
+0.0
+  9
+$TDUSRTIMER
+ 40
+0.0
+  9
+$USRTIMER
+ 70
+1
+  9
+$ANGBASE
+ 50
+0.0
+  9
+$ANGDIR
+ 70
+0
+  9
+$PDMODE
+ 70
+0
+  9
+$PDSIZE
+ 40
+0.0
+  9
+$PLINEWID
+ 40
+0.0
+  9
+$SPLFRAME
+ 70
+0
+  9
+$SPLINETYPE
+ 70
+6
+  9
+$SPLINESEGS
+ 70
+8
+  9
+$HANDSEED
+  5
+446
+  9
+$SURFTAB1
+ 70
+6
+  9
+$SURFTAB2
+ 70
+6
+  9
+$SURFTYPE
+ 70
+6
+  9
+$SURFU
+ 70
+6
+  9
+$SURFV
+ 70
+6
+  9
+$UCSBASE
+  2
+
+  9
+$UCSNAME
+  2
+
+  9
+$UCSORG
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+  9
+$UCSXDIR
+ 10
+1.0
+ 20
+0.0
+ 30
+0.0
+  9
+$UCSYDIR
+ 10
+0.0
+ 20
+1.0
+ 30
+0.0
+  9
+$UCSORTHOREF
+  2
+
+  9
+$UCSORTHOVIEW
+ 70
+0
+  9
+$UCSORGTOP
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+  9
+$UCSORGBOTTOM
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+  9
+$UCSORGLEFT
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+  9
+$UCSORGRIGHT
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+  9
+$UCSORGFRONT
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+  9
+$UCSORGBACK
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+  9
+$PUCSBASE
+  2
+
+  9
+$PUCSNAME
+  2
+
+  9
+$PUCSORG
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+  9
+$PUCSXDIR
+ 10
+1.0
+ 20
+0.0
+ 30
+0.0
+  9
+$PUCSYDIR
+ 10
+0.0
+ 20
+1.0
+ 30
+0.0
+  9
+$PUCSORTHOREF
+  2
+
+  9
+$PUCSORTHOVIEW
+ 70
+0
+  9
+$PUCSORGTOP
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+  9
+$PUCSORGBOTTOM
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+  9
+$PUCSORGLEFT
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+  9
+$PUCSORGRIGHT
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+  9
+$PUCSORGFRONT
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+  9
+$PUCSORGBACK
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+  9
+$USERI1
+ 70
+0
+  9
+$USERI2
+ 70
+0
+  9
+$USERI3
+ 70
+0
+  9
+$USERI4
+ 70
+0
+  9
+$USERI5
+ 70
+0
+  9
+$USERR1
+ 40
+0.0
+  9
+$USERR2
+ 40
+0.0
+  9
+$USERR3
+ 40
+0.0
+  9
+$USERR4
+ 40
+0.0
+  9
+$USERR5
+ 40
+0.0
+  9
+$WORLDVIEW
+ 70
+1
+  9
+$SHADEDGE
+ 70
+3
+  9
+$SHADEDIF
+ 70
+70
+  9
+$TILEMODE
+ 70
+1
+  9
+$MAXACTVP
+ 70
+64
+  9
+$PINSBASE
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+  9
+$PLIMCHECK
+ 70
+0
+  9
+$PEXTMIN
+ 10
+1e+20
+ 20
+1e+20
+ 30
+1e+20
+  9
+$PEXTMAX
+ 10
+-1e+20
+ 20
+-1e+20
+ 30
+-1e+20
+  9
+$PLIMMIN
+ 10
+0.0
+ 20
+0.0
+  9
+$PLIMMAX
+ 10
+420.0
+ 20
+297.0
+  9
+$UNITMODE
+ 70
+0
+  9
+$VISRETAIN
+ 70
+1
+  9
+$PLINEGEN
+ 70
+0
+  9
+$PSLTSCALE
+ 70
+1
+  9
+$TREEDEPTH
+ 70
+3020
+  9
+$CMLSTYLE
+  2
+Standard
+  9
+$CMLJUST
+ 70
+0
+  9
+$CMLSCALE
+ 40
+20.0
+  9
+$PROXYGRAPHICS
+ 70
+1
+  9
+$MEASUREMENT
+ 70
+1
+  9
+$CELWEIGHT
+370
+-1
+  9
+$ENDCAPS
+280
+0
+  9
+$JOINSTYLE
+280
+0
+  9
+$LWDISPLAY
+290
+1
+  9
+$INSUNITS
+ 70
+4
+  9
+$HYPERLINKBASE
+  1
+
+  9
+$STYLESHEET
+  1
+
+  9
+$XEDIT
+290
+1
+  9
+$CEPSNTYPE
+380
+0
+  9
+$PSTYLEMODE
+290
+1
+  9
+$FINGERPRINTGUID
+  2
+{4175587E-2C2A-4118-BEDF-873F6025DB96}
+  9
+$VERSIONGUID
+  2
+{5EBD8866-C174-49F2-8055-E8CCBD735C4E}
+  9
+$EXTNAMES
+290
+1
+  9
+$PSVPSCALE
+ 40
+0.0
+  9
+$OLESTARTUP
+290
+0
+  9
+$SORTENTS
+280
+127
+  9
+$INDEXCTL
+280
+0
+  9
+$HIDETEXT
+280
+1
+  9
+$XCLIPFRAME
+280
+1
+  9
+$HALOGAP
+280
+0
+  9
+$OBSCOLOR
+ 70
+257
+  9
+$OBSLTYPE
+280
+0
+  9
+$INTERSECTIONDISPLAY
+280
+0
+  9
+$INTERSECTIONCOLOR
+ 70
+257
+  9
+$DIMASSOC
+280
+2
+  9
+$PROJECTNAME
+  1
+
+  9
+$CAMERADISPLAY
+290
+0
+  9
+$LENSLENGTH
+ 40
+50.0
+  9
+$CAMERAHEIGHT
+ 40
+0.0
+  9
+$STEPSPERSEC
+ 40
+24.0
+  9
+$STEPSIZE
+ 40
+100.0
+  9
+$3DDWFPREC
+ 40
+2.0
+  9
+$PSOLWIDTH
+ 40
+0.005
+  9
+$PSOLHEIGHT
+ 40
+0.08
+  9
+$LOFTANG1
+ 40
+1.570796326795
+  9
+$LOFTANG2
+ 40
+1.570796326795
+  9
+$LOFTMAG1
+ 40
+0.0
+  9
+$LOFTMAG2
+ 40
+0.0
+  9
+$LOFTPARAM
+ 70
+7
+  9
+$LOFTNORMALS
+280
+1
+  9
+$LATITUDE
+ 40
+37.795
+  9
+$LONGITUDE
+ 40
+-122.394
+  9
+$NORTHDIRECTION
+ 40
+0.0
+  9
+$TIMEZONE
+ 70
+-8000
+  9
+$LIGHTGLYPHDISPLAY
+280
+1
+  9
+$TILEMODELIGHTSYNCH
+280
+1
+  9
+$CMATERIAL
+347
+20
+  9
+$SOLIDHIST
+280
+0
+  9
+$SHOWHIST
+280
+1
+  9
+$DWFFRAME
+280
+2
+  9
+$DGNFRAME
+280
+2
+  9
+$REALWORLDSCALE
+290
+1
+  9
+$INTERFERECOLOR
+ 62
+256
+  9
+$CSHADOW
+280
+0
+  9
+$SHADOWPLANELOCATION
+ 40
+0.0
+  0
+ENDSEC
+  0
+SECTION
+  2
+CLASSES
+  0
+CLASS
+  1
+ACDBDICTIONARYWDFLT
+  2
+AcDbDictionaryWithDefault
+  3
+ObjectDBX Classes
+ 90
+0
+ 91
+0
+280
+0
+281
+0
+  0
+CLASS
+  1
+SUN
+  2
+AcDbSun
+  3
+SCENEOE
+ 90
+1153
+ 91
+0
+280
+0
+281
+0
+  0
+CLASS
+  1
+VISUALSTYLE
+  2
+AcDbVisualStyle
+  3
+ObjectDBX Classes
+ 90
+4095
+ 91
+0
+280
+0
+281
+0
+  0
+CLASS
+  1
+MATERIAL
+  2
+AcDbMaterial
+  3
+ObjectDBX Classes
+ 90
+1153
+ 91
+0
+280
+0
+281
+0
+  0
+CLASS
+  1
+SCALE
+  2
+AcDbScale
+  3
+ObjectDBX Classes
+ 90
+1153
+ 91
+0
+280
+0
+281
+0
+  0
+CLASS
+  1
+TABLESTYLE
+  2
+AcDbTableStyle
+  3
+ObjectDBX Classes
+ 90
+4095
+ 91
+0
+280
+0
+281
+0
+  0
+CLASS
+  1
+MLEADERSTYLE
+  2
+AcDbMLeaderStyle
+  3
+ACDB_MLEADERSTYLE_CLASS
+ 90
+4095
+ 91
+0
+280
+0
+281
+0
+  0
+CLASS
+  1
+DICTIONARYVAR
+  2
+AcDbDictionaryVar
+  3
+ObjectDBX Classes
+ 90
+0
+ 91
+0
+280
+0
+281
+0
+  0
+CLASS
+  1
+CELLSTYLEMAP
+  2
+AcDbCellStyleMap
+  3
+ObjectDBX Classes
+ 90
+1152
+ 91
+0
+280
+0
+281
+0
+  0
+CLASS
+  1
+MENTALRAYRENDERSETTINGS
+  2
+AcDbMentalRayRenderSettings
+  3
+SCENEOE
+ 90
+1024
+ 91
+0
+280
+0
+281
+0
+  0
+CLASS
+  1
+ACDBDETAILVIEWSTYLE
+  2
+AcDbDetailViewStyle
+  3
+ObjectDBX Classes
+ 90
+1025
+ 91
+0
+280
+0
+281
+0
+  0
+CLASS
+  1
+ACDBSECTIONVIEWSTYLE
+  2
+AcDbSectionViewStyle
+  3
+ObjectDBX Classes
+ 90
+1025
+ 91
+0
+280
+0
+281
+0
+  0
+CLASS
+  1
+RASTERVARIABLES
+  2
+AcDbRasterVariables
+  3
+ISM
+ 90
+0
+ 91
+0
+280
+0
+281
+0
+  0
+CLASS
+  1
+LAYOUT
+  2
+AcDbLayout
+  3
+ObjectDBX Classes
+ 90
+0
+ 91
+0
+280
+0
+281
+0
+  0
+CLASS
+  1
+ACDBPLACEHOLDER
+  2
+AcDbPlaceHolder
+  3
+ObjectDBX Classes
+ 90
+0
+ 91
+0
+280
+0
+281
+0
+  0
+ENDSEC
+  0
+SECTION
+  2
+TABLES
+  0
+TABLE
+  2
+VPORT
+  5
+8
+330
+0
+100
+AcDbSymbolTable
+ 70
+1
+  0
+VPORT
+  5
+24F
+330
+8
+100
+AcDbSymbolTableRecord
+100
+AcDbViewportTableRecord
+  2
+*Active
+ 70
+0
+ 10
+0.0
+ 20
+0.0
+ 11
+1.0
+ 21
+1.0
+ 12
+297.0
+ 22
+210.0
+ 13
+0.0
+ 23
+0.0
+ 14
+0.5
+ 24
+0.5
+ 15
+0.5
+ 25
+0.5
+ 16
+0.0
+ 26
+0.0
+ 36
+1.0
+ 17
+0.0
+ 27
+0.0
+ 37
+0.0
+ 40
+453.6
+ 41
+1.34
+ 42
+50.0
+ 43
+0.0
+ 44
+0.0
+ 50
+0.0
+ 51
+0.0
+ 71
+0
+ 72
+1000
+ 73
+1
+ 74
+3
+ 75
+0
+ 76
+0
+ 77
+0
+ 78
+0
+281
+0
+ 65
+1
+110
+0.0
+120
+0.0
+130
+0.0
+111
+1.0
+121
+0.0
+131
+0.0
+112
+0.0
+122
+1.0
+132
+0.0
+ 79
+0
+146
+0.0
+  0
+ENDTAB
+  0
+TABLE
+  2
+LTYPE
+  5
+2
+330
+0
+100
+AcDbSymbolTable
+ 70
+22
+  0
+LTYPE
+  5
+24
+330
+2
+100
+AcDbSymbolTableRecord
+100
+AcDbLinetypeTableRecord
+  2
+ByBlock
+ 70
+0
+  3
+
+ 72
+65
+ 73
+0
+ 40
+0.0
+  0
+LTYPE
+  5
+25
+330
+2
+100
+AcDbSymbolTableRecord
+100
+AcDbLinetypeTableRecord
+  2
+ByLayer
+ 70
+0
+  3
+
+ 72
+65
+ 73
+0
+ 40
+0.0
+  0
+LTYPE
+  5
+26
+330
+2
+100
+AcDbSymbolTableRecord
+100
+AcDbLinetypeTableRecord
+  2
+Continuous
+ 70
+0
+  3
+
+ 72
+65
+ 73
+0
+ 40
+0.0
+  0
+LTYPE
+  5
+2F
+330
+2
+100
+AcDbSymbolTableRecord
+100
+AcDbLinetypeTableRecord
+  2
+CENTER
+ 70
+0
+  3
+Center ____ _ ____ _ ____ _ ____ _ ____ _ ____
+ 72
+65
+ 73
+4
+ 40
+5.08
+ 49
+3.175
+ 74
+0
+ 49
+-0.635
+ 74
+0
+ 49
+0.635
+ 74
+0
+ 49
+-0.635
+ 74
+0
+  0
+LTYPE
+  5
+30
+330
+2
+100
+AcDbSymbolTableRecord
+100
+AcDbLinetypeTableRecord
+  2
+CENTERX2
+ 70
+0
+  3
+Center (2x) ________  __  ________  __  ________
+ 72
+65
+ 73
+4
+ 40
+8.89
+ 49
+6.35
+ 74
+0
+ 49
+-0.635
+ 74
+0
+ 49
+1.27
+ 74
+0
+ 49
+-0.635
+ 74
+0
+  0
+LTYPE
+  5
+31
+330
+2
+100
+AcDbSymbolTableRecord
+100
+AcDbLinetypeTableRecord
+  2
+CENTER2
+ 70
+0
+  3
+Center (.5x) ____ _ ____ _ ____ _ ____ _ ____
+ 72
+65
+ 73
+4
+ 40
+2.54
+ 49
+1.587
+ 74
+0
+ 49
+-0.318
+ 74
+0
+ 49
+0.318
+ 74
+0
+ 49
+-0.318
+ 74
+0
+  0
+LTYPE
+  5
+32
+330
+2
+100
+AcDbSymbolTableRecord
+100
+AcDbLinetypeTableRecord
+  2
+DASHED
+ 70
+0
+  3
+Dashed __ __ __ __ __ __ __ __ __ __ __ __ __ _
+ 72
+65
+ 73
+2
+ 40
+1.524
+ 49
+1.27
+ 74
+0
+ 49
+-0.254
+ 74
+0
+  0
+LTYPE
+  5
+33
+330
+2
+100
+AcDbSymbolTableRecord
+100
+AcDbLinetypeTableRecord
+  2
+DASHEDX2
+ 70
+0
+  3
+Dashed (2x) ____  ____  ____  ____  ____  ____
+ 72
+65
+ 73
+2
+ 40
+3.048
+ 49
+2.54
+ 74
+0
+ 49
+-0.508
+ 74
+0
+  0
+LTYPE
+  5
+34
+330
+2
+100
+AcDbSymbolTableRecord
+100
+AcDbLinetypeTableRecord
+  2
+DASHED2
+ 70
+0
+  3
+Dashed (.5x) _ _ _ _ _ _ _ _ _ _ _ _ _ _
+ 72
+65
+ 73
+2
+ 40
+0.762
+ 49
+0.635
+ 74
+0
+ 49
+-0.127
+ 74
+0
+  0
+LTYPE
+  5
+35
+330
+2
+100
+AcDbSymbolTableRecord
+100
+AcDbLinetypeTableRecord
+  2
+PHANTOM
+ 70
+0
+  3
+Phantom ______  __  __  ______  __  __  ______
+ 72
+65
+ 73
+6
+ 40
+6.35
+ 49
+3.175
+ 74
+0
+ 49
+-0.635
+ 74
+0
+ 49
+0.635
+ 74
+0
+ 49
+-0.635
+ 74
+0
+ 49
+0.635
+ 74
+0
+ 49
+-0.635
+ 74
+0
+  0
+LTYPE
+  5
+36
+330
+2
+100
+AcDbSymbolTableRecord
+100
+AcDbLinetypeTableRecord
+  2
+PHANTOMX2
+ 70
+0
+  3
+Phantom (2x)____________    ____    ____    ____________
+ 72
+65
+ 73
+6
+ 40
+10.795
+ 49
+6.35
+ 74
+0
+ 49
+-0.635
+ 74
+0
+ 49
+1.27
+ 74
+0
+ 49
+-0.635
+ 74
+0
+ 49
+1.27
+ 74
+0
+ 49
+-0.635
+ 74
+0
+  0
+LTYPE
+  5
+37
+330
+2
+100
+AcDbSymbolTableRecord
+100
+AcDbLinetypeTableRecord
+  2
+PHANTOM2
+ 70
+0
+  3
+Phantom (.5x) ___ _ _ ___ _ _ ___ _ _ ___ _ _ ___
+ 72
+65
+ 73
+6
+ 40
+3.175
+ 49
+1.587
+ 74
+0
+ 49
+-0.318
+ 74
+0
+ 49
+0.318
+ 74
+0
+ 49
+-0.318
+ 74
+0
+ 49
+0.318
+ 74
+0
+ 49
+-0.318
+ 74
+0
+  0
+LTYPE
+  5
+38
+330
+2
+100
+AcDbSymbolTableRecord
+100
+AcDbLinetypeTableRecord
+  2
+DASHDOT
+ 70
+0
+  3
+Dash dot __ . __ . __ . __ . __ . __ . __ . __
+ 72
+65
+ 73
+4
+ 40
+3.556
+ 49
+2.54
+ 74
+0
+ 49
+-0.508
+ 74
+0
+ 49
+0.0
+ 74
+0
+ 49
+-0.508
+ 74
+0
+  0
+LTYPE
+  5
+39
+330
+2
+100
+AcDbSymbolTableRecord
+100
+AcDbLinetypeTableRecord
+  2
+DASHDOTX2
+ 70
+0
+  3
+Dash dot (2x) ____  .  ____  .  ____  .  ____
+ 72
+65
+ 73
+4
+ 40
+6.096
+ 49
+5.08
+ 74
+0
+ 49
+-0.508
+ 74
+0
+ 49
+0.0
+ 74
+0
+ 49
+-0.508
+ 74
+0
+  0
+LTYPE
+  5
+3A
+330
+2
+100
+AcDbSymbolTableRecord
+100
+AcDbLinetypeTableRecord
+  2
+DASHDOT2
+ 70
+0
+  3
+Dash dot (.5x) _ . _ . _ . _ . _ . _ . _ . _
+ 72
+65
+ 73
+4
+ 40
+1.778
+ 49
+1.27
+ 74
+0
+ 49
+-0.254
+ 74
+0
+ 49
+0.0
+ 74
+0
+ 49
+-0.254
+ 74
+0
+  0
+LTYPE
+  5
+3B
+330
+2
+100
+AcDbSymbolTableRecord
+100
+AcDbLinetypeTableRecord
+  2
+DOT
+ 70
+0
+  3
+Dot .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .
+ 72
+65
+ 73
+2
+ 40
+0.508
+ 49
+0.0
+ 74
+0
+ 49
+-0.508
+ 74
+0
+  0
+LTYPE
+  5
+3C
+330
+2
+100
+AcDbSymbolTableRecord
+100
+AcDbLinetypeTableRecord
+  2
+DOTX2
+ 70
+0
+  3
+Dot (2x) .    .    .    .    .    .    .    . 
+ 72
+65
+ 73
+2
+ 40
+1.016
+ 49
+0.0
+ 74
+0
+ 49
+-1.016
+ 74
+0
+  0
+LTYPE
+  5
+3D
+330
+2
+100
+AcDbSymbolTableRecord
+100
+AcDbLinetypeTableRecord
+  2
+DOT2
+ 70
+0
+  3
+Dot (.5) . . . . . . . . . . . . . . . . . . . 
+ 72
+65
+ 73
+2
+ 40
+0.254
+ 49
+0.0
+ 74
+0
+ 49
+-0.254
+ 74
+0
+  0
+LTYPE
+  5
+3E
+330
+2
+100
+AcDbSymbolTableRecord
+100
+AcDbLinetypeTableRecord
+  2
+DIVIDE
+ 70
+0
+  3
+Divide __ . . __ . . __ . . __ . . __ . . __
+ 72
+65
+ 73
+6
+ 40
+4.064
+ 49
+2.54
+ 74
+0
+ 49
+-0.508
+ 74
+0
+ 49
+0.0
+ 74
+0
+ 49
+-0.508
+ 74
+0
+ 49
+0.0
+ 74
+0
+ 49
+-0.508
+ 74
+0
+  0
+LTYPE
+  5
+3F
+330
+2
+100
+AcDbSymbolTableRecord
+100
+AcDbLinetypeTableRecord
+  2
+DIVIDEX2
+ 70
+0
+  3
+Divide (2x) ____  . .  ____  . .  ____  . .  ____
+ 72
+65
+ 73
+6
+ 40
+6.604
+ 49
+5.08
+ 74
+0
+ 49
+-0.508
+ 74
+0
+ 49
+0.0
+ 74
+0
+ 49
+-0.508
+ 74
+0
+ 49
+0.0
+ 74
+0
+ 49
+-0.508
+ 74
+0
+  0
+LTYPE
+  5
+40
+330
+2
+100
+AcDbSymbolTableRecord
+100
+AcDbLinetypeTableRecord
+  2
+DIVIDE2
+ 70
+0
+  3
+Divide(.5x) _ . _ . _ . _ . _ . _ . _ . _
+ 72
+65
+ 73
+6
+ 40
+2.032
+ 49
+1.27
+ 74
+0
+ 49
+-0.254
+ 74
+0
+ 49
+0.0
+ 74
+0
+ 49
+-0.254
+ 74
+0
+ 49
+0.0
+ 74
+0
+ 49
+-0.254
+ 74
+0
+  0
+LTYPE
+  5
+8C
+330
+2
+100
+AcDbSymbolTableRecord
+100
+AcDbLinetypeTableRecord
+  2
+AXIS_ISO
+ 70
+0
+  3
+Long dash, short dash
+ 72
+65
+ 73
+4
+ 40
+17.0
+ 49
+12.0
+ 74
+0
+ 49
+-2.0
+ 74
+0
+ 49
+1.0
+ 74
+0
+ 49
+-2.0
+ 74
+0
+  0
+ENDTAB
+  0
+TABLE
+  2
+LAYER
+  5
+1
+330
+0
+100
+AcDbSymbolTable
+ 70
+21
+  0
+LAYER
+  5
+27
+330
+1
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+0
+ 70
+0
+ 62
+7
+  6
+Continuous
+370
+-3
+390
+13
+347
+21
+  0
+LAYER
+  5
+28
+330
+1
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+Defpoints
+ 70
+0
+ 62
+7
+  6
+Continuous
+290
+0
+370
+-3
+390
+13
+347
+21
+  0
+LAYER
+  5
+8D
+330
+1
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+轮廓线
+ 70
+0
+ 62
+7
+  6
+CONTINUOUS
+370
+50
+390
+13
+347
+21
+  0
+LAYER
+  5
+8E
+330
+1
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+中心线
+ 70
+0
+ 62
+1
+  6
+AXIS_ISO
+370
+25
+390
+13
+347
+21
+  0
+LAYER
+  5
+8F
+330
+1
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+尺寸标注
+ 70
+0
+ 62
+3
+  6
+CONTINUOUS
+370
+25
+390
+13
+347
+21
+  0
+LAYER
+  5
+90
+330
+1
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+剖面线
+ 70
+0
+ 62
+4
+  6
+CONTINUOUS
+370
+18
+390
+13
+347
+21
+  0
+LAYER
+  5
+91
+330
+1
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+齿形细线
+ 70
+0
+ 62
+7
+  6
+CONTINUOUS
+370
+18
+390
+13
+347
+21
+  0
+LAYER
+  5
+92
+330
+1
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+形位公差
+ 70
+0
+ 62
+2
+  6
+CONTINUOUS
+370
+25
+390
+13
+347
+21
+  0
+LAYER
+  5
+93
+330
+1
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+表面结构
+ 70
+0
+ 62
+2
+  6
+CONTINUOUS
+370
+25
+390
+13
+347
+21
+  0
+LAYER
+  5
+94
+330
+1
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+视图符号
+ 70
+0
+ 62
+4
+  6
+CONTINUOUS
+370
+25
+390
+13
+347
+21
+  0
+LAYER
+  5
+95
+330
+1
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+剖切位置
+ 70
+0
+ 62
+1
+  6
+CONTINUOUS
+370
+50
+390
+13
+347
+21
+  0
+LAYER
+  5
+96
+330
+1
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+技术说明
+ 70
+0
+ 62
+7
+  6
+CONTINUOUS
+370
+25
+390
+13
+347
+21
+  0
+LAYER
+  5
+97
+330
+1
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+表格文字
+ 70
+0
+ 62
+4
+  6
+CONTINUOUS
+370
+25
+390
+13
+347
+21
+  0
+LAYER
+  5
+98
+330
+1
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+表格细线
+ 70
+0
+ 62
+7
+  6
+CONTINUOUS
+370
+18
+390
+13
+347
+21
+  0
+LAYER
+  5
+99
+330
+1
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+表格粗线
+ 70
+0
+ 62
+7
+  6
+CONTINUOUS
+370
+50
+390
+13
+347
+21
+  0
+LAYER
+  5
+9A
+330
+1
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+图框
+ 70
+0
+ 62
+7
+  6
+CONTINUOUS
+370
+70
+390
+13
+347
+21
+  0
+LAYER
+  5
+9B
+330
+1
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+图签
+ 70
+0
+ 62
+7
+  6
+CONTINUOUS
+370
+25
+390
+13
+347
+21
+  0
+LAYER
+  5
+9C
+330
+1
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+虚线
+ 70
+0
+ 62
+2
+  6
+DASHED
+370
+25
+390
+13
+347
+21
+  0
+LAYER
+  5
+9D
+330
+1
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+件号指引
+ 70
+0
+ 62
+4
+  6
+Continuous
+370
+25
+390
+13
+347
+21
+  0
+LAYER
+  5
+9E
+330
+1
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+网格
+ 70
+0
+ 62
+8
+  6
+Continuous
+370
+13
+390
+13
+347
+21
+  0
+LAYER
+  5
+9F
+330
+1
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+断裂线
+ 70
+0
+ 62
+7
+  6
+Continuous
+370
+18
+390
+13
+347
+21
+  0
+ENDTAB
+  0
+TABLE
+  2
+STYLE
+  5
+5
+330
+0
+100
+AcDbSymbolTable
+ 70
+28
+  0
+STYLE
+  5
+29
+330
+5
+100
+AcDbSymbolTableRecord
+100
+AcDbTextStyleTableRecord
+  2
+Standard
+ 70
+0
+ 40
+0.0
+ 41
+1.0
+ 50
+0.0
+ 71
+0
+ 42
+2.5
+  3
+txt
+  4
+
+  0
+STYLE
+  5
+41
+330
+5
+100
+AcDbSymbolTableRecord
+100
+AcDbTextStyleTableRecord
+  2
+OpenSans-Light
+ 70
+0
+ 40
+0.0
+ 41
+1.0
+ 50
+0.0
+ 71
+0
+ 42
+2.5
+  3
+OpenSans-Light.ttf
+  4
+
+  0
+STYLE
+  5
+42
+330
+5
+100
+AcDbSymbolTableRecord
+100
+AcDbTextStyleTableRecord
+  2
+OpenSans-Light-Italic
+ 70
+0
+ 40
+0.0
+ 41
+1.0
+ 50
+0.0
+ 71
+0
+ 42
+2.5
+  3
+OpenSans-LightItalic.ttf
+  4
+
+  0
+STYLE
+  5
+43
+330
+5
+100
+AcDbSymbolTableRecord
+100
+AcDbTextStyleTableRecord
+  2
+OpenSans
+ 70
+0
+ 40
+0.0
+ 41
+1.0
+ 50
+0.0
+ 71
+0
+ 42
+2.5
+  3
+OpenSans-Regular.ttf
+  4
+
+  0
+STYLE
+  5
+44
+330
+5
+100
+AcDbSymbolTableRecord
+100
+AcDbTextStyleTableRecord
+  2
+OpenSans-Italic
+ 70
+0
+ 40
+0.0
+ 41
+1.0
+ 50
+0.0
+ 71
+0
+ 42
+2.5
+  3
+OpenSans-Italic.ttf
+  4
+
+  0
+STYLE
+  5
+45
+330
+5
+100
+AcDbSymbolTableRecord
+100
+AcDbTextStyleTableRecord
+  2
+OpenSans-SemiBold
+ 70
+0
+ 40
+0.0
+ 41
+1.0
+ 50
+0.0
+ 71
+0
+ 42
+2.5
+  3
+OpenSans-SemiBold.ttf
+  4
+
+  0
+STYLE
+  5
+46
+330
+5
+100
+AcDbSymbolTableRecord
+100
+AcDbTextStyleTableRecord
+  2
+OpenSans-SemiBoldItalic
+ 70
+0
+ 40
+0.0
+ 41
+1.0
+ 50
+0.0
+ 71
+0
+ 42
+2.5
+  3
+OpenSans-SemiBoldItalic.ttf
+  4
+
+  0
+STYLE
+  5
+47
+330
+5
+100
+AcDbSymbolTableRecord
+100
+AcDbTextStyleTableRecord
+  2
+OpenSans-Bold
+ 70
+0
+ 40
+0.0
+ 41
+1.0
+ 50
+0.0
+ 71
+0
+ 42
+2.5
+  3
+OpenSans-Bold.ttf
+  4
+
+  0
+STYLE
+  5
+48
+330
+5
+100
+AcDbSymbolTableRecord
+100
+AcDbTextStyleTableRecord
+  2
+OpenSans-BoldItalic
+ 70
+0
+ 40
+0.0
+ 41
+1.0
+ 50
+0.0
+ 71
+0
+ 42
+2.5
+  3
+OpenSans-BoldItalic.ttf
+  4
+
+  0
+STYLE
+  5
+49
+330
+5
+100
+AcDbSymbolTableRecord
+100
+AcDbTextStyleTableRecord
+  2
+OpenSans-ExtraBold
+ 70
+0
+ 40
+0.0
+ 41
+1.0
+ 50
+0.0
+ 71
+0
+ 42
+2.5
+  3
+OpenSans-ExtraBold.ttf
+  4
+
+  0
+STYLE
+  5
+4A
+330
+5
+100
+AcDbSymbolTableRecord
+100
+AcDbTextStyleTableRecord
+  2
+OpenSans-ExtraBoldItalic
+ 70
+0
+ 40
+0.0
+ 41
+1.0
+ 50
+0.0
+ 71
+0
+ 42
+2.5
+  3
+OpenSans-ExtraBoldItalic.ttf
+  4
+
+  0
+STYLE
+  5
+4B
+330
+5
+100
+AcDbSymbolTableRecord
+100
+AcDbTextStyleTableRecord
+  2
+OpenSansCondensed-Bold
+ 70
+0
+ 40
+0.0
+ 41
+1.0
+ 50
+0.0
+ 71
+0
+ 42
+2.5
+  3
+OpenSansCondensed-Bold.ttf
+  4
+
+  0
+STYLE
+  5
+4C
+330
+5
+100
+AcDbSymbolTableRecord
+100
+AcDbTextStyleTableRecord
+  2
+OpenSansCondensed-Light
+ 70
+0
+ 40
+0.0
+ 41
+1.0
+ 50
+0.0
+ 71
+0
+ 42
+2.5
+  3
+OpenSansCondensed-Light.ttf
+  4
+
+  0
+STYLE
+  5
+4D
+330
+5
+100
+AcDbSymbolTableRecord
+100
+AcDbTextStyleTableRecord
+  2
+OpenSansCondensed-Italic
+ 70
+0
+ 40
+0.0
+ 41
+1.0
+ 50
+0.0
+ 71
+0
+ 42
+2.5
+  3
+OpenSansCondensed-LightItalic.ttf
+  4
+
+  0
+STYLE
+  5
+4E
+330
+5
+100
+AcDbSymbolTableRecord
+100
+AcDbTextStyleTableRecord
+  2
+LiberationSans
+ 70
+0
+ 40
+0.0
+ 41
+1.0
+ 50
+0.0
+ 71
+0
+ 42
+2.5
+  3
+LiberationSans-Regular.ttf
+  4
+
+  0
+STYLE
+  5
+4F
+330
+5
+100
+AcDbSymbolTableRecord
+100
+AcDbTextStyleTableRecord
+  2
+LiberationSans-Bold
+ 70
+0
+ 40
+0.0
+ 41
+1.0
+ 50
+0.0
+ 71
+0
+ 42
+2.5
+  3
+LiberationSans-Bold.ttf
+  4
+
+  0
+STYLE
+  5
+50
+330
+5
+100
+AcDbSymbolTableRecord
+100
+AcDbTextStyleTableRecord
+  2
+LiberationSans-BoldItalic
+ 70
+0
+ 40
+0.0
+ 41
+1.0
+ 50
+0.0
+ 71
+0
+ 42
+2.5
+  3
+LiberationSans-BoldItalic.ttf
+  4
+
+  0
+STYLE
+  5
+51
+330
+5
+100
+AcDbSymbolTableRecord
+100
+AcDbTextStyleTableRecord
+  2
+LiberationSans-Italic
+ 70
+0
+ 40
+0.0
+ 41
+1.0
+ 50
+0.0
+ 71
+0
+ 42
+2.5
+  3
+LiberationSans-Italic.ttf
+  4
+
+  0
+STYLE
+  5
+52
+330
+5
+100
+AcDbSymbolTableRecord
+100
+AcDbTextStyleTableRecord
+  2
+LiberationSerif
+ 70
+0
+ 40
+0.0
+ 41
+1.0
+ 50
+0.0
+ 71
+0
+ 42
+2.5
+  3
+LiberationSerif-Regular.ttf
+  4
+
+  0
+STYLE
+  5
+53
+330
+5
+100
+AcDbSymbolTableRecord
+100
+AcDbTextStyleTableRecord
+  2
+LiberationSerif-Bold
+ 70
+0
+ 40
+0.0
+ 41
+1.0
+ 50
+0.0
+ 71
+0
+ 42
+2.5
+  3
+LiberationSerif-Bold.ttf
+  4
+
+  0
+STYLE
+  5
+54
+330
+5
+100
+AcDbSymbolTableRecord
+100
+AcDbTextStyleTableRecord
+  2
+LiberationSerif-BoldItalic
+ 70
+0
+ 40
+0.0
+ 41
+1.0
+ 50
+0.0
+ 71
+0
+ 42
+2.5
+  3
+LiberationSerif-BoldItalic.ttf
+  4
+
+  0
+STYLE
+  5
+55
+330
+5
+100
+AcDbSymbolTableRecord
+100
+AcDbTextStyleTableRecord
+  2
+LiberationSerif-Italic
+ 70
+0
+ 40
+0.0
+ 41
+1.0
+ 50
+0.0
+ 71
+0
+ 42
+2.5
+  3
+LiberationSerif-Italic.ttf
+  4
+
+  0
+STYLE
+  5
+56
+330
+5
+100
+AcDbSymbolTableRecord
+100
+AcDbTextStyleTableRecord
+  2
+LiberationMono
+ 70
+0
+ 40
+0.0
+ 41
+1.0
+ 50
+0.0
+ 71
+0
+ 42
+2.5
+  3
+LiberationMono-Regular.ttf
+  4
+
+  0
+STYLE
+  5
+57
+330
+5
+100
+AcDbSymbolTableRecord
+100
+AcDbTextStyleTableRecord
+  2
+LiberationMono-Bold
+ 70
+0
+ 40
+0.0
+ 41
+1.0
+ 50
+0.0
+ 71
+0
+ 42
+2.5
+  3
+LiberationMono-Bold.ttf
+  4
+
+  0
+STYLE
+  5
+58
+330
+5
+100
+AcDbSymbolTableRecord
+100
+AcDbTextStyleTableRecord
+  2
+LiberationMono-BoldItalic
+ 70
+0
+ 40
+0.0
+ 41
+1.0
+ 50
+0.0
+ 71
+0
+ 42
+2.5
+  3
+LiberationMono-BoldItalic.ttf
+  4
+
+  0
+STYLE
+  5
+59
+330
+5
+100
+AcDbSymbolTableRecord
+100
+AcDbTextStyleTableRecord
+  2
+LiberationMono-Italic
+ 70
+0
+ 40
+0.0
+ 41
+1.0
+ 50
+0.0
+ 71
+0
+ 42
+2.5
+  3
+LiberationMono-Italic.ttf
+  4
+
+  0
+STYLE
+  5
+8A
+330
+5
+100
+AcDbSymbolTableRecord
+100
+AcDbTextStyleTableRecord
+  2
+ZH
+ 70
+0
+ 40
+0.0
+ 41
+1.0
+ 50
+0.0
+ 71
+0
+ 42
+2.5
+  3
+hyswlongfangsong.ttf
+  4
+
+1001
+ACAD
+1000
+HYSWLongFangSong
+1071
+34
+  0
+STYLE
+  5
+8B
+330
+5
+100
+AcDbSymbolTableRecord
+100
+AcDbTextStyleTableRecord
+  2
+ISO_DIM
+ 70
+0
+ 40
+0.0
+ 41
+1.0
+ 50
+0.0
+ 71
+0
+ 42
+2.5
+  3
+isocpeui.ttf
+  4
+
+1001
+ACAD
+1000
+ISOCPEUR
+1071
+16777250
+  0
+ENDTAB
+  0
+TABLE
+  2
+VIEW
+  5
+7
+330
+0
+100
+AcDbSymbolTable
+ 70
+0
+  0
+ENDTAB
+  0
+TABLE
+  2
+UCS
+  5
+6
+330
+0
+100
+AcDbSymbolTable
+ 70
+0
+  0
+ENDTAB
+  0
+TABLE
+  2
+APPID
+  5
+3
+330
+0
+100
+AcDbSymbolTable
+ 70
+3
+  0
+APPID
+  5
+2A
+330
+3
+100
+AcDbSymbolTableRecord
+100
+AcDbRegAppTableRecord
+  2
+ACAD
+ 70
+0
+  0
+APPID
+  5
+250
+330
+3
+100
+AcDbSymbolTableRecord
+100
+AcDbRegAppTableRecord
+  2
+HATCHBACKGROUNDCOLOR
+ 70
+0
+  0
+APPID
+  5
+251
+330
+3
+100
+AcDbSymbolTableRecord
+100
+AcDbRegAppTableRecord
+  2
+EZDXF
+ 70
+0
+  0
+ENDTAB
+  0
+TABLE
+  2
+DIMSTYLE
+  5
+4
+330
+0
+100
+AcDbSymbolTable
+ 70
+13
+100
+AcDbDimStyleTable
+  0
+DIMSTYLE
+105
+2B
+330
+4
+100
+AcDbSymbolTableRecord
+100
+AcDbDimStyleTableRecord
+  2
+Standard
+ 70
+0
+ 40
+1.0
+ 41
+2.5
+ 42
+0.625
+ 43
+3.75
+ 44
+1.25
+ 45
+0.0
+ 46
+0.0
+ 47
+0.0
+ 48
+0.0
+ 49
+2.5
+140
+2.5
+141
+2.5
+142
+0.0
+143
+0.03937007874
+144
+1.0
+145
+0.0
+146
+1.0
+147
+0.625
+148
+0.0
+ 69
+0
+ 70
+0
+ 71
+0
+ 72
+0
+ 73
+0
+ 74
+0
+ 75
+0
+ 76
+0
+ 77
+1
+ 78
+8
+ 79
+3
+170
+0
+171
+3
+172
+1
+173
+0
+174
+0
+175
+0
+176
+0
+177
+0
+178
+0
+179
+2
+271
+2
+272
+2
+273
+2
+274
+3
+275
+0
+276
+0
+277
+2
+278
+44
+279
+0
+280
+0
+281
+0
+282
+0
+283
+0
+284
+8
+285
+0
+286
+0
+288
+0
+289
+3
+290
+0
+371
+-2
+372
+-2
+  0
+DIMSTYLE
+105
+73
+330
+4
+100
+AcDbSymbolTableRecord
+100
+AcDbDimStyleTableRecord
+  2
+EZDXF
+ 70
+0
+ 40
+1.0
+ 41
+0.175
+ 42
+0.125
+ 43
+3.75
+ 44
+0.375
+ 45
+0.0
+ 46
+0.0
+ 47
+0.0
+ 48
+0.0
+ 49
+2.5
+140
+0.25
+141
+2.5
+142
+0.0
+143
+0.03937007874
+144
+100.0
+145
+0.0
+146
+0.5
+147
+0.1
+148
+0.0
+ 69
+0
+ 70
+0
+ 71
+0
+ 72
+0
+ 73
+0
+ 74
+0
+ 75
+0
+ 76
+0
+ 77
+1
+ 78
+12
+ 79
+3
+170
+0
+171
+3
+172
+1
+173
+0
+174
+0
+175
+0
+176
+0
+177
+0
+178
+0
+179
+2
+271
+2
+272
+2
+273
+2
+274
+3
+275
+0
+276
+0
+277
+2
+278
+46
+279
+2
+280
+0
+281
+0
+282
+0
+283
+0
+284
+8
+285
+0
+286
+0
+288
+1
+289
+3
+290
+0
+340
+4C
+342
+74
+371
+-2
+372
+-2
+  0
+DIMSTYLE
+105
+7C
+330
+4
+100
+AcDbSymbolTableRecord
+100
+AcDbDimStyleTableRecord
+  2
+EZ_M_100_H25_CM
+ 70
+0
+ 40
+1.0
+ 41
+0.25
+ 42
+0.125
+ 43
+3.75
+ 44
+0.375
+ 45
+0.0
+ 46
+0.0
+ 47
+0.0
+ 48
+0.0
+ 49
+2.5
+140
+0.25
+141
+2.5
+142
+0.125
+143
+0.03937007874
+144
+100.0
+145
+0.0
+146
+0.5
+147
+0.1
+148
+0.0
+ 69
+0
+ 70
+0
+ 71
+0
+ 72
+0
+ 73
+0
+ 74
+0
+ 75
+0
+ 76
+0
+ 77
+1
+ 78
+12
+ 79
+3
+170
+0
+171
+3
+172
+1
+173
+0
+174
+0
+175
+0
+176
+0
+177
+0
+178
+0
+179
+2
+271
+2
+272
+2
+273
+2
+274
+3
+275
+0
+276
+0
+277
+2
+278
+46
+279
+2
+280
+0
+281
+0
+282
+0
+283
+0
+284
+8
+285
+0
+286
+0
+288
+1
+289
+3
+290
+0
+340
+4C
+371
+-2
+372
+-2
+  0
+DIMSTYLE
+105
+7D
+330
+4
+100
+AcDbSymbolTableRecord
+100
+AcDbDimStyleTableRecord
+  2
+EZ_M_50_H25_CM
+ 70
+0
+ 40
+1.0
+ 41
+0.125
+ 42
+0.0625
+ 43
+3.75
+ 44
+0.1875
+ 45
+0.0
+ 46
+0.0
+ 47
+0.0
+ 48
+0.0
+ 49
+2.5
+140
+0.125
+141
+2.5
+142
+0.0625
+143
+0.03937007874
+144
+100.0
+145
+0.0
+146
+0.5
+147
+0.05
+148
+0.0
+ 69
+0
+ 70
+0
+ 71
+0
+ 72
+0
+ 73
+0
+ 74
+0
+ 75
+0
+ 76
+0
+ 77
+1
+ 78
+12
+ 79
+3
+170
+0
+171
+3
+172
+1
+173
+0
+174
+0
+175
+0
+176
+0
+177
+0
+178
+0
+179
+2
+271
+2
+272
+2
+273
+2
+274
+3
+275
+0
+276
+0
+277
+2
+278
+46
+279
+2
+280
+0
+281
+0
+282
+0
+283
+0
+284
+8
+285
+0
+286
+0
+288
+1
+289
+3
+290
+0
+340
+4C
+371
+-2
+372
+-2
+  0
+DIMSTYLE
+105
+7E
+330
+4
+100
+AcDbSymbolTableRecord
+100
+AcDbDimStyleTableRecord
+  2
+EZ_M_25_H25_CM
+ 70
+0
+ 40
+1.0
+ 41
+0.0625
+ 42
+0.03125
+ 43
+3.75
+ 44
+0.09375
+ 45
+0.0
+ 46
+0.0
+ 47
+0.0
+ 48
+0.0
+ 49
+2.5
+140
+0.0625
+141
+2.5
+142
+0.03125
+143
+0.03937007874
+144
+100.0
+145
+0.0
+146
+0.5
+147
+0.025
+148
+0.0
+ 69
+0
+ 70
+0
+ 71
+0
+ 72
+0
+ 73
+0
+ 74
+0
+ 75
+0
+ 76
+0
+ 77
+1
+ 78
+12
+ 79
+3
+170
+0
+171
+3
+172
+1
+173
+0
+174
+0
+175
+0
+176
+0
+177
+0
+178
+0
+179
+2
+271
+2
+272
+2
+273
+2
+274
+3
+275
+0
+276
+0
+277
+2
+278
+46
+279
+2
+280
+0
+281
+0
+282
+0
+283
+0
+284
+8
+285
+0
+286
+0
+288
+1
+289
+3
+290
+0
+340
+4C
+371
+-2
+372
+-2
+  0
+DIMSTYLE
+105
+7F
+330
+4
+100
+AcDbSymbolTableRecord
+100
+AcDbDimStyleTableRecord
+  2
+EZ_M_20_H25_CM
+ 70
+0
+ 40
+1.0
+ 41
+0.05
+ 42
+0.025
+ 43
+3.75
+ 44
+0.07500000000000001
+ 45
+0.0
+ 46
+0.0
+ 47
+0.0
+ 48
+0.0
+ 49
+2.5
+140
+0.05
+141
+2.5
+142
+0.025
+143
+0.03937007874
+144
+100.0
+145
+0.0
+146
+0.5
+147
+0.020000000000000004
+148
+0.0
+ 69
+0
+ 70
+0
+ 71
+0
+ 72
+0
+ 73
+0
+ 74
+0
+ 75
+0
+ 76
+0
+ 77
+1
+ 78
+12
+ 79
+3
+170
+0
+171
+3
+172
+1
+173
+0
+174
+0
+175
+0
+176
+0
+177
+0
+178
+0
+179
+2
+271
+2
+272
+2
+273
+2
+274
+3
+275
+0
+276
+0
+277
+2
+278
+46
+279
+2
+280
+0
+281
+0
+282
+0
+283
+0
+284
+8
+285
+0
+286
+0
+288
+1
+289
+3
+290
+0
+340
+4C
+371
+-2
+372
+-2
+  0
+DIMSTYLE
+105
+80
+330
+4
+100
+AcDbSymbolTableRecord
+100
+AcDbDimStyleTableRecord
+  2
+EZ_M_10_H25_CM
+ 70
+0
+ 40
+1.0
+ 41
+0.025
+ 42
+0.0125
+ 43
+3.75
+ 44
+0.037500000000000006
+ 45
+0.0
+ 46
+0.0
+ 47
+0.0
+ 48
+0.0
+ 49
+2.5
+140
+0.025
+141
+2.5
+142
+0.0125
+143
+0.03937007874
+144
+100.0
+145
+0.0
+146
+0.5
+147
+0.010000000000000002
+148
+0.0
+ 69
+0
+ 70
+0
+ 71
+0
+ 72
+0
+ 73
+0
+ 74
+0
+ 75
+0
+ 76
+0
+ 77
+1
+ 78
+12
+ 79
+3
+170
+0
+171
+3
+172
+1
+173
+0
+174
+0
+175
+0
+176
+0
+177
+0
+178
+0
+179
+2
+271
+2
+272
+2
+273
+2
+274
+3
+275
+0
+276
+0
+277
+2
+278
+46
+279
+2
+280
+0
+281
+0
+282
+0
+283
+0
+284
+8
+285
+0
+286
+0
+288
+1
+289
+3
+290
+0
+340
+4C
+371
+-2
+372
+-2
+  0
+DIMSTYLE
+105
+81
+330
+4
+100
+AcDbSymbolTableRecord
+100
+AcDbDimStyleTableRecord
+  2
+EZ_M_5_H25_CM
+ 70
+0
+ 40
+1.0
+ 41
+0.0125
+ 42
+0.00625
+ 43
+3.75
+ 44
+0.018750000000000003
+ 45
+0.0
+ 46
+0.0
+ 47
+0.0
+ 48
+0.0
+ 49
+2.5
+140
+0.0125
+141
+2.5
+142
+0.00625
+143
+0.03937007874
+144
+100.0
+145
+0.0
+146
+0.5
+147
+0.005000000000000001
+148
+0.0
+ 69
+0
+ 70
+0
+ 71
+0
+ 72
+0
+ 73
+0
+ 74
+0
+ 75
+0
+ 76
+0
+ 77
+1
+ 78
+12
+ 79
+3
+170
+0
+171
+3
+172
+1
+173
+0
+174
+0
+175
+0
+176
+0
+177
+0
+178
+0
+179
+2
+271
+2
+272
+2
+273
+2
+274
+3
+275
+0
+276
+0
+277
+2
+278
+46
+279
+2
+280
+0
+281
+0
+282
+0
+283
+0
+284
+8
+285
+0
+286
+0
+288
+1
+289
+3
+290
+0
+340
+4C
+371
+-2
+372
+-2
+  0
+DIMSTYLE
+105
+82
+330
+4
+100
+AcDbSymbolTableRecord
+100
+AcDbDimStyleTableRecord
+  2
+EZ_M_1_H25_CM
+ 70
+0
+ 40
+1.0
+ 41
+0.0025
+ 42
+0.00125
+ 43
+3.75
+ 44
+0.00375
+ 45
+0.0
+ 46
+0.0
+ 47
+0.0
+ 48
+0.0
+ 49
+2.5
+140
+0.0025
+141
+2.5
+142
+0.00125
+143
+0.03937007874
+144
+100.0
+145
+0.0
+146
+0.5
+147
+0.001
+148
+0.0
+ 69
+0
+ 70
+0
+ 71
+0
+ 72
+0
+ 73
+0
+ 74
+0
+ 75
+0
+ 76
+0
+ 77
+1
+ 78
+12
+ 79
+3
+170
+0
+171
+3
+172
+1
+173
+0
+174
+0
+175
+0
+176
+0
+177
+0
+178
+0
+179
+2
+271
+2
+272
+2
+273
+2
+274
+3
+275
+0
+276
+0
+277
+2
+278
+46
+279
+2
+280
+0
+281
+0
+282
+0
+283
+0
+284
+8
+285
+0
+286
+0
+288
+1
+289
+3
+290
+0
+340
+4C
+371
+-2
+372
+-2
+  0
+DIMSTYLE
+105
+83
+330
+4
+100
+AcDbSymbolTableRecord
+100
+AcDbDimStyleTableRecord
+  2
+EZ_RADIUS
+ 70
+0
+ 40
+1.0
+ 41
+0.25
+ 42
+0.125
+ 43
+3.75
+ 44
+0.375
+ 45
+0.0
+ 46
+0.0
+ 47
+0.0
+ 48
+0.0
+ 49
+2.5
+140
+0.25
+141
+0.0
+142
+0.0
+143
+0.03937007874
+144
+100.0
+145
+0.0
+146
+0.5
+147
+0.1
+148
+0.0
+ 69
+0
+ 70
+0
+ 71
+0
+ 72
+0
+ 73
+0
+ 74
+0
+ 75
+0
+ 76
+0
+ 77
+1
+ 78
+12
+ 79
+3
+170
+0
+171
+3
+172
+0
+173
+0
+174
+0
+175
+0
+176
+0
+177
+0
+178
+0
+179
+2
+271
+2
+272
+2
+273
+2
+274
+3
+275
+0
+276
+0
+277
+2
+278
+46
+279
+1
+280
+0
+281
+0
+282
+0
+283
+0
+284
+8
+285
+0
+286
+0
+288
+1
+289
+3
+290
+0
+340
+4C
+342
+84
+371
+-2
+372
+-2
+  0
+DIMSTYLE
+105
+88
+330
+4
+100
+AcDbSymbolTableRecord
+100
+AcDbDimStyleTableRecord
+  2
+EZ_RADIUS_INSIDE
+ 70
+0
+ 40
+1.0
+ 41
+0.25
+ 42
+0.125
+ 43
+3.75
+ 44
+0.375
+ 45
+0.0
+ 46
+0.0
+ 47
+0.0
+ 48
+0.0
+ 49
+2.5
+140
+0.25
+141
+0.0
+142
+0.0
+143
+0.03937007874
+144
+100.0
+145
+0.0
+146
+0.5
+147
+0.1
+148
+0.0
+ 69
+0
+ 70
+0
+ 71
+0
+ 72
+0
+ 73
+0
+ 74
+0
+ 75
+0
+ 76
+0
+ 77
+0
+ 78
+12
+ 79
+3
+170
+0
+171
+3
+172
+0
+173
+0
+174
+1
+175
+0
+176
+0
+177
+0
+178
+0
+179
+2
+271
+2
+272
+2
+273
+2
+274
+3
+275
+0
+276
+0
+277
+2
+278
+46
+279
+0
+280
+0
+281
+0
+282
+0
+283
+0
+284
+8
+285
+0
+286
+0
+288
+1
+289
+0
+290
+0
+340
+4C
+342
+84
+371
+-2
+372
+-2
+  0
+DIMSTYLE
+105
+89
+330
+4
+100
+AcDbSymbolTableRecord
+100
+AcDbDimStyleTableRecord
+  2
+EZ_CURVED
+ 70
+0
+ 40
+1.0
+ 41
+0.25
+ 42
+0.125
+ 43
+3.75
+ 44
+0.375
+ 45
+0.0
+ 46
+0.0
+ 47
+0.0
+ 48
+0.0
+ 49
+2.5
+140
+0.25
+141
+2.5
+142
+0.0
+143
+0.03937007874
+144
+100.0
+145
+0.0
+146
+0.5
+147
+0.1
+148
+0.0
+ 69
+0
+ 70
+0
+ 71
+0
+ 72
+0
+ 73
+0
+ 74
+0
+ 75
+0
+ 76
+0
+ 77
+1
+ 78
+12
+ 79
+2
+ 90
+2
+170
+0
+171
+3
+172
+1
+173
+0
+174
+0
+175
+0
+176
+0
+177
+0
+178
+0
+179
+2
+271
+2
+272
+2
+273
+2
+274
+3
+275
+0
+276
+0
+277
+2
+278
+46
+279
+2
+280
+0
+281
+0
+282
+0
+283
+0
+284
+8
+285
+0
+286
+0
+288
+1
+289
+3
+290
+0
+340
+4C
+371
+-2
+372
+-2
+  0
+DIMSTYLE
+105
+A0
+330
+4
+100
+AcDbSymbolTableRecord
+100
+AcDbDimStyleTableRecord
+  2
+GB-A2
+ 70
+0
+ 40
+1.0
+ 41
+3.5
+ 42
+0.0
+ 43
+3.75
+ 44
+2.0
+ 45
+0.0
+ 46
+0.0
+ 47
+0.0
+ 48
+0.0
+ 49
+2.5
+140
+3.5
+141
+2.5
+142
+0.0
+143
+0.03937007874
+144
+1.0
+145
+0.0
+146
+0.5
+147
+1.0
+148
+0.0
+ 69
+0
+ 70
+0
+ 71
+0
+ 72
+0
+ 73
+0
+ 74
+0
+ 75
+0
+ 76
+0
+ 77
+1
+ 78
+12
+ 79
+3
+170
+0
+171
+3
+172
+1
+173
+0
+174
+0
+175
+0
+176
+256
+177
+256
+178
+256
+179
+2
+271
+0
+272
+2
+273
+2
+274
+3
+275
+0
+276
+0
+277
+2
+278
+46
+279
+2
+280
+0
+281
+0
+282
+0
+283
+0
+284
+8
+285
+0
+286
+0
+288
+1
+289
+3
+290
+0
+340
+8B
+342
+74
+371
+-2
+372
+-2
+  0
+ENDTAB
+  0
+TABLE
+  2
+BLOCK_RECORD
+  5
+9
+330
+0
+100
+AcDbSymbolTable
+ 70
+18
+  0
+BLOCK_RECORD
+  5
+17
+330
+9
+100
+AcDbSymbolTableRecord
+100
+AcDbBlockTableRecord
+  2
+*Model_Space
+340
+1A
+ 70
+0
+280
+1
+281
+0
+  0
+BLOCK_RECORD
+  5
+1B
+330
+9
+100
+AcDbSymbolTableRecord
+100
+AcDbBlockTableRecord
+  2
+*Paper_Space
+340
+1E
+ 70
+0
+280
+1
+281
+0
+  0
+BLOCK_RECORD
+  5
+74
+330
+9
+100
+AcDbSymbolTableRecord
+100
+AcDbBlockTableRecord
+  2
+_ARCHTICK
+340
+0
+ 70
+0
+280
+1
+281
+0
+  0
+BLOCK_RECORD
+  5
+78
+330
+9
+100
+AcDbSymbolTableRecord
+100
+AcDbBlockTableRecord
+  2
+_CLOSEDFILLED
+340
+0
+ 70
+0
+280
+1
+281
+0
+  0
+BLOCK_RECORD
+  5
+84
+330
+9
+100
+AcDbSymbolTableRecord
+100
+AcDbBlockTableRecord
+  2
+_CLOSEDBLANK
+340
+0
+ 70
+0
+280
+1
+281
+0
+  0
+BLOCK_RECORD
+  5
+298
+330
+9
+100
+AcDbSymbolTableRecord
+100
+AcDbBlockTableRecord
+  2
+*D1
+340
+0
+ 70
+0
+280
+1
+281
+0
+  0
+BLOCK_RECORD
+  5
+2A5
+330
+9
+100
+AcDbSymbolTableRecord
+100
+AcDbBlockTableRecord
+  2
+*D2
+340
+0
+ 70
+0
+280
+1
+281
+0
+  0
+BLOCK_RECORD
+  5
+2B2
+330
+9
+100
+AcDbSymbolTableRecord
+100
+AcDbBlockTableRecord
+  2
+*D3
+340
+0
+ 70
+0
+280
+1
+281
+0
+  0
+BLOCK_RECORD
+  5
+2BF
+330
+9
+100
+AcDbSymbolTableRecord
+100
+AcDbBlockTableRecord
+  2
+*D4
+340
+0
+ 70
+0
+280
+1
+281
+0
+  0
+BLOCK_RECORD
+  5
+2CC
+330
+9
+100
+AcDbSymbolTableRecord
+100
+AcDbBlockTableRecord
+  2
+*D5
+340
+0
+ 70
+0
+280
+1
+281
+0
+  0
+BLOCK_RECORD
+  5
+2D9
+330
+9
+100
+AcDbSymbolTableRecord
+100
+AcDbBlockTableRecord
+  2
+*D6
+340
+0
+ 70
+0
+280
+1
+281
+0
+  0
+BLOCK_RECORD
+  5
+2E6
+330
+9
+100
+AcDbSymbolTableRecord
+100
+AcDbBlockTableRecord
+  2
+*D7
+340
+0
+ 70
+0
+280
+1
+281
+0
+  0
+BLOCK_RECORD
+  5
+309
+330
+9
+100
+AcDbSymbolTableRecord
+100
+AcDbBlockTableRecord
+  2
+*D8
+340
+0
+ 70
+0
+280
+1
+281
+0
+  0
+BLOCK_RECORD
+  5
+31E
+330
+9
+100
+AcDbSymbolTableRecord
+100
+AcDbBlockTableRecord
+  2
+*D9
+340
+0
+ 70
+0
+280
+1
+281
+0
+  0
+BLOCK_RECORD
+  5
+334
+330
+9
+100
+AcDbSymbolTableRecord
+100
+AcDbBlockTableRecord
+  2
+*D10
+340
+0
+ 70
+0
+280
+1
+281
+0
+  0
+BLOCK_RECORD
+  5
+34D
+330
+9
+100
+AcDbSymbolTableRecord
+100
+AcDbBlockTableRecord
+  2
+*D11
+340
+0
+ 70
+0
+280
+1
+281
+0
+  0
+BLOCK_RECORD
+  5
+358
+330
+9
+100
+AcDbSymbolTableRecord
+100
+AcDbBlockTableRecord
+  2
+*D12
+340
+0
+ 70
+0
+280
+1
+281
+0
+  0
+BLOCK_RECORD
+  5
+365
+330
+9
+100
+AcDbSymbolTableRecord
+100
+AcDbBlockTableRecord
+  2
+*D13
+340
+0
+ 70
+0
+280
+1
+281
+0
+  0
+ENDTAB
+  0
+ENDSEC
+  0
+SECTION
+  2
+BLOCKS
+  0
+BLOCK
+  5
+18
+330
+17
+100
+AcDbEntity
+  8
+0
+100
+AcDbBlockBegin
+  2
+*Model_Space
+ 70
+0
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+  3
+*Model_Space
+  1
+
+  0
+ENDBLK
+  5
+19
+330
+17
+100
+AcDbEntity
+  8
+0
+100
+AcDbBlockEnd
+  0
+BLOCK
+  5
+1C
+330
+1B
+100
+AcDbEntity
+  8
+0
+100
+AcDbBlockBegin
+  2
+*Paper_Space
+ 70
+0
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+  3
+*Paper_Space
+  1
+
+  0
+ENDBLK
+  5
+1D
+330
+1B
+100
+AcDbEntity
+  8
+0
+100
+AcDbBlockEnd
+  0
+BLOCK
+  5
+75
+330
+74
+100
+AcDbEntity
+  8
+0
+100
+AcDbBlockBegin
+  2
+_ARCHTICK
+ 70
+0
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+  3
+_ARCHTICK
+  1
+
+  0
+LWPOLYLINE
+  5
+77
+330
+74
+100
+AcDbEntity
+  8
+0
+  6
+BYBLOCK
+ 62
+0
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 43
+0.15
+ 10
+-0.5
+ 20
+-0.5
+ 10
+0.5
+ 20
+0.5
+  0
+ENDBLK
+  5
+76
+330
+74
+100
+AcDbEntity
+  8
+0
+100
+AcDbBlockEnd
+  0
+BLOCK
+  5
+79
+330
+78
+100
+AcDbEntity
+  8
+0
+100
+AcDbBlockBegin
+  2
+_CLOSEDFILLED
+ 70
+0
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+  3
+_CLOSEDFILLED
+  1
+
+  0
+SOLID
+  5
+7B
+330
+78
+100
+AcDbEntity
+  8
+0
+  6
+BYBLOCK
+ 62
+0
+100
+AcDbTrace
+ 10
+-1.0
+ 20
+0.16439898372402537
+ 30
+0.0
+ 11
+0.0
+ 21
+0.0
+ 31
+0.0
+ 12
+-1.0
+ 22
+-0.16439898372402537
+ 32
+0.0
+ 13
+-1.0
+ 23
+-0.16439898372402537
+ 33
+0.0
+  0
+ENDBLK
+  5
+7A
+330
+78
+100
+AcDbEntity
+  8
+0
+100
+AcDbBlockEnd
+  0
+BLOCK
+  5
+85
+330
+84
+100
+AcDbEntity
+  8
+0
+100
+AcDbBlockBegin
+  2
+_CLOSEDBLANK
+ 70
+0
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+  3
+_CLOSEDBLANK
+  1
+
+  0
+LWPOLYLINE
+  5
+87
+330
+84
+100
+AcDbEntity
+  8
+0
+  6
+BYBLOCK
+ 62
+0
+100
+AcDbPolyline
+ 90
+3
+ 70
+1
+ 10
+-1.0
+ 20
+0.16439898372402537
+ 10
+0.0
+ 20
+0.0
+ 10
+-1.0
+ 20
+-0.16439898372402537
+  0
+ENDBLK
+  5
+86
+330
+84
+100
+AcDbEntity
+  8
+0
+100
+AcDbBlockEnd
+  0
+BLOCK
+  5
+299
+330
+298
+100
+AcDbEntity
+  8
+0
+100
+AcDbBlockBegin
+  2
+*D1
+ 70
+1
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+  3
+*D1
+  1
+
+  0
+LINE
+  5
+29B
+330
+298
+100
+AcDbEntity
+  8
+尺寸标注
+100
+AcDbLine
+ 10
+61.5
+ 20
+158.55263157894737
+ 30
+0.0
+ 11
+34.0
+ 21
+158.55263157894737
+ 31
+0.0
+  0
+LINE
+  5
+29C
+330
+298
+100
+AcDbEntity
+  8
+尺寸标注
+100
+AcDbLine
+ 10
+61.5
+ 20
+345.4473684210526
+ 30
+0.0
+ 11
+34.0
+ 21
+345.4473684210526
+ 31
+0.0
+  0
+LINE
+  5
+29D
+330
+298
+100
+AcDbEntity
+  8
+尺寸标注
+100
+AcDbLine
+ 10
+36.0
+ 20
+252.0
+ 30
+0.0
+ 11
+36.0
+ 21
+158.55263157894737
+ 31
+0.0
+  0
+SOLID
+  5
+29E
+330
+298
+100
+AcDbEntity
+  8
+尺寸标注
+100
+AcDbTrace
+ 10
+36.0
+ 20
+158.55263157894737
+ 30
+0.0
+ 11
+35.72
+ 21
+162.05263157894737
+ 31
+0.0
+ 12
+36.0
+ 22
+161.67263157894737
+ 32
+0.0
+ 13
+36.0
+ 23
+161.67263157894737
+ 33
+0.0
+  0
+SOLID
+  5
+29F
+330
+298
+100
+AcDbEntity
+  8
+尺寸标注
+100
+AcDbTrace
+ 10
+36.0
+ 20
+158.55263157894737
+ 30
+0.0
+ 11
+36.28
+ 21
+162.05263157894737
+ 31
+0.0
+ 12
+36.0
+ 22
+161.67263157894737
+ 32
+0.0
+ 13
+36.0
+ 23
+161.67263157894737
+ 33
+0.0
+  0
+LINE
+  5
+2A0
+330
+298
+100
+AcDbEntity
+  8
+尺寸标注
+100
+AcDbLine
+ 10
+36.0
+ 20
+252.0
+ 30
+0.0
+ 11
+36.0
+ 21
+345.4473684210526
+ 31
+0.0
+  0
+SOLID
+  5
+2A1
+330
+298
+100
+AcDbEntity
+  8
+尺寸标注
+100
+AcDbTrace
+ 10
+36.0
+ 20
+345.4473684210526
+ 30
+0.0
+ 11
+36.28
+ 21
+341.9473684210526
+ 31
+0.0
+ 12
+36.0
+ 22
+342.3273684210526
+ 32
+0.0
+ 13
+36.0
+ 23
+342.3273684210526
+ 33
+0.0
+  0
+SOLID
+  5
+2A2
+330
+298
+100
+AcDbEntity
+  8
+尺寸标注
+100
+AcDbTrace
+ 10
+36.0
+ 20
+345.4473684210526
+ 30
+0.0
+ 11
+35.72
+ 21
+341.9473684210526
+ 31
+0.0
+ 12
+36.0
+ 22
+342.3273684210526
+ 32
+0.0
+ 13
+36.0
+ 23
+342.3273684210526
+ 33
+0.0
+  0
+TEXT
+  5
+2A3
+330
+298
+100
+AcDbEntity
+  8
+尺寸标注
+100
+AcDbText
+ 10
+32.4
+ 20
+251.531
+ 30
+0.0
+ 40
+3.5
+  1
+⌀186.895 h9
+ 50
+90.0
+  7
+ISO_DIM
+ 72
+1
+ 11
+32.4
+ 21
+251.531
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+ENDBLK
+  5
+29A
+330
+298
+100
+AcDbEntity
+  8
+0
+100
+AcDbBlockEnd
+  0
+BLOCK
+  5
+2A6
+330
+2A5
+100
+AcDbEntity
+  8
+0
+100
+AcDbBlockBegin
+  2
+*D2
+ 70
+1
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+  3
+*D2
+  1
+
+  0
+LINE
+  5
+2A8
+330
+2A5
+100
+AcDbEntity
+  8
+尺寸标注
+100
+AcDbLine
+ 10
+60.0
+ 20
+177.0
+ 30
+0.0
+ 11
+43.0
+ 21
+177.0
+ 31
+0.0
+  0
+LINE
+  5
+2A9
+330
+2A5
+100
+AcDbEntity
+  8
+尺寸标注
+100
+AcDbLine
+ 10
+60.0
+ 20
+327.0
+ 30
+0.0
+ 11
+43.0
+ 21
+327.0
+ 31
+0.0
+  0
+LINE
+  5
+2AA
+330
+2A5
+100
+AcDbEntity
+  8
+尺寸标注
+100
+AcDbLine
+ 10
+45.0
+ 20
+252.0
+ 30
+0.0
+ 11
+45.0
+ 21
+177.0
+ 31
+0.0
+  0
+SOLID
+  5
+2AB
+330
+2A5
+100
+AcDbEntity
+  8
+尺寸标注
+100
+AcDbTrace
+ 10
+45.0
+ 20
+177.0
+ 30
+0.0
+ 11
+44.72
+ 21
+180.5
+ 31
+0.0
+ 12
+45.0
+ 22
+180.12
+ 32
+0.0
+ 13
+45.0
+ 23
+180.12
+ 33
+0.0
+  0
+SOLID
+  5
+2AC
+330
+2A5
+100
+AcDbEntity
+  8
+尺寸标注
+100
+AcDbTrace
+ 10
+45.0
+ 20
+177.0
+ 30
+0.0
+ 11
+45.28
+ 21
+180.5
+ 31
+0.0
+ 12
+45.0
+ 22
+180.12
+ 32
+0.0
+ 13
+45.0
+ 23
+180.12
+ 33
+0.0
+  0
+LINE
+  5
+2AD
+330
+2A5
+100
+AcDbEntity
+  8
+尺寸标注
+100
+AcDbLine
+ 10
+45.0
+ 20
+252.0
+ 30
+0.0
+ 11
+45.0
+ 21
+327.0
+ 31
+0.0
+  0
+SOLID
+  5
+2AE
+330
+2A5
+100
+AcDbEntity
+  8
+尺寸标注
+100
+AcDbTrace
+ 10
+45.0
+ 20
+327.0
+ 30
+0.0
+ 11
+45.28
+ 21
+323.5
+ 31
+0.0
+ 12
+45.0
+ 22
+323.88
+ 32
+0.0
+ 13
+45.0
+ 23
+323.88
+ 33
+0.0
+  0
+SOLID
+  5
+2AF
+330
+2A5
+100
+AcDbEntity
+  8
+尺寸标注
+100
+AcDbTrace
+ 10
+45.0
+ 20
+327.0
+ 30
+0.0
+ 11
+44.72
+ 21
+323.5
+ 31
+0.0
+ 12
+45.0
+ 22
+323.88
+ 32
+0.0
+ 13
+45.0
+ 23
+323.88
+ 33
+0.0
+  0
+TEXT
+  5
+2B0
+330
+2A5
+100
+AcDbEntity
+  8
+尺寸标注
+100
+AcDbText
+ 10
+41.4
+ 20
+251.531
+ 30
+0.0
+ 40
+3.5
+  1
+⌀150
+ 50
+90.0
+  7
+ISO_DIM
+ 72
+1
+ 11
+41.4
+ 21
+251.531
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+ENDBLK
+  5
+2A7
+330
+2A5
+100
+AcDbEntity
+  8
+0
+100
+AcDbBlockEnd
+  0
+BLOCK
+  5
+2B3
+330
+2B2
+100
+AcDbEntity
+  8
+0
+100
+AcDbBlockBegin
+  2
+*D3
+ 70
+1
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+  3
+*D3
+  1
+
+  0
+LINE
+  5
+2B5
+330
+2B2
+100
+AcDbEntity
+  8
+尺寸标注
+100
+AcDbLine
+ 10
+146.0
+ 20
+201.0
+ 30
+0.0
+ 11
+159.0
+ 21
+201.0
+ 31
+0.0
+  0
+LINE
+  5
+2B6
+330
+2B2
+100
+AcDbEntity
+  8
+尺寸标注
+100
+AcDbLine
+ 10
+146.0
+ 20
+303.0
+ 30
+0.0
+ 11
+159.0
+ 21
+303.0
+ 31
+0.0
+  0
+LINE
+  5
+2B7
+330
+2B2
+100
+AcDbEntity
+  8
+尺寸标注
+100
+AcDbLine
+ 10
+157.0
+ 20
+252.0
+ 30
+0.0
+ 11
+157.0
+ 21
+201.0
+ 31
+0.0
+  0
+SOLID
+  5
+2B8
+330
+2B2
+100
+AcDbEntity
+  8
+尺寸标注
+100
+AcDbTrace
+ 10
+157.0
+ 20
+201.0
+ 30
+0.0
+ 11
+156.72
+ 21
+204.5
+ 31
+0.0
+ 12
+157.0
+ 22
+204.12
+ 32
+0.0
+ 13
+157.0
+ 23
+204.12
+ 33
+0.0
+  0
+SOLID
+  5
+2B9
+330
+2B2
+100
+AcDbEntity
+  8
+尺寸标注
+100
+AcDbTrace
+ 10
+157.0
+ 20
+201.0
+ 30
+0.0
+ 11
+157.28
+ 21
+204.5
+ 31
+0.0
+ 12
+157.0
+ 22
+204.12
+ 32
+0.0
+ 13
+157.0
+ 23
+204.12
+ 33
+0.0
+  0
+LINE
+  5
+2BA
+330
+2B2
+100
+AcDbEntity
+  8
+尺寸标注
+100
+AcDbLine
+ 10
+157.0
+ 20
+252.0
+ 30
+0.0
+ 11
+157.0
+ 21
+303.0
+ 31
+0.0
+  0
+SOLID
+  5
+2BB
+330
+2B2
+100
+AcDbEntity
+  8
+尺寸标注
+100
+AcDbTrace
+ 10
+157.0
+ 20
+303.0
+ 30
+0.0
+ 11
+157.28
+ 21
+299.5
+ 31
+0.0
+ 12
+157.0
+ 22
+299.88
+ 32
+0.0
+ 13
+157.0
+ 23
+299.88
+ 33
+0.0
+  0
+SOLID
+  5
+2BC
+330
+2B2
+100
+AcDbEntity
+  8
+尺寸标注
+100
+AcDbTrace
+ 10
+157.0
+ 20
+303.0
+ 30
+0.0
+ 11
+156.72
+ 21
+299.5
+ 31
+0.0
+ 12
+157.0
+ 22
+299.88
+ 32
+0.0
+ 13
+157.0
+ 23
+299.88
+ 33
+0.0
+  0
+TEXT
+  5
+2BD
+330
+2B2
+100
+AcDbEntity
+  8
+尺寸标注
+100
+AcDbText
+ 10
+153.4
+ 20
+251.531
+ 30
+0.0
+ 40
+3.5
+  1
+⌀102
+ 50
+90.0
+  7
+ISO_DIM
+ 72
+1
+ 11
+153.4
+ 21
+251.531
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+ENDBLK
+  5
+2B4
+330
+2B2
+100
+AcDbEntity
+  8
+0
+100
+AcDbBlockEnd
+  0
+BLOCK
+  5
+2C0
+330
+2BF
+100
+AcDbEntity
+  8
+0
+100
+AcDbBlockBegin
+  2
+*D4
+ 70
+1
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+  3
+*D4
+  1
+
+  0
+LINE
+  5
+2C2
+330
+2BF
+100
+AcDbEntity
+  8
+尺寸标注
+100
+AcDbLine
+ 10
+146.0
+ 20
+189.0
+ 30
+0.0
+ 11
+168.0
+ 21
+189.0
+ 31
+0.0
+  0
+LINE
+  5
+2C3
+330
+2BF
+100
+AcDbEntity
+  8
+尺寸标注
+100
+AcDbLine
+ 10
+146.0
+ 20
+315.0
+ 30
+0.0
+ 11
+168.0
+ 21
+315.0
+ 31
+0.0
+  0
+LINE
+  5
+2C4
+330
+2BF
+100
+AcDbEntity
+  8
+尺寸标注
+100
+AcDbLine
+ 10
+166.0
+ 20
+252.0
+ 30
+0.0
+ 11
+166.0
+ 21
+189.0
+ 31
+0.0
+  0
+SOLID
+  5
+2C5
+330
+2BF
+100
+AcDbEntity
+  8
+尺寸标注
+100
+AcDbTrace
+ 10
+166.0
+ 20
+189.0
+ 30
+0.0
+ 11
+165.72
+ 21
+192.5
+ 31
+0.0
+ 12
+166.0
+ 22
+192.12
+ 32
+0.0
+ 13
+166.0
+ 23
+192.12
+ 33
+0.0
+  0
+SOLID
+  5
+2C6
+330
+2BF
+100
+AcDbEntity
+  8
+尺寸标注
+100
+AcDbTrace
+ 10
+166.0
+ 20
+189.0
+ 30
+0.0
+ 11
+166.28
+ 21
+192.5
+ 31
+0.0
+ 12
+166.0
+ 22
+192.12
+ 32
+0.0
+ 13
+166.0
+ 23
+192.12
+ 33
+0.0
+  0
+LINE
+  5
+2C7
+330
+2BF
+100
+AcDbEntity
+  8
+尺寸标注
+100
+AcDbLine
+ 10
+166.0
+ 20
+252.0
+ 30
+0.0
+ 11
+166.0
+ 21
+315.0
+ 31
+0.0
+  0
+SOLID
+  5
+2C8
+330
+2BF
+100
+AcDbEntity
+  8
+尺寸标注
+100
+AcDbTrace
+ 10
+166.0
+ 20
+315.0
+ 30
+0.0
+ 11
+166.28
+ 21
+311.5
+ 31
+0.0
+ 12
+166.0
+ 22
+311.88
+ 32
+0.0
+ 13
+166.0
+ 23
+311.88
+ 33
+0.0
+  0
+SOLID
+  5
+2C9
+330
+2BF
+100
+AcDbEntity
+  8
+尺寸标注
+100
+AcDbTrace
+ 10
+166.0
+ 20
+315.0
+ 30
+0.0
+ 11
+165.72
+ 21
+311.5
+ 31
+0.0
+ 12
+166.0
+ 22
+311.88
+ 32
+0.0
+ 13
+166.0
+ 23
+311.88
+ 33
+0.0
+  0
+TEXT
+  5
+2CA
+330
+2BF
+100
+AcDbEntity
+  8
+尺寸标注
+100
+AcDbText
+ 10
+162.4
+ 20
+251.531
+ 30
+0.0
+ 40
+3.5
+  1
+⌀126
+ 50
+90.0
+  7
+ISO_DIM
+ 72
+1
+ 11
+162.4
+ 21
+251.531
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+ENDBLK
+  5
+2C1
+330
+2BF
+100
+AcDbEntity
+  8
+0
+100
+AcDbBlockEnd
+  0
+BLOCK
+  5
+2CD
+330
+2CC
+100
+AcDbEntity
+  8
+0
+100
+AcDbBlockBegin
+  2
+*D5
+ 70
+1
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+  3
+*D5
+  1
+
+  0
+LINE
+  5
+2CF
+330
+2CC
+100
+AcDbEntity
+  8
+尺寸标注
+100
+AcDbLine
+ 10
+60.0
+ 20
+343.9473684210526
+ 30
+0.0
+ 11
+60.0
+ 21
+388.0
+ 31
+0.0
+  0
+LINE
+  5
+2D0
+330
+2CC
+100
+AcDbEntity
+  8
+尺寸标注
+100
+AcDbLine
+ 10
+146.0
+ 20
+343.9473684210526
+ 30
+0.0
+ 11
+146.0
+ 21
+388.0
+ 31
+0.0
+  0
+LINE
+  5
+2D1
+330
+2CC
+100
+AcDbEntity
+  8
+尺寸标注
+100
+AcDbLine
+ 10
+103.0
+ 20
+386.0
+ 30
+0.0
+ 11
+60.0
+ 21
+386.0
+ 31
+0.0
+  0
+SOLID
+  5
+2D2
+330
+2CC
+100
+AcDbEntity
+  8
+尺寸标注
+100
+AcDbTrace
+ 10
+60.0
+ 20
+386.0
+ 30
+0.0
+ 11
+63.5
+ 21
+386.28
+ 31
+0.0
+ 12
+63.12
+ 22
+386.0
+ 32
+0.0
+ 13
+63.12
+ 23
+386.0
+ 33
+0.0
+  0
+SOLID
+  5
+2D3
+330
+2CC
+100
+AcDbEntity
+  8
+尺寸标注
+100
+AcDbTrace
+ 10
+60.0
+ 20
+386.0
+ 30
+0.0
+ 11
+63.5
+ 21
+385.72
+ 31
+0.0
+ 12
+63.12
+ 22
+386.0
+ 32
+0.0
+ 13
+63.12
+ 23
+386.0
+ 33
+0.0
+  0
+LINE
+  5
+2D4
+330
+2CC
+100
+AcDbEntity
+  8
+尺寸标注
+100
+AcDbLine
+ 10
+103.0
+ 20
+386.0
+ 30
+0.0
+ 11
+146.0
+ 21
+386.0
+ 31
+0.0
+  0
+SOLID
+  5
+2D5
+330
+2CC
+100
+AcDbEntity
+  8
+尺寸标注
+100
+AcDbTrace
+ 10
+146.0
+ 20
+386.0
+ 30
+0.0
+ 11
+142.5
+ 21
+385.72
+ 31
+0.0
+ 12
+142.88
+ 22
+386.0
+ 32
+0.0
+ 13
+142.88
+ 23
+386.0
+ 33
+0.0
+  0
+SOLID
+  5
+2D6
+330
+2CC
+100
+AcDbEntity
+  8
+尺寸标注
+100
+AcDbTrace
+ 10
+146.0
+ 20
+386.0
+ 30
+0.0
+ 11
+142.5
+ 21
+386.28
+ 31
+0.0
+ 12
+142.88
+ 22
+386.0
+ 32
+0.0
+ 13
+142.88
+ 23
+386.0
+ 33
+0.0
+  0
+TEXT
+  5
+2D7
+330
+2CC
+100
+AcDbEntity
+  8
+尺寸标注
+100
+AcDbText
+ 10
+102.531
+ 20
+389.6
+ 30
+0.0
+ 40
+3.5
+  1
+86 ±0.10
+  7
+ISO_DIM
+ 72
+1
+ 11
+102.531
+ 21
+389.6
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+ENDBLK
+  5
+2CE
+330
+2CC
+100
+AcDbEntity
+  8
+0
+100
+AcDbBlockEnd
+  0
+BLOCK
+  5
+2DA
+330
+2D9
+100
+AcDbEntity
+  8
+0
+100
+AcDbBlockBegin
+  2
+*D6
+ 70
+1
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+  3
+*D6
+  1
+
+  0
+LINE
+  5
+2DC
+330
+2D9
+100
+AcDbEntity
+  8
+尺寸标注
+100
+AcDbLine
+ 10
+60.0
+ 20
+160.05263157894737
+ 30
+0.0
+ 11
+60.0
+ 21
+127.0
+ 31
+0.0
+  0
+LINE
+  5
+2DD
+330
+2D9
+100
+AcDbEntity
+  8
+尺寸标注
+100
+AcDbLine
+ 10
+91.0
+ 20
+180.0
+ 30
+0.0
+ 11
+91.0
+ 21
+127.0
+ 31
+0.0
+  0
+LINE
+  5
+2DE
+330
+2D9
+100
+AcDbEntity
+  8
+尺寸标注
+100
+AcDbLine
+ 10
+75.5
+ 20
+129.0
+ 30
+0.0
+ 11
+60.0
+ 21
+129.0
+ 31
+0.0
+  0
+SOLID
+  5
+2DF
+330
+2D9
+100
+AcDbEntity
+  8
+尺寸标注
+100
+AcDbTrace
+ 10
+60.0
+ 20
+129.0
+ 30
+0.0
+ 11
+63.5
+ 21
+129.28
+ 31
+0.0
+ 12
+63.12
+ 22
+129.0
+ 32
+0.0
+ 13
+63.12
+ 23
+129.0
+ 33
+0.0
+  0
+SOLID
+  5
+2E0
+330
+2D9
+100
+AcDbEntity
+  8
+尺寸标注
+100
+AcDbTrace
+ 10
+60.0
+ 20
+129.0
+ 30
+0.0
+ 11
+63.5
+ 21
+128.72
+ 31
+0.0
+ 12
+63.12
+ 22
+129.0
+ 32
+0.0
+ 13
+63.12
+ 23
+129.0
+ 33
+0.0
+  0
+LINE
+  5
+2E1
+330
+2D9
+100
+AcDbEntity
+  8
+尺寸标注
+100
+AcDbLine
+ 10
+75.5
+ 20
+129.0
+ 30
+0.0
+ 11
+91.0
+ 21
+129.0
+ 31
+0.0
+  0
+SOLID
+  5
+2E2
+330
+2D9
+100
+AcDbEntity
+  8
+尺寸标注
+100
+AcDbTrace
+ 10
+91.0
+ 20
+129.0
+ 30
+0.0
+ 11
+87.5
+ 21
+128.72
+ 31
+0.0
+ 12
+87.88
+ 22
+129.0
+ 32
+0.0
+ 13
+87.88
+ 23
+129.0
+ 33
+0.0
+  0
+SOLID
+  5
+2E3
+330
+2D9
+100
+AcDbEntity
+  8
+尺寸标注
+100
+AcDbTrace
+ 10
+91.0
+ 20
+129.0
+ 30
+0.0
+ 11
+87.5
+ 21
+129.28
+ 31
+0.0
+ 12
+87.88
+ 22
+129.0
+ 32
+0.0
+ 13
+87.88
+ 23
+129.0
+ 33
+0.0
+  0
+TEXT
+  5
+2E4
+330
+2D9
+100
+AcDbEntity
+  8
+尺寸标注
+100
+AcDbText
+ 10
+75.031
+ 20
+132.6
+ 30
+0.0
+ 40
+3.5
+  1
+31
+  7
+ISO_DIM
+ 72
+1
+ 11
+75.031
+ 21
+132.6
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+ENDBLK
+  5
+2DB
+330
+2D9
+100
+AcDbEntity
+  8
+0
+100
+AcDbBlockEnd
+  0
+BLOCK
+  5
+2E7
+330
+2E6
+100
+AcDbEntity
+  8
+0
+100
+AcDbBlockBegin
+  2
+*D7
+ 70
+1
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+  3
+*D7
+  1
+
+  0
+LINE
+  5
+2E9
+330
+2E6
+100
+AcDbEntity
+  8
+尺寸标注
+100
+AcDbLine
+ 10
+115.0
+ 20
+180.0
+ 30
+0.0
+ 11
+115.0
+ 21
+127.0
+ 31
+0.0
+  0
+LINE
+  5
+2EA
+330
+2E6
+100
+AcDbEntity
+  8
+尺寸标注
+100
+AcDbLine
+ 10
+103.0
+ 20
+129.0
+ 30
+0.0
+ 11
+91.0
+ 21
+129.0
+ 31
+0.0
+  0
+SOLID
+  5
+2EB
+330
+2E6
+100
+AcDbEntity
+  8
+尺寸标注
+100
+AcDbTrace
+ 10
+91.0
+ 20
+129.0
+ 30
+0.0
+ 11
+94.5
+ 21
+129.28
+ 31
+0.0
+ 12
+94.12
+ 22
+129.0
+ 32
+0.0
+ 13
+94.12
+ 23
+129.0
+ 33
+0.0
+  0
+SOLID
+  5
+2EC
+330
+2E6
+100
+AcDbEntity
+  8
+尺寸标注
+100
+AcDbTrace
+ 10
+91.0
+ 20
+129.0
+ 30
+0.0
+ 11
+94.5
+ 21
+128.72
+ 31
+0.0
+ 12
+94.12
+ 22
+129.0
+ 32
+0.0
+ 13
+94.12
+ 23
+129.0
+ 33
+0.0
+  0
+LINE
+  5
+2ED
+330
+2E6
+100
+AcDbEntity
+  8
+尺寸标注
+100
+AcDbLine
+ 10
+103.0
+ 20
+129.0
+ 30
+0.0
+ 11
+115.0
+ 21
+129.0
+ 31
+0.0
+  0
+SOLID
+  5
+2EE
+330
+2E6
+100
+AcDbEntity
+  8
+尺寸标注
+100
+AcDbTrace
+ 10
+115.0
+ 20
+129.0
+ 30
+0.0
+ 11
+111.5
+ 21
+128.72
+ 31
+0.0
+ 12
+111.88
+ 22
+129.0
+ 32
+0.0
+ 13
+111.88
+ 23
+129.0
+ 33
+0.0
+  0
+SOLID
+  5
+2EF
+330
+2E6
+100
+AcDbEntity
+  8
+尺寸标注
+100
+AcDbTrace
+ 10
+115.0
+ 20
+129.0
+ 30
+0.0
+ 11
+111.5
+ 21
+129.28
+ 31
+0.0
+ 12
+111.88
+ 22
+129.0
+ 32
+0.0
+ 13
+111.88
+ 23
+129.0
+ 33
+0.0
+  0
+TEXT
+  5
+2F0
+330
+2E6
+100
+AcDbEntity
+  8
+尺寸标注
+100
+AcDbText
+ 10
+102.531
+ 20
+132.6
+ 30
+0.0
+ 40
+3.5
+  1
+24
+  7
+ISO_DIM
+ 72
+1
+ 11
+102.531
+ 21
+132.6
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+ENDBLK
+  5
+2E8
+330
+2E6
+100
+AcDbEntity
+  8
+0
+100
+AcDbBlockEnd
+  0
+BLOCK
+  5
+30A
+330
+309
+100
+AcDbEntity
+  8
+0
+100
+AcDbBlockBegin
+  2
+*D8
+ 70
+1
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+  3
+*D8
+  1
+
+  0
+LINE
+  5
+30C
+330
+309
+100
+AcDbEntity
+  8
+尺寸标注
+100
+AcDbLine
+ 10
+128.0
+ 20
+314.0
+ 30
+0.0
+ 11
+115.87867965644035
+ 21
+326.12132034355966
+ 31
+0.0
+  0
+SOLID
+  5
+30D
+330
+309
+100
+AcDbEntity
+  8
+尺寸标注
+100
+AcDbTrace
+ 10
+115.87867965644035
+ 20
+326.12132034355966
+ 30
+0.0
+ 11
+118.55154328932551
+ 21
+323.844436508139
+ 31
+0.0
+ 12
+118.08485281374239
+ 22
+323.9151471862576
+ 32
+0.0
+ 13
+118.08485281374239
+ 23
+323.9151471862576
+ 33
+0.0
+  0
+SOLID
+  5
+30E
+330
+309
+100
+AcDbEntity
+  8
+尺寸标注
+100
+AcDbTrace
+ 10
+115.87867965644035
+ 20
+326.12132034355966
+ 30
+0.0
+ 11
+118.15556349186105
+ 21
+323.44845671067446
+ 31
+0.0
+ 12
+118.08485281374239
+ 22
+323.9151471862576
+ 32
+0.0
+ 13
+118.08485281374239
+ 23
+323.9151471862576
+ 33
+0.0
+  0
+LINE
+  5
+30F
+330
+309
+100
+AcDbEntity
+  8
+尺寸标注
+100
+AcDbLine
+ 10
+128.0
+ 20
+314.0
+ 30
+0.0
+ 11
+140.0
+ 21
+314.0
+ 31
+0.0
+  0
+TEXT
+  5
+310
+330
+309
+100
+AcDbEntity
+  8
+尺寸标注
+100
+AcDbText
+ 10
+133.531
+ 20
+317.5
+ 30
+0.0
+ 40
+3.5
+  1
+R3
+  7
+ISO_DIM
+ 72
+1
+ 11
+133.531
+ 21
+317.5
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+ENDBLK
+  5
+30B
+330
+309
+100
+AcDbEntity
+  8
+0
+100
+AcDbBlockEnd
+  0
+BLOCK
+  5
+31F
+330
+31E
+100
+AcDbEntity
+  8
+0
+100
+AcDbBlockBegin
+  2
+*D9
+ 70
+1
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+  3
+*D9
+  1
+
+  0
+LINE
+  5
+321
+330
+31E
+100
+AcDbEntity
+  8
+尺寸标注
+100
+AcDbLine
+ 10
+244.0
+ 20
+252.0
+ 30
+0.0
+ 11
+244.0
+ 21
+111.0
+ 31
+0.0
+  0
+LINE
+  5
+322
+330
+31E
+100
+AcDbEntity
+  8
+尺寸标注
+100
+AcDbLine
+ 10
+314.0
+ 20
+252.0
+ 30
+0.0
+ 11
+314.0
+ 21
+111.0
+ 31
+0.0
+  0
+LINE
+  5
+323
+330
+31E
+100
+AcDbEntity
+  8
+尺寸标注
+100
+AcDbLine
+ 10
+279.0
+ 20
+113.0
+ 30
+0.0
+ 11
+244.0
+ 21
+113.0
+ 31
+0.0
+  0
+SOLID
+  5
+324
+330
+31E
+100
+AcDbEntity
+  8
+尺寸标注
+100
+AcDbTrace
+ 10
+244.0
+ 20
+113.0
+ 30
+0.0
+ 11
+247.5
+ 21
+113.28
+ 31
+0.0
+ 12
+247.12
+ 22
+113.0
+ 32
+0.0
+ 13
+247.12
+ 23
+113.0
+ 33
+0.0
+  0
+SOLID
+  5
+325
+330
+31E
+100
+AcDbEntity
+  8
+尺寸标注
+100
+AcDbTrace
+ 10
+244.0
+ 20
+113.0
+ 30
+0.0
+ 11
+247.5
+ 21
+112.72
+ 31
+0.0
+ 12
+247.12
+ 22
+113.0
+ 32
+0.0
+ 13
+247.12
+ 23
+113.0
+ 33
+0.0
+  0
+LINE
+  5
+326
+330
+31E
+100
+AcDbEntity
+  8
+尺寸标注
+100
+AcDbLine
+ 10
+279.0
+ 20
+113.0
+ 30
+0.0
+ 11
+314.0
+ 21
+113.0
+ 31
+0.0
+  0
+SOLID
+  5
+327
+330
+31E
+100
+AcDbEntity
+  8
+尺寸标注
+100
+AcDbTrace
+ 10
+314.0
+ 20
+113.0
+ 30
+0.0
+ 11
+310.5
+ 21
+112.72
+ 31
+0.0
+ 12
+310.88
+ 22
+113.0
+ 32
+0.0
+ 13
+310.88
+ 23
+113.0
+ 33
+0.0
+  0
+SOLID
+  5
+328
+330
+31E
+100
+AcDbEntity
+  8
+尺寸标注
+100
+AcDbTrace
+ 10
+314.0
+ 20
+113.0
+ 30
+0.0
+ 11
+310.5
+ 21
+113.28
+ 31
+0.0
+ 12
+310.88
+ 22
+113.0
+ 32
+0.0
+ 13
+310.88
+ 23
+113.0
+ 33
+0.0
+  0
+TEXT
+  5
+329
+330
+31E
+100
+AcDbEntity
+  8
+尺寸标注
+100
+AcDbText
+ 10
+278.531
+ 20
+116.6
+ 30
+0.0
+ 40
+3.5
+  1
+⌀70 H7
+  7
+ISO_DIM
+ 72
+1
+ 11
+278.531
+ 21
+116.6
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+ENDBLK
+  5
+320
+330
+31E
+100
+AcDbEntity
+  8
+0
+100
+AcDbBlockEnd
+  0
+BLOCK
+  5
+335
+330
+334
+100
+AcDbEntity
+  8
+0
+100
+AcDbBlockBegin
+  2
+*D10
+ 70
+1
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+  3
+*D10
+  1
+
+  0
+LINE
+  5
+337
+330
+334
+100
+AcDbEntity
+  8
+尺寸标注
+100
+AcDbLine
+ 10
+369.0
+ 20
+171.0
+ 30
+0.0
+ 11
+344.05548047910946
+ 21
+245.83355856267167
+ 31
+0.0
+  0
+SOLID
+  5
+338
+330
+334
+100
+AcDbEntity
+  8
+尺寸标注
+100
+AcDbTrace
+ 10
+344.05548047910946
+ 20
+245.83355856267167
+ 30
+0.0
+ 11
+345.42790898362256
+ 21
+242.60171079397958
+ 31
+0.0
+ 12
+345.042111109082
+ 22
+242.87366667275407
+ 32
+0.0
+ 13
+345.042111109082
+ 23
+242.87366667275407
+ 33
+0.0
+  0
+SOLID
+  5
+339
+330
+334
+100
+AcDbEntity
+  8
+尺寸标注
+100
+AcDbTrace
+ 10
+344.05548047910946
+ 20
+245.83355856267167
+ 30
+0.0
+ 11
+344.89664633671424
+ 21
+242.42462324501014
+ 31
+0.0
+ 12
+345.042111109082
+ 22
+242.87366667275407
+ 32
+0.0
+ 13
+345.042111109082
+ 23
+242.87366667275407
+ 33
+0.0
+  0
+LINE
+  5
+33A
+330
+334
+100
+AcDbEntity
+  8
+尺寸标注
+100
+AcDbLine
+ 10
+369.0
+ 20
+171.0
+ 30
+0.0
+ 11
+413.0
+ 21
+171.0
+ 31
+0.0
+  0
+TEXT
+  5
+33B
+330
+334
+100
+AcDbEntity
+  8
+尺寸标注
+100
+AcDbText
+ 10
+390.531
+ 20
+174.5
+ 30
+0.0
+ 40
+3.5
+  1
+4×⌀13 EQS
+  7
+ISO_DIM
+ 72
+1
+ 11
+390.531
+ 21
+174.5
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+ENDBLK
+  5
+336
+330
+334
+100
+AcDbEntity
+  8
+0
+100
+AcDbBlockEnd
+  0
+BLOCK
+  5
+34E
+330
+34D
+100
+AcDbEntity
+  8
+0
+100
+AcDbBlockBegin
+  2
+*D11
+ 70
+1
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+  3
+*D11
+  1
+
+  0
+LINE
+  5
+350
+330
+34D
+100
+AcDbEntity
+  8
+尺寸标注
+100
+AcDbLine
+ 10
+172.0
+ 20
+378.0
+ 30
+0.0
+ 11
+192.58747157560103
+ 21
+362.7831731832514
+ 31
+0.0
+  0
+SOLID
+  5
+351
+330
+34D
+100
+AcDbEntity
+  8
+尺寸标注
+100
+AcDbTrace
+ 10
+192.58747157560103
+ 20
+362.7831731832514
+ 30
+0.0
+ 11
+189.60642558336542
+ 21
+364.63837257743415
+ 31
+0.0
+ 12
+190.07844201422608
+ 22
+364.63767329383285
+ 32
+0.0
+ 13
+190.07844201422608
+ 23
+364.63767329383285
+ 33
+0.0
+  0
+SOLID
+  5
+352
+330
+34D
+100
+AcDbEntity
+  8
+尺寸标注
+100
+AcDbTrace
+ 10
+192.58747157560103
+ 20
+362.7831731832514
+ 30
+0.0
+ 11
+189.93928457757238
+ 21
+365.0887112166553
+ 31
+0.0
+ 12
+190.07844201422608
+ 22
+364.63767329383285
+ 32
+0.0
+ 13
+190.07844201422608
+ 23
+364.63767329383285
+ 33
+0.0
+  0
+LINE
+  5
+353
+330
+34D
+100
+AcDbEntity
+  8
+尺寸标注
+100
+AcDbLine
+ 10
+172.0
+ 20
+378.0
+ 30
+0.0
+ 11
+148.0
+ 21
+378.0
+ 31
+0.0
+  0
+TEXT
+  5
+354
+330
+34D
+100
+AcDbEntity
+  8
+尺寸标注
+100
+AcDbText
+ 10
+155.01774242424244
+ 20
+380.95
+ 30
+0.0
+ 40
+3.5
+  1
+R0.3
+  7
+ISO_DIM
+ 72
+1
+ 11
+155.01774242424244
+ 21
+380.95
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+355
+330
+34D
+100
+AcDbEntity
+  8
+尺寸标注
+100
+AcDbText
+ 10
+164.43564393939394
+ 20
+384.1
+ 30
+0.0
+ 40
+2.5
+  1
++0.10
+  7
+ISO_DIM
+ 72
+1
+ 11
+164.43564393939394
+ 21
+384.1
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+356
+330
+34D
+100
+AcDbEntity
+  8
+尺寸标注
+100
+AcDbText
+ 10
+164.69511363636363
+ 20
+380.5
+ 30
+0.0
+ 40
+2.5
+  1
+-0.05
+  7
+ISO_DIM
+ 72
+1
+ 11
+164.69511363636363
+ 21
+380.5
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+ENDBLK
+  5
+34F
+330
+34D
+100
+AcDbEntity
+  8
+0
+100
+AcDbBlockEnd
+  0
+BLOCK
+  5
+359
+330
+358
+100
+AcDbEntity
+  8
+0
+100
+AcDbBlockBegin
+  2
+*D12
+ 70
+1
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+  3
+*D12
+  1
+
+  0
+LINE
+  5
+35B
+330
+358
+100
+AcDbEntity
+  8
+尺寸标注
+100
+AcDbLine
+ 10
+279.0
+ 20
+377.0
+ 30
+0.0
+ 11
+269.0
+ 21
+377.0
+ 31
+0.0
+  0
+SOLID
+  5
+35C
+330
+358
+100
+AcDbEntity
+  8
+尺寸标注
+100
+AcDbTrace
+ 10
+269.0
+ 20
+377.0
+ 30
+0.0
+ 11
+272.5
+ 21
+377.28
+ 31
+0.0
+ 12
+272.12
+ 22
+377.0
+ 32
+0.0
+ 13
+272.12
+ 23
+377.0
+ 33
+0.0
+  0
+SOLID
+  5
+35D
+330
+358
+100
+AcDbEntity
+  8
+尺寸标注
+100
+AcDbTrace
+ 10
+269.0
+ 20
+377.0
+ 30
+0.0
+ 11
+272.5
+ 21
+376.72
+ 31
+0.0
+ 12
+272.12
+ 22
+377.0
+ 32
+0.0
+ 13
+272.12
+ 23
+377.0
+ 33
+0.0
+  0
+LINE
+  5
+35E
+330
+358
+100
+AcDbEntity
+  8
+尺寸标注
+100
+AcDbLine
+ 10
+279.0
+ 20
+377.0
+ 30
+0.0
+ 11
+289.0
+ 21
+377.0
+ 31
+0.0
+  0
+TEXT
+  5
+35F
+330
+358
+100
+AcDbEntity
+  8
+尺寸标注
+100
+AcDbText
+ 10
+278.531
+ 20
+380.6
+ 30
+0.0
+ 40
+3.5
+  1
+20 JS9
+  7
+ISO_DIM
+ 72
+1
+ 11
+278.531
+ 21
+380.6
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+ENDBLK
+  5
+35A
+330
+358
+100
+AcDbEntity
+  8
+0
+100
+AcDbBlockEnd
+  0
+BLOCK
+  5
+366
+330
+365
+100
+AcDbEntity
+  8
+0
+100
+AcDbBlockBegin
+  2
+*D13
+ 70
+1
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+  3
+*D13
+  1
+
+  0
+LINE
+  5
+368
+330
+365
+100
+AcDbEntity
+  8
+尺寸标注
+100
+AcDbLine
+ 10
+279.0
+ 20
+217.0
+ 30
+0.0
+ 11
+409.0
+ 21
+217.0
+ 31
+0.0
+  0
+LINE
+  5
+369
+330
+365
+100
+AcDbEntity
+  8
+尺寸标注
+100
+AcDbLine
+ 10
+290.0
+ 20
+291.9
+ 30
+0.0
+ 11
+409.0
+ 21
+291.9
+ 31
+0.0
+  0
+LINE
+  5
+36A
+330
+365
+100
+AcDbEntity
+  8
+尺寸标注
+100
+AcDbLine
+ 10
+407.0
+ 20
+254.45
+ 30
+0.0
+ 11
+407.0
+ 21
+217.0
+ 31
+0.0
+  0
+SOLID
+  5
+36B
+330
+365
+100
+AcDbEntity
+  8
+尺寸标注
+100
+AcDbTrace
+ 10
+407.0
+ 20
+217.0
+ 30
+0.0
+ 11
+406.72
+ 21
+220.5
+ 31
+0.0
+ 12
+407.0
+ 22
+220.12
+ 32
+0.0
+ 13
+407.0
+ 23
+220.12
+ 33
+0.0
+  0
+SOLID
+  5
+36C
+330
+365
+100
+AcDbEntity
+  8
+尺寸标注
+100
+AcDbTrace
+ 10
+407.0
+ 20
+217.0
+ 30
+0.0
+ 11
+407.28
+ 21
+220.5
+ 31
+0.0
+ 12
+407.0
+ 22
+220.12
+ 32
+0.0
+ 13
+407.0
+ 23
+220.12
+ 33
+0.0
+  0
+LINE
+  5
+36D
+330
+365
+100
+AcDbEntity
+  8
+尺寸标注
+100
+AcDbLine
+ 10
+407.0
+ 20
+254.45
+ 30
+0.0
+ 11
+407.0
+ 21
+291.9
+ 31
+0.0
+  0
+SOLID
+  5
+36E
+330
+365
+100
+AcDbEntity
+  8
+尺寸标注
+100
+AcDbTrace
+ 10
+407.0
+ 20
+291.9
+ 30
+0.0
+ 11
+407.28
+ 21
+288.4
+ 31
+0.0
+ 12
+407.0
+ 22
+288.78
+ 32
+0.0
+ 13
+407.0
+ 23
+288.78
+ 33
+0.0
+  0
+SOLID
+  5
+36F
+330
+365
+100
+AcDbEntity
+  8
+尺寸标注
+100
+AcDbTrace
+ 10
+407.0
+ 20
+291.9
+ 30
+0.0
+ 11
+406.72
+ 21
+288.4
+ 31
+0.0
+ 12
+407.0
+ 22
+288.78
+ 32
+0.0
+ 13
+407.0
+ 23
+288.78
+ 33
+0.0
+  0
+TEXT
+  5
+370
+330
+365
+100
+AcDbEntity
+  8
+尺寸标注
+100
+AcDbText
+ 10
+403.55
+ 20
+249.46774242424243
+ 30
+0.0
+ 40
+3.5
+  1
+74.9
+ 50
+90.0
+  7
+ISO_DIM
+ 72
+1
+ 11
+403.55
+ 21
+249.46774242424243
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+371
+330
+365
+100
+AcDbEntity
+  8
+尺寸标注
+100
+AcDbText
+ 10
+400.4
+ 20
+259.14511363636365
+ 30
+0.0
+ 40
+2.5
+  1
++0.20
+ 50
+90.0
+  7
+ISO_DIM
+ 72
+1
+ 11
+400.4
+ 21
+259.14511363636365
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+372
+330
+365
+100
+AcDbEntity
+  8
+尺寸标注
+100
+AcDbText
+ 10
+404.0
+ 20
+257.8506060606061
+ 30
+0.0
+ 40
+2.5
+  1
+0
+ 50
+90.0
+  7
+ISO_DIM
+ 72
+1
+ 11
+404.0
+ 21
+257.8506060606061
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+ENDBLK
+  5
+367
+330
+365
+100
+AcDbEntity
+  8
+0
+100
+AcDbBlockEnd
+  0
+ENDSEC
+  0
+SECTION
+  2
+ENTITIES
+  0
+LINE
+  5
+A1
+330
+17
+100
+AcDbEntity
+  8
+图框
+100
+AcDbLine
+ 10
+25.0
+ 20
+10.0
+ 30
+0.0
+ 11
+584.0
+ 21
+10.0
+ 31
+0.0
+  0
+LINE
+  5
+A2
+330
+17
+100
+AcDbEntity
+  8
+图框
+100
+AcDbLine
+ 10
+584.0
+ 20
+10.0
+ 30
+0.0
+ 11
+584.0
+ 21
+410.0
+ 31
+0.0
+  0
+LINE
+  5
+A3
+330
+17
+100
+AcDbEntity
+  8
+图框
+100
+AcDbLine
+ 10
+584.0
+ 20
+410.0
+ 30
+0.0
+ 11
+25.0
+ 21
+410.0
+ 31
+0.0
+  0
+LINE
+  5
+A4
+330
+17
+100
+AcDbEntity
+  8
+图框
+100
+AcDbLine
+ 10
+25.0
+ 20
+410.0
+ 30
+0.0
+ 11
+25.0
+ 21
+10.0
+ 31
+0.0
+  0
+LINE
+  5
+A5
+330
+17
+100
+AcDbEntity
+  8
+轮廓线
+100
+AcDbLine
+ 10
+0.0
+ 20
+210.0
+ 30
+0.0
+ 11
+30.0
+ 21
+210.0
+ 31
+0.0
+  0
+LINE
+  5
+A6
+330
+17
+100
+AcDbEntity
+  8
+轮廓线
+100
+AcDbLine
+ 10
+594.0
+ 20
+210.0
+ 30
+0.0
+ 11
+579.0
+ 21
+210.0
+ 31
+0.0
+  0
+LINE
+  5
+A7
+330
+17
+100
+AcDbEntity
+  8
+轮廓线
+100
+AcDbLine
+ 10
+297.0
+ 20
+0.0
+ 30
+0.0
+ 11
+297.0
+ 21
+15.0
+ 31
+0.0
+  0
+LINE
+  5
+A8
+330
+17
+100
+AcDbEntity
+  8
+轮廓线
+100
+AcDbLine
+ 10
+297.0
+ 20
+420.0
+ 30
+0.0
+ 11
+297.0
+ 21
+405.0
+ 31
+0.0
+  0
+LINE
+  5
+A9
+330
+17
+100
+AcDbEntity
+  8
+图签
+100
+AcDbLine
+ 10
+404.0
+ 20
+66.0
+ 30
+0.0
+ 11
+584.0
+ 21
+66.0
+ 31
+0.0
+  0
+LINE
+  5
+AA
+330
+17
+100
+AcDbEntity
+  8
+图签
+100
+AcDbLine
+ 10
+404.0
+ 20
+10.0
+ 30
+0.0
+ 11
+404.0
+ 21
+66.0
+ 31
+0.0
+  0
+LINE
+  5
+AB
+330
+17
+100
+AcDbEntity
+  8
+图签
+100
+AcDbLine
+ 10
+484.0
+ 20
+10.0
+ 30
+0.0
+ 11
+484.0
+ 21
+66.0
+ 31
+0.0
+  0
+LINE
+  5
+AC
+330
+17
+100
+AcDbEntity
+  8
+图签
+100
+AcDbLine
+ 10
+534.0
+ 20
+10.0
+ 30
+0.0
+ 11
+534.0
+ 21
+66.0
+ 31
+0.0
+  0
+LINE
+  5
+AD
+330
+17
+100
+AcDbEntity
+  8
+表格细线
+100
+AcDbLine
+ 10
+404.0
+ 20
+17.0
+ 30
+0.0
+ 11
+484.0
+ 21
+17.0
+ 31
+0.0
+  0
+LINE
+  5
+AE
+330
+17
+100
+AcDbEntity
+  8
+表格细线
+100
+AcDbLine
+ 10
+404.0
+ 20
+24.0
+ 30
+0.0
+ 11
+484.0
+ 21
+24.0
+ 31
+0.0
+  0
+LINE
+  5
+AF
+330
+17
+100
+AcDbEntity
+  8
+表格细线
+100
+AcDbLine
+ 10
+404.0
+ 20
+31.0
+ 30
+0.0
+ 11
+484.0
+ 21
+31.0
+ 31
+0.0
+  0
+LINE
+  5
+B0
+330
+17
+100
+AcDbEntity
+  8
+图签
+100
+AcDbLine
+ 10
+404.0
+ 20
+38.0
+ 30
+0.0
+ 11
+484.0
+ 21
+38.0
+ 31
+0.0
+  0
+LINE
+  5
+B1
+330
+17
+100
+AcDbEntity
+  8
+表格细线
+100
+AcDbLine
+ 10
+404.0
+ 20
+45.0
+ 30
+0.0
+ 11
+484.0
+ 21
+45.0
+ 31
+0.0
+  0
+LINE
+  5
+B2
+330
+17
+100
+AcDbEntity
+  8
+表格细线
+100
+AcDbLine
+ 10
+404.0
+ 20
+52.0
+ 30
+0.0
+ 11
+484.0
+ 21
+52.0
+ 31
+0.0
+  0
+LINE
+  5
+B3
+330
+17
+100
+AcDbEntity
+  8
+表格细线
+100
+AcDbLine
+ 10
+404.0
+ 20
+59.0
+ 30
+0.0
+ 11
+484.0
+ 21
+59.0
+ 31
+0.0
+  0
+LINE
+  5
+B4
+330
+17
+100
+AcDbEntity
+  8
+表格细线
+100
+AcDbLine
+ 10
+414.0
+ 20
+38.0
+ 30
+0.0
+ 11
+414.0
+ 21
+66.0
+ 31
+0.0
+  0
+LINE
+  5
+B5
+330
+17
+100
+AcDbEntity
+  8
+表格细线
+100
+AcDbLine
+ 10
+424.0
+ 20
+38.0
+ 30
+0.0
+ 11
+424.0
+ 21
+66.0
+ 31
+0.0
+  0
+LINE
+  5
+B6
+330
+17
+100
+AcDbEntity
+  8
+表格细线
+100
+AcDbLine
+ 10
+440.0
+ 20
+38.0
+ 30
+0.0
+ 11
+440.0
+ 21
+66.0
+ 31
+0.0
+  0
+LINE
+  5
+B7
+330
+17
+100
+AcDbEntity
+  8
+表格细线
+100
+AcDbLine
+ 10
+456.0
+ 20
+38.0
+ 30
+0.0
+ 11
+456.0
+ 21
+66.0
+ 31
+0.0
+  0
+LINE
+  5
+B8
+330
+17
+100
+AcDbEntity
+  8
+表格细线
+100
+AcDbLine
+ 10
+468.0
+ 20
+38.0
+ 30
+0.0
+ 11
+468.0
+ 21
+66.0
+ 31
+0.0
+  0
+LINE
+  5
+B9
+330
+17
+100
+AcDbEntity
+  8
+表格细线
+100
+AcDbLine
+ 10
+416.0
+ 20
+10.0
+ 30
+0.0
+ 11
+416.0
+ 21
+38.0
+ 31
+0.0
+  0
+LINE
+  5
+BA
+330
+17
+100
+AcDbEntity
+  8
+表格细线
+100
+AcDbLine
+ 10
+428.0
+ 20
+10.0
+ 30
+0.0
+ 11
+428.0
+ 21
+38.0
+ 31
+0.0
+  0
+LINE
+  5
+BB
+330
+17
+100
+AcDbEntity
+  8
+表格细线
+100
+AcDbLine
+ 10
+444.0
+ 20
+10.0
+ 30
+0.0
+ 11
+444.0
+ 21
+38.0
+ 31
+0.0
+  0
+LINE
+  5
+BC
+330
+17
+100
+AcDbEntity
+  8
+表格细线
+100
+AcDbLine
+ 10
+456.0
+ 20
+10.0
+ 30
+0.0
+ 11
+456.0
+ 21
+38.0
+ 31
+0.0
+  0
+LINE
+  5
+BD
+330
+17
+100
+AcDbEntity
+  8
+表格细线
+100
+AcDbLine
+ 10
+468.0
+ 20
+10.0
+ 30
+0.0
+ 11
+468.0
+ 21
+38.0
+ 31
+0.0
+  0
+TEXT
+  5
+BE
+330
+17
+100
+AcDbEntity
+  8
+图签
+100
+AcDbText
+ 10
+409.0
+ 20
+41.5
+ 30
+0.0
+ 40
+2.44384765625
+  1
+标记
+  7
+ZH
+ 72
+1
+ 11
+409.0
+ 21
+41.5
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+BF
+330
+17
+100
+AcDbEntity
+  8
+图签
+100
+AcDbText
+ 10
+419.0
+ 20
+41.5
+ 30
+0.0
+ 40
+2.44384765625
+  1
+处数
+  7
+ZH
+ 72
+1
+ 11
+419.0
+ 21
+41.5
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+C0
+330
+17
+100
+AcDbEntity
+  8
+图签
+100
+AcDbText
+ 10
+432.0
+ 20
+41.5
+ 30
+0.0
+ 40
+2.44384765625
+  1
+分区
+  7
+ZH
+ 72
+1
+ 11
+432.0
+ 21
+41.5
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+C1
+330
+17
+100
+AcDbEntity
+  8
+图签
+100
+AcDbText
+ 10
+448.0
+ 20
+41.5
+ 30
+0.0
+ 40
+2.44384765625
+  1
+更改文件号
+  7
+ZH
+ 72
+1
+ 11
+448.0
+ 21
+41.5
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+C2
+330
+17
+100
+AcDbEntity
+  8
+图签
+100
+AcDbText
+ 10
+462.0
+ 20
+41.5
+ 30
+0.0
+ 40
+2.44384765625
+  1
+签名
+  7
+ZH
+ 72
+1
+ 11
+462.0
+ 21
+41.5
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+C3
+330
+17
+100
+AcDbEntity
+  8
+图签
+100
+AcDbText
+ 10
+476.0
+ 20
+41.5
+ 30
+0.0
+ 40
+2.44384765625
+  1
+年、月、日
+  7
+ZH
+ 72
+1
+ 11
+476.0
+ 21
+41.5
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+C4
+330
+17
+100
+AcDbEntity
+  8
+图签
+100
+AcDbText
+ 10
+410.0
+ 20
+34.5
+ 30
+0.0
+ 40
+2.44384765625
+  1
+设计
+  7
+ZH
+ 72
+1
+ 11
+410.0
+ 21
+34.5
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+C5
+330
+17
+100
+AcDbEntity
+  8
+图签
+100
+AcDbText
+ 10
+422.0
+ 20
+34.5
+ 30
+0.0
+ 40
+2.44384765625
+  1
+签名
+  7
+ZH
+ 72
+1
+ 11
+422.0
+ 21
+34.5
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+C6
+330
+17
+100
+AcDbEntity
+  8
+图签
+100
+AcDbText
+ 10
+436.0
+ 20
+34.5
+ 30
+0.0
+ 40
+2.44384765625
+  1
+年月日
+  7
+ZH
+ 72
+1
+ 11
+436.0
+ 21
+34.5
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+C7
+330
+17
+100
+AcDbEntity
+  8
+图签
+100
+AcDbText
+ 10
+450.0
+ 20
+34.5
+ 30
+0.0
+ 40
+2.44384765625
+  1
+标准化
+  7
+ZH
+ 72
+1
+ 11
+450.0
+ 21
+34.5
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+C8
+330
+17
+100
+AcDbEntity
+  8
+图签
+100
+AcDbText
+ 10
+462.0
+ 20
+34.5
+ 30
+0.0
+ 40
+2.44384765625
+  1
+签名
+  7
+ZH
+ 72
+1
+ 11
+462.0
+ 21
+34.5
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+C9
+330
+17
+100
+AcDbEntity
+  8
+图签
+100
+AcDbText
+ 10
+476.0
+ 20
+34.5
+ 30
+0.0
+ 40
+2.44384765625
+  1
+年月日
+  7
+ZH
+ 72
+1
+ 11
+476.0
+ 21
+34.5
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+CA
+330
+17
+100
+AcDbEntity
+  8
+图签
+100
+AcDbText
+ 10
+410.0
+ 20
+27.5
+ 30
+0.0
+ 40
+2.44384765625
+  1
+制图
+  7
+ZH
+ 72
+1
+ 11
+410.0
+ 21
+27.5
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+CB
+330
+17
+100
+AcDbEntity
+  8
+图签
+100
+AcDbText
+ 10
+410.0
+ 20
+20.5
+ 30
+0.0
+ 40
+2.44384765625
+  1
+审核
+  7
+ZH
+ 72
+1
+ 11
+410.0
+ 21
+20.5
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+CC
+330
+17
+100
+AcDbEntity
+  8
+图签
+100
+AcDbText
+ 10
+410.0
+ 20
+13.5
+ 30
+0.0
+ 40
+2.44384765625
+  1
+工艺
+  7
+ZH
+ 72
+1
+ 11
+410.0
+ 21
+13.5
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+CD
+330
+17
+100
+AcDbEntity
+  8
+图签
+100
+AcDbText
+ 10
+450.0
+ 20
+13.5
+ 30
+0.0
+ 40
+2.44384765625
+  1
+批准
+  7
+ZH
+ 72
+1
+ 11
+450.0
+ 21
+13.5
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+LINE
+  5
+CE
+330
+17
+100
+AcDbEntity
+  8
+图签
+100
+AcDbLine
+ 10
+484.0
+ 20
+38.0
+ 30
+0.0
+ 11
+534.0
+ 21
+38.0
+ 31
+0.0
+  0
+LINE
+  5
+CF
+330
+17
+100
+AcDbEntity
+  8
+图签
+100
+AcDbLine
+ 10
+484.0
+ 20
+28.0
+ 30
+0.0
+ 11
+534.0
+ 21
+28.0
+ 31
+0.0
+  0
+LINE
+  5
+D0
+330
+17
+100
+AcDbEntity
+  8
+图签
+100
+AcDbLine
+ 10
+484.0
+ 20
+19.0
+ 30
+0.0
+ 11
+534.0
+ 21
+19.0
+ 31
+0.0
+  0
+LINE
+  5
+D1
+330
+17
+100
+AcDbEntity
+  8
+图签
+100
+AcDbLine
+ 10
+510.0
+ 20
+19.0
+ 30
+0.0
+ 11
+510.0
+ 21
+38.0
+ 31
+0.0
+  0
+LINE
+  5
+D2
+330
+17
+100
+AcDbEntity
+  8
+图签
+100
+AcDbLine
+ 10
+522.0
+ 20
+19.0
+ 30
+0.0
+ 11
+522.0
+ 21
+38.0
+ 31
+0.0
+  0
+LINE
+  5
+D3
+330
+17
+100
+AcDbEntity
+  8
+表格细线
+100
+AcDbLine
+ 10
+490.5
+ 20
+19.0
+ 30
+0.0
+ 11
+490.5
+ 21
+28.0
+ 31
+0.0
+  0
+LINE
+  5
+D4
+330
+17
+100
+AcDbEntity
+  8
+表格细线
+100
+AcDbLine
+ 10
+497.0
+ 20
+19.0
+ 30
+0.0
+ 11
+497.0
+ 21
+28.0
+ 31
+0.0
+  0
+LINE
+  5
+D5
+330
+17
+100
+AcDbEntity
+  8
+表格细线
+100
+AcDbLine
+ 10
+503.5
+ 20
+19.0
+ 30
+0.0
+ 11
+503.5
+ 21
+28.0
+ 31
+0.0
+  0
+TEXT
+  5
+D6
+330
+17
+100
+AcDbEntity
+  8
+图签
+100
+AcDbText
+ 10
+497.0
+ 20
+33.0
+ 30
+0.0
+ 40
+2.44384765625
+  1
+阶段标记
+  7
+ZH
+ 72
+1
+ 11
+497.0
+ 21
+33.0
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+D7
+330
+17
+100
+AcDbEntity
+  8
+图签
+100
+AcDbText
+ 10
+516.0
+ 20
+33.0
+ 30
+0.0
+ 40
+2.44384765625
+  1
+质量
+  7
+ZH
+ 72
+1
+ 11
+516.0
+ 21
+33.0
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+D8
+330
+17
+100
+AcDbEntity
+  8
+图签
+100
+AcDbText
+ 10
+528.0
+ 20
+33.0
+ 30
+0.0
+ 40
+2.44384765625
+  1
+比例
+  7
+ZH
+ 72
+1
+ 11
+528.0
+ 21
+33.0
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+D9
+330
+17
+100
+AcDbEntity
+  8
+图签
+100
+AcDbText
+ 10
+527.5302631578948
+ 20
+23.5
+ 30
+0.0
+ 40
+3.5000000000000004
+  1
+1:1
+  7
+ISO_DIM
+ 72
+1
+ 11
+527.5302631578948
+ 21
+23.5
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+DA
+330
+17
+100
+AcDbEntity
+  8
+图签
+100
+AcDbText
+ 10
+509.0
+ 20
+14.5
+ 30
+0.0
+ 40
+2.44384765625
+  1
+共 1 张   第 1 张
+  7
+ZH
+ 72
+1
+ 11
+509.0
+ 21
+14.5
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+DB
+330
+17
+100
+AcDbEntity
+  8
+图签
+100
+AcDbText
+ 10
+508.32894736842104
+ 20
+52.0
+ 30
+0.0
+ 40
+5.0
+  1
+20CrMnTi
+  7
+ISO_DIM
+ 72
+1
+ 11
+508.32894736842104
+ 21
+52.0
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+LINE
+  5
+DC
+330
+17
+100
+AcDbEntity
+  8
+图签
+100
+AcDbLine
+ 10
+534.0
+ 20
+49.0
+ 30
+0.0
+ 11
+584.0
+ 21
+49.0
+ 31
+0.0
+  0
+LINE
+  5
+DD
+330
+17
+100
+AcDbEntity
+  8
+图签
+100
+AcDbLine
+ 10
+534.0
+ 20
+31.0
+ 30
+0.0
+ 11
+584.0
+ 21
+31.0
+ 31
+0.0
+  0
+LINE
+  5
+DE
+330
+17
+100
+AcDbEntity
+  8
+表格细线
+100
+AcDbLine
+ 10
+534.0
+ 20
+19.0
+ 30
+0.0
+ 11
+584.0
+ 21
+19.0
+ 31
+0.0
+  0
+TEXT
+  5
+DF
+330
+17
+100
+AcDbEntity
+  8
+图签
+100
+AcDbText
+ 10
+559.0
+ 20
+57.5
+ 30
+0.0
+ 40
+2.9326171875
+  1
+机械设计课程设计
+  7
+ZH
+ 72
+1
+ 11
+559.0
+ 21
+57.5
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+E0
+330
+17
+100
+AcDbEntity
+  8
+图签
+100
+AcDbText
+ 10
+559.0
+ 20
+40.0
+ 30
+0.0
+ 40
+2.9326171875
+  1
+低速级大齿轮
+  7
+ZH
+ 72
+1
+ 11
+559.0
+ 21
+40.0
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+E1
+330
+17
+100
+AcDbEntity
+  8
+图签
+100
+AcDbText
+ 10
+558.5302631578948
+ 20
+25.0
+ 30
+0.0
+ 40
+3.5000000000000004
+  1
+T401-04
+  7
+ISO_DIM
+ 72
+1
+ 11
+558.5302631578948
+ 21
+25.0
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+LINE
+  5
+E2
+330
+17
+100
+AcDbEntity
+  8
+图签
+100
+AcDbLine
+ 10
+560.0
+ 20
+11.5
+ 30
+0.0
+ 11
+567.0
+ 21
+13.0
+ 31
+0.0
+  0
+LINE
+  5
+E3
+330
+17
+100
+AcDbEntity
+  8
+图签
+100
+AcDbLine
+ 10
+567.0
+ 20
+13.0
+ 30
+0.0
+ 11
+567.0
+ 21
+16.0
+ 31
+0.0
+  0
+LINE
+  5
+E4
+330
+17
+100
+AcDbEntity
+  8
+图签
+100
+AcDbLine
+ 10
+567.0
+ 20
+16.0
+ 30
+0.0
+ 11
+560.0
+ 21
+17.5
+ 31
+0.0
+  0
+LINE
+  5
+E5
+330
+17
+100
+AcDbEntity
+  8
+图签
+100
+AcDbLine
+ 10
+560.0
+ 20
+17.5
+ 30
+0.0
+ 11
+560.0
+ 21
+11.5
+ 31
+0.0
+  0
+CIRCLE
+  5
+E6
+330
+17
+100
+AcDbEntity
+  8
+图签
+100
+AcDbCircle
+ 10
+554.0
+ 20
+14.5
+ 30
+0.0
+ 40
+3.0
+  0
+CIRCLE
+  5
+E7
+330
+17
+100
+AcDbEntity
+  8
+图签
+100
+AcDbCircle
+ 10
+554.0
+ 20
+14.5
+ 30
+0.0
+ 40
+1.5
+  0
+LINE
+  5
+E8
+330
+17
+100
+AcDbEntity
+  8
+中心线
+100
+AcDbLine
+ 10
+550.0
+ 20
+14.5
+ 30
+0.0
+ 11
+568.0
+ 21
+14.5
+ 31
+0.0
+  0
+LINE
+  5
+E9
+330
+17
+100
+AcDbEntity
+  8
+表格细线
+100
+AcDbLine
+ 10
+554.0
+ 20
+10.8
+ 30
+0.0
+ 11
+554.0
+ 21
+18.2
+ 31
+0.0
+  0
+TEXT
+  5
+253
+330
+17
+100
+AcDbEntity
+  8
+图签
+100
+AcDbText
+ 10
+408.665
+ 20
+48.5
+ 30
+0.0
+ 40
+2.5
+  1
+05
+  7
+ISO_DIM
+ 72
+1
+ 11
+408.665
+ 21
+48.5
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+254
+330
+17
+100
+AcDbEntity
+  8
+图签
+100
+AcDbText
+ 10
+515.665
+ 20
+23.5
+ 30
+0.0
+ 40
+2.5
+  1
+10.06
+  7
+ISO_DIM
+ 72
+1
+ 11
+515.665
+ 21
+23.5
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+LINE
+  5
+255
+330
+17
+100
+AcDbEntity
+  8
+中心线
+100
+AcDbLine
+ 10
+55.0
+ 20
+252.0
+ 30
+0.0
+ 11
+149.0
+ 21
+252.0
+ 31
+0.0
+  0
+LINE
+  5
+256
+330
+17
+100
+AcDbEntity
+  8
+中心线
+100
+AcDbLine
+ 10
+60.0
+ 20
+161.05263157894737
+ 30
+0.0
+ 11
+146.0
+ 21
+161.05263157894737
+ 31
+0.0
+  0
+LINE
+  5
+257
+330
+17
+100
+AcDbEntity
+  8
+轮廓线
+100
+AcDbLine
+ 10
+60.0
+ 20
+164.17763157894737
+ 30
+0.0
+ 11
+146.0
+ 21
+164.17763157894737
+ 31
+0.0
+  0
+LINE
+  5
+258
+330
+17
+100
+AcDbEntity
+  8
+中心线
+100
+AcDbLine
+ 10
+60.0
+ 20
+342.9473684210526
+ 30
+0.0
+ 11
+146.0
+ 21
+342.9473684210526
+ 31
+0.0
+  0
+LINE
+  5
+259
+330
+17
+100
+AcDbEntity
+  8
+轮廓线
+100
+AcDbLine
+ 10
+60.0
+ 20
+339.8223684210526
+ 30
+0.0
+ 11
+146.0
+ 21
+339.8223684210526
+ 31
+0.0
+  0
+LINE
+  5
+25A
+330
+17
+100
+AcDbEntity
+  8
+轮廓线
+100
+AcDbLine
+ 10
+60.0
+ 20
+343.9473684210526
+ 30
+0.0
+ 11
+61.5
+ 21
+345.4473684210526
+ 31
+0.0
+  0
+LINE
+  5
+25B
+330
+17
+100
+AcDbEntity
+  8
+轮廓线
+100
+AcDbLine
+ 10
+61.5
+ 20
+345.4473684210526
+ 30
+0.0
+ 11
+144.5
+ 21
+345.4473684210526
+ 31
+0.0
+  0
+LINE
+  5
+25C
+330
+17
+100
+AcDbEntity
+  8
+轮廓线
+100
+AcDbLine
+ 10
+144.5
+ 20
+345.4473684210526
+ 30
+0.0
+ 11
+146.0
+ 21
+343.9473684210526
+ 31
+0.0
+  0
+LINE
+  5
+25D
+330
+17
+100
+AcDbEntity
+  8
+中心线
+100
+AcDbLine
+ 10
+60.0
+ 20
+315.0
+ 30
+0.0
+ 11
+146.0
+ 21
+315.0
+ 31
+0.0
+  0
+LINE
+  5
+25E
+330
+17
+100
+AcDbEntity
+  8
+轮廓线
+100
+AcDbLine
+ 10
+91.0
+ 20
+308.5
+ 30
+0.0
+ 11
+91.0
+ 21
+321.5
+ 31
+0.0
+  0
+LINE
+  5
+25F
+330
+17
+100
+AcDbEntity
+  8
+轮廓线
+100
+AcDbLine
+ 10
+115.0
+ 20
+308.5
+ 30
+0.0
+ 11
+115.0
+ 21
+321.5
+ 31
+0.0
+  0
+LINE
+  5
+260
+330
+17
+100
+AcDbEntity
+  8
+轮廓线
+100
+AcDbLine
+ 10
+60.0
+ 20
+343.9473684210526
+ 30
+0.0
+ 11
+60.0
+ 21
+327.0
+ 31
+0.0
+  0
+LINE
+  5
+261
+330
+17
+100
+AcDbEntity
+  8
+轮廓线
+100
+AcDbLine
+ 10
+146.0
+ 20
+343.9473684210526
+ 30
+0.0
+ 11
+146.0
+ 21
+327.0
+ 31
+0.0
+  0
+LINE
+  5
+262
+330
+17
+100
+AcDbEntity
+  8
+轮廓线
+100
+AcDbLine
+ 10
+60.0
+ 20
+303.0
+ 30
+0.0
+ 11
+60.0
+ 21
+291.9
+ 31
+0.0
+  0
+LINE
+  5
+263
+330
+17
+100
+AcDbEntity
+  8
+轮廓线
+100
+AcDbLine
+ 10
+146.0
+ 20
+303.0
+ 30
+0.0
+ 11
+146.0
+ 21
+291.9
+ 31
+0.0
+  0
+LINE
+  5
+264
+330
+17
+100
+AcDbEntity
+  8
+轮廓线
+100
+AcDbLine
+ 10
+60.0
+ 20
+291.9
+ 30
+0.0
+ 11
+146.0
+ 21
+291.9
+ 31
+0.0
+  0
+LINE
+  5
+265
+330
+17
+100
+AcDbEntity
+  8
+轮廓线
+100
+AcDbLine
+ 10
+60.0
+ 20
+327.0
+ 30
+0.0
+ 11
+88.0
+ 21
+327.0
+ 31
+0.0
+  0
+LINE
+  5
+266
+330
+17
+100
+AcDbEntity
+  8
+轮廓线
+100
+AcDbLine
+ 10
+146.0
+ 20
+327.0
+ 30
+0.0
+ 11
+118.0
+ 21
+327.0
+ 31
+0.0
+  0
+ARC
+  5
+267
+330
+17
+100
+AcDbEntity
+  8
+轮廓线
+100
+AcDbCircle
+ 10
+88.0
+ 20
+324.0
+ 30
+0.0
+ 40
+3.0
+100
+AcDbArc
+ 50
+0.0
+ 51
+90.0
+  0
+ARC
+  5
+268
+330
+17
+100
+AcDbEntity
+  8
+轮廓线
+100
+AcDbCircle
+ 10
+118.0
+ 20
+324.0
+ 30
+0.0
+ 40
+3.0
+100
+AcDbArc
+ 50
+90.0
+ 51
+180.0
+  0
+LINE
+  5
+269
+330
+17
+100
+AcDbEntity
+  8
+轮廓线
+100
+AcDbLine
+ 10
+91.0
+ 20
+324.0
+ 30
+0.0
+ 11
+91.0
+ 21
+321.5
+ 31
+0.0
+  0
+LINE
+  5
+26A
+330
+17
+100
+AcDbEntity
+  8
+轮廓线
+100
+AcDbLine
+ 10
+91.0
+ 20
+321.5
+ 30
+0.0
+ 11
+115.0
+ 21
+321.5
+ 31
+0.0
+  0
+LINE
+  5
+26B
+330
+17
+100
+AcDbEntity
+  8
+轮廓线
+100
+AcDbLine
+ 10
+115.0
+ 20
+321.5
+ 30
+0.0
+ 11
+115.0
+ 21
+324.0
+ 31
+0.0
+  0
+HATCH
+  5
+26C
+330
+17
+100
+AcDbEntity
+  8
+剖面线
+100
+AcDbHatch
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+210
+0.0
+220
+0.0
+230
+1.0
+  2
+ANSI31
+ 70
+0
+ 71
+0
+ 91
+1
+ 92
+3
+ 72
+1
+ 73
+1
+ 93
+10
+ 10
+60.0
+ 20
+327.0
+ 42
+0.0
+ 10
+88.0
+ 20
+327.0
+ 42
+-0.41421356237309503
+ 10
+91.0
+ 20
+324.0
+ 42
+0.0
+ 10
+91.0
+ 20
+321.5
+ 42
+0.0
+ 10
+115.0
+ 20
+321.5
+ 42
+0.0
+ 10
+115.0
+ 20
+324.0
+ 42
+-0.41421356237309503
+ 10
+118.0
+ 20
+327.0
+ 42
+0.0
+ 10
+146.0
+ 20
+327.0
+ 42
+0.0
+ 10
+146.0
+ 20
+339.8223684210526
+ 42
+0.0
+ 10
+60.0
+ 20
+339.8223684210526
+ 42
+0.0
+ 97
+0
+ 75
+1
+ 76
+1
+ 52
+90.0
+ 41
+1.1135539861205472
+ 77
+0
+ 78
+1
+ 53
+135.0
+ 43
+0.0
+ 44
+0.0
+ 45
+-2.5
+ 46
+-2.5
+ 79
+0
+ 98
+0
+  0
+LINE
+  5
+26D
+330
+17
+100
+AcDbEntity
+  8
+轮廓线
+100
+AcDbLine
+ 10
+60.0
+ 20
+303.0
+ 30
+0.0
+ 11
+88.0
+ 21
+303.0
+ 31
+0.0
+  0
+LINE
+  5
+26E
+330
+17
+100
+AcDbEntity
+  8
+轮廓线
+100
+AcDbLine
+ 10
+146.0
+ 20
+303.0
+ 30
+0.0
+ 11
+118.0
+ 21
+303.0
+ 31
+0.0
+  0
+ARC
+  5
+26F
+330
+17
+100
+AcDbEntity
+  8
+轮廓线
+100
+AcDbCircle
+ 10
+88.0
+ 20
+306.0
+ 30
+0.0
+ 40
+3.0
+100
+AcDbArc
+ 50
+270.0
+ 51
+360.0
+  0
+ARC
+  5
+270
+330
+17
+100
+AcDbEntity
+  8
+轮廓线
+100
+AcDbCircle
+ 10
+118.0
+ 20
+306.0
+ 30
+0.0
+ 40
+3.0
+100
+AcDbArc
+ 50
+180.0
+ 51
+270.0
+  0
+LINE
+  5
+271
+330
+17
+100
+AcDbEntity
+  8
+轮廓线
+100
+AcDbLine
+ 10
+91.0
+ 20
+306.0
+ 30
+0.0
+ 11
+91.0
+ 21
+308.5
+ 31
+0.0
+  0
+LINE
+  5
+272
+330
+17
+100
+AcDbEntity
+  8
+轮廓线
+100
+AcDbLine
+ 10
+91.0
+ 20
+308.5
+ 30
+0.0
+ 11
+115.0
+ 21
+308.5
+ 31
+0.0
+  0
+LINE
+  5
+273
+330
+17
+100
+AcDbEntity
+  8
+轮廓线
+100
+AcDbLine
+ 10
+115.0
+ 20
+308.5
+ 30
+0.0
+ 11
+115.0
+ 21
+306.0
+ 31
+0.0
+  0
+HATCH
+  5
+274
+330
+17
+100
+AcDbEntity
+  8
+剖面线
+100
+AcDbHatch
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+210
+0.0
+220
+0.0
+230
+1.0
+  2
+ANSI31
+ 70
+0
+ 71
+0
+ 91
+1
+ 92
+3
+ 72
+1
+ 73
+1
+ 93
+10
+ 10
+60.0
+ 20
+303.0
+ 42
+0.0
+ 10
+88.0
+ 20
+303.0
+ 42
+0.41421356237309503
+ 10
+91.0
+ 20
+306.0
+ 42
+0.0
+ 10
+91.0
+ 20
+308.5
+ 42
+0.0
+ 10
+115.0
+ 20
+308.5
+ 42
+0.0
+ 10
+115.0
+ 20
+306.0
+ 42
+0.41421356237309503
+ 10
+118.0
+ 20
+303.0
+ 42
+0.0
+ 10
+146.0
+ 20
+303.0
+ 42
+0.0
+ 10
+146.0
+ 20
+291.9
+ 42
+0.0
+ 10
+60.0
+ 20
+291.9
+ 42
+0.0
+ 97
+0
+ 75
+1
+ 76
+1
+ 52
+90.0
+ 41
+1.1135539861205472
+ 77
+0
+ 78
+1
+ 53
+135.0
+ 43
+0.0
+ 44
+0.0
+ 45
+-2.5
+ 46
+-2.5
+ 79
+0
+ 98
+0
+  0
+LINE
+  5
+275
+330
+17
+100
+AcDbEntity
+  8
+轮廓线
+100
+AcDbLine
+ 10
+60.0
+ 20
+160.05263157894737
+ 30
+0.0
+ 11
+61.5
+ 21
+158.55263157894737
+ 31
+0.0
+  0
+LINE
+  5
+276
+330
+17
+100
+AcDbEntity
+  8
+轮廓线
+100
+AcDbLine
+ 10
+61.5
+ 20
+158.55263157894737
+ 30
+0.0
+ 11
+144.5
+ 21
+158.55263157894737
+ 31
+0.0
+  0
+LINE
+  5
+277
+330
+17
+100
+AcDbEntity
+  8
+轮廓线
+100
+AcDbLine
+ 10
+144.5
+ 20
+158.55263157894737
+ 30
+0.0
+ 11
+146.0
+ 21
+160.05263157894737
+ 31
+0.0
+  0
+LINE
+  5
+278
+330
+17
+100
+AcDbEntity
+  8
+中心线
+100
+AcDbLine
+ 10
+60.0
+ 20
+189.0
+ 30
+0.0
+ 11
+146.0
+ 21
+189.0
+ 31
+0.0
+  0
+LINE
+  5
+279
+330
+17
+100
+AcDbEntity
+  8
+轮廓线
+100
+AcDbLine
+ 10
+91.0
+ 20
+195.5
+ 30
+0.0
+ 11
+91.0
+ 21
+182.5
+ 31
+0.0
+  0
+LINE
+  5
+27A
+330
+17
+100
+AcDbEntity
+  8
+轮廓线
+100
+AcDbLine
+ 10
+115.0
+ 20
+195.5
+ 30
+0.0
+ 11
+115.0
+ 21
+182.5
+ 31
+0.0
+  0
+LINE
+  5
+27B
+330
+17
+100
+AcDbEntity
+  8
+轮廓线
+100
+AcDbLine
+ 10
+60.0
+ 20
+160.05263157894737
+ 30
+0.0
+ 11
+60.0
+ 21
+177.0
+ 31
+0.0
+  0
+LINE
+  5
+27C
+330
+17
+100
+AcDbEntity
+  8
+轮廓线
+100
+AcDbLine
+ 10
+146.0
+ 20
+160.05263157894737
+ 30
+0.0
+ 11
+146.0
+ 21
+177.0
+ 31
+0.0
+  0
+LINE
+  5
+27D
+330
+17
+100
+AcDbEntity
+  8
+轮廓线
+100
+AcDbLine
+ 10
+60.0
+ 20
+201.0
+ 30
+0.0
+ 11
+60.0
+ 21
+216.0
+ 31
+0.0
+  0
+LINE
+  5
+27E
+330
+17
+100
+AcDbEntity
+  8
+轮廓线
+100
+AcDbLine
+ 10
+146.0
+ 20
+201.0
+ 30
+0.0
+ 11
+146.0
+ 21
+216.0
+ 31
+0.0
+  0
+LINE
+  5
+27F
+330
+17
+100
+AcDbEntity
+  8
+轮廓线
+100
+AcDbLine
+ 10
+60.0
+ 20
+216.0
+ 30
+0.0
+ 11
+61.0
+ 21
+217.0
+ 31
+0.0
+  0
+LINE
+  5
+280
+330
+17
+100
+AcDbEntity
+  8
+轮廓线
+100
+AcDbLine
+ 10
+61.0
+ 20
+217.0
+ 30
+0.0
+ 11
+145.0
+ 21
+217.0
+ 31
+0.0
+  0
+LINE
+  5
+281
+330
+17
+100
+AcDbEntity
+  8
+轮廓线
+100
+AcDbLine
+ 10
+145.0
+ 20
+217.0
+ 30
+0.0
+ 11
+146.0
+ 21
+216.0
+ 31
+0.0
+  0
+LINE
+  5
+282
+330
+17
+100
+AcDbEntity
+  8
+轮廓线
+100
+AcDbLine
+ 10
+60.0
+ 20
+177.0
+ 30
+0.0
+ 11
+88.0
+ 21
+177.0
+ 31
+0.0
+  0
+LINE
+  5
+283
+330
+17
+100
+AcDbEntity
+  8
+轮廓线
+100
+AcDbLine
+ 10
+146.0
+ 20
+177.0
+ 30
+0.0
+ 11
+118.0
+ 21
+177.0
+ 31
+0.0
+  0
+ARC
+  5
+284
+330
+17
+100
+AcDbEntity
+  8
+轮廓线
+100
+AcDbCircle
+ 10
+88.0
+ 20
+180.0
+ 30
+0.0
+ 40
+3.0
+100
+AcDbArc
+ 50
+270.0
+ 51
+360.0
+  0
+ARC
+  5
+285
+330
+17
+100
+AcDbEntity
+  8
+轮廓线
+100
+AcDbCircle
+ 10
+118.0
+ 20
+180.0
+ 30
+0.0
+ 40
+3.0
+100
+AcDbArc
+ 50
+180.0
+ 51
+270.0
+  0
+LINE
+  5
+286
+330
+17
+100
+AcDbEntity
+  8
+轮廓线
+100
+AcDbLine
+ 10
+91.0
+ 20
+180.0
+ 30
+0.0
+ 11
+91.0
+ 21
+182.5
+ 31
+0.0
+  0
+LINE
+  5
+287
+330
+17
+100
+AcDbEntity
+  8
+轮廓线
+100
+AcDbLine
+ 10
+91.0
+ 20
+182.5
+ 30
+0.0
+ 11
+115.0
+ 21
+182.5
+ 31
+0.0
+  0
+LINE
+  5
+288
+330
+17
+100
+AcDbEntity
+  8
+轮廓线
+100
+AcDbLine
+ 10
+115.0
+ 20
+182.5
+ 30
+0.0
+ 11
+115.0
+ 21
+180.0
+ 31
+0.0
+  0
+HATCH
+  5
+289
+330
+17
+100
+AcDbEntity
+  8
+剖面线
+100
+AcDbHatch
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+210
+0.0
+220
+0.0
+230
+1.0
+  2
+ANSI31
+ 70
+0
+ 71
+0
+ 91
+1
+ 92
+3
+ 72
+1
+ 73
+1
+ 93
+10
+ 10
+60.0
+ 20
+177.0
+ 42
+0.0
+ 10
+88.0
+ 20
+177.0
+ 42
+0.41421356237309503
+ 10
+91.0
+ 20
+180.0
+ 42
+0.0
+ 10
+91.0
+ 20
+182.5
+ 42
+0.0
+ 10
+115.0
+ 20
+182.5
+ 42
+0.0
+ 10
+115.0
+ 20
+180.0
+ 42
+0.41421356237309503
+ 10
+118.0
+ 20
+177.0
+ 42
+0.0
+ 10
+146.0
+ 20
+177.0
+ 42
+0.0
+ 10
+146.0
+ 20
+164.17763157894737
+ 42
+0.0
+ 10
+60.0
+ 20
+164.17763157894737
+ 42
+0.0
+ 97
+0
+ 75
+1
+ 76
+1
+ 52
+90.0
+ 41
+1.1135539861205472
+ 77
+0
+ 78
+1
+ 53
+135.0
+ 43
+0.0
+ 44
+0.0
+ 45
+-2.5
+ 46
+-2.5
+ 79
+0
+ 98
+0
+  0
+LINE
+  5
+28A
+330
+17
+100
+AcDbEntity
+  8
+轮廓线
+100
+AcDbLine
+ 10
+60.0
+ 20
+201.0
+ 30
+0.0
+ 11
+88.0
+ 21
+201.0
+ 31
+0.0
+  0
+LINE
+  5
+28B
+330
+17
+100
+AcDbEntity
+  8
+轮廓线
+100
+AcDbLine
+ 10
+146.0
+ 20
+201.0
+ 30
+0.0
+ 11
+118.0
+ 21
+201.0
+ 31
+0.0
+  0
+ARC
+  5
+28C
+330
+17
+100
+AcDbEntity
+  8
+轮廓线
+100
+AcDbCircle
+ 10
+88.0
+ 20
+198.0
+ 30
+0.0
+ 40
+3.0
+100
+AcDbArc
+ 50
+0.0
+ 51
+90.0
+  0
+ARC
+  5
+28D
+330
+17
+100
+AcDbEntity
+  8
+轮廓线
+100
+AcDbCircle
+ 10
+118.0
+ 20
+198.0
+ 30
+0.0
+ 40
+3.0
+100
+AcDbArc
+ 50
+90.0
+ 51
+180.0
+  0
+LINE
+  5
+28E
+330
+17
+100
+AcDbEntity
+  8
+轮廓线
+100
+AcDbLine
+ 10
+91.0
+ 20
+198.0
+ 30
+0.0
+ 11
+91.0
+ 21
+195.5
+ 31
+0.0
+  0
+LINE
+  5
+28F
+330
+17
+100
+AcDbEntity
+  8
+轮廓线
+100
+AcDbLine
+ 10
+91.0
+ 20
+195.5
+ 30
+0.0
+ 11
+115.0
+ 21
+195.5
+ 31
+0.0
+  0
+LINE
+  5
+290
+330
+17
+100
+AcDbEntity
+  8
+轮廓线
+100
+AcDbLine
+ 10
+115.0
+ 20
+195.5
+ 30
+0.0
+ 11
+115.0
+ 21
+198.0
+ 31
+0.0
+  0
+HATCH
+  5
+291
+330
+17
+100
+AcDbEntity
+  8
+剖面线
+100
+AcDbHatch
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+210
+0.0
+220
+0.0
+230
+1.0
+  2
+ANSI31
+ 70
+0
+ 71
+0
+ 91
+1
+ 92
+3
+ 72
+1
+ 73
+1
+ 93
+12
+ 10
+60.0
+ 20
+201.0
+ 42
+0.0
+ 10
+88.0
+ 20
+201.0
+ 42
+-0.41421356237309503
+ 10
+91.0
+ 20
+198.0
+ 42
+0.0
+ 10
+91.0
+ 20
+195.5
+ 42
+0.0
+ 10
+115.0
+ 20
+195.5
+ 42
+0.0
+ 10
+115.0
+ 20
+198.0
+ 42
+-0.41421356237309503
+ 10
+118.0
+ 20
+201.0
+ 42
+0.0
+ 10
+146.0
+ 20
+201.0
+ 42
+0.0
+ 10
+146.0
+ 20
+216.0
+ 42
+0.0
+ 10
+145.0
+ 20
+217.0
+ 42
+0.0
+ 10
+61.0
+ 20
+217.0
+ 42
+0.0
+ 10
+60.0
+ 20
+216.0
+ 42
+0.0
+ 97
+0
+ 75
+1
+ 76
+1
+ 52
+90.0
+ 41
+1.1135539861205472
+ 77
+0
+ 78
+1
+ 53
+135.0
+ 43
+0.0
+ 44
+0.0
+ 45
+-2.5
+ 46
+-2.5
+ 79
+0
+ 98
+0
+  0
+LINE
+  5
+292
+330
+17
+100
+AcDbEntity
+  8
+轮廓线
+100
+AcDbLine
+ 10
+60.0
+ 20
+291.9
+ 30
+0.0
+ 11
+60.0
+ 21
+286.58323293158116
+ 31
+0.0
+  0
+LINE
+  5
+293
+330
+17
+100
+AcDbEntity
+  8
+轮廓线
+100
+AcDbLine
+ 10
+60.0
+ 20
+286.58323293158116
+ 30
+0.0
+ 11
+61.0
+ 21
+285.54101966249686
+ 31
+0.0
+  0
+LINE
+  5
+294
+330
+17
+100
+AcDbEntity
+  8
+轮廓线
+100
+AcDbLine
+ 10
+61.0
+ 20
+285.54101966249686
+ 30
+0.0
+ 11
+145.0
+ 21
+285.54101966249686
+ 31
+0.0
+  0
+LINE
+  5
+295
+330
+17
+100
+AcDbEntity
+  8
+轮廓线
+100
+AcDbLine
+ 10
+145.0
+ 20
+285.54101966249686
+ 30
+0.0
+ 11
+146.0
+ 21
+286.58323293158116
+ 31
+0.0
+  0
+LINE
+  5
+296
+330
+17
+100
+AcDbEntity
+  8
+轮廓线
+100
+AcDbLine
+ 10
+146.0
+ 20
+286.58323293158116
+ 30
+0.0
+ 11
+146.0
+ 21
+291.9
+ 31
+0.0
+  0
+DIMENSION
+  5
+297
+330
+17
+100
+AcDbEntity
+  8
+尺寸标注
+100
+AcDbDimension
+280
+0
+  2
+*D1
+  3
+GB-A2
+ 10
+36.0
+ 20
+158.55263157894737
+ 30
+0.0
+ 11
+32.4
+ 21
+252.0
+ 31
+0.0
+ 70
+32
+ 71
+5
+  1
+%%c<> h9
+100
+AcDbAlignedDimension
+ 13
+61.5
+ 23
+158.55263157894737
+ 33
+0.0
+ 14
+61.5
+ 24
+345.4473684210526
+ 34
+0.0
+ 50
+90.0
+100
+AcDbRotatedDimension
+1001
+ACAD
+1000
+DSTYLE
+1002
+{
+1070
+144
+1040
+1.0
+1070
+271
+1070
+3
+1070
+78
+1070
+0
+1070
+77
+1070
+1
+1070
+278
+1070
+46
+1070
+75
+1070
+0
+1070
+76
+1070
+0
+1002
+}
+  0
+DIMENSION
+  5
+2A4
+330
+17
+100
+AcDbEntity
+  8
+尺寸标注
+100
+AcDbDimension
+280
+0
+  2
+*D2
+  3
+GB-A2
+ 10
+45.0
+ 20
+177.0
+ 30
+0.0
+ 11
+41.4
+ 21
+252.0
+ 31
+0.0
+ 70
+32
+ 71
+5
+  1
+%%c<>
+100
+AcDbAlignedDimension
+ 13
+60.0
+ 23
+177.0
+ 33
+0.0
+ 14
+60.0
+ 24
+327.0
+ 34
+0.0
+ 50
+90.0
+100
+AcDbRotatedDimension
+1001
+ACAD
+1000
+DSTYLE
+1002
+{
+1070
+144
+1040
+1.0
+1070
+271
+1070
+0
+1070
+78
+1070
+0
+1070
+77
+1070
+1
+1070
+278
+1070
+46
+1070
+75
+1070
+0
+1070
+76
+1070
+0
+1002
+}
+  0
+DIMENSION
+  5
+2B1
+330
+17
+100
+AcDbEntity
+  8
+尺寸标注
+100
+AcDbDimension
+280
+0
+  2
+*D3
+  3
+GB-A2
+ 10
+157.0
+ 20
+201.0
+ 30
+0.0
+ 11
+153.4
+ 21
+252.0
+ 31
+0.0
+ 70
+32
+ 71
+5
+  1
+%%c<>
+100
+AcDbAlignedDimension
+ 13
+146.0
+ 23
+201.0
+ 33
+0.0
+ 14
+146.0
+ 24
+303.0
+ 34
+0.0
+ 50
+90.0
+100
+AcDbRotatedDimension
+1001
+ACAD
+1000
+DSTYLE
+1002
+{
+1070
+144
+1040
+1.0
+1070
+271
+1070
+0
+1070
+78
+1070
+0
+1070
+77
+1070
+1
+1070
+278
+1070
+46
+1070
+75
+1070
+0
+1070
+76
+1070
+0
+1002
+}
+  0
+DIMENSION
+  5
+2BE
+330
+17
+100
+AcDbEntity
+  8
+尺寸标注
+100
+AcDbDimension
+280
+0
+  2
+*D4
+  3
+GB-A2
+ 10
+166.0
+ 20
+189.0
+ 30
+0.0
+ 11
+162.4
+ 21
+252.0
+ 31
+0.0
+ 70
+32
+ 71
+5
+  1
+%%c<>
+100
+AcDbAlignedDimension
+ 13
+146.0
+ 23
+189.0
+ 33
+0.0
+ 14
+146.0
+ 24
+315.0
+ 34
+0.0
+ 50
+90.0
+100
+AcDbRotatedDimension
+1001
+ACAD
+1000
+DSTYLE
+1002
+{
+1070
+144
+1040
+1.0
+1070
+271
+1070
+0
+1070
+78
+1070
+0
+1070
+77
+1070
+1
+1070
+278
+1070
+46
+1070
+75
+1070
+0
+1070
+76
+1070
+0
+1002
+}
+  0
+DIMENSION
+  5
+2CB
+330
+17
+100
+AcDbEntity
+  8
+尺寸标注
+100
+AcDbDimension
+280
+0
+  2
+*D5
+  3
+GB-A2
+ 10
+60.0
+ 20
+386.0
+ 30
+0.0
+ 11
+103.0
+ 21
+389.6
+ 31
+0.0
+ 70
+32
+ 71
+5
+  1
+<>
+100
+AcDbAlignedDimension
+ 13
+60.0
+ 23
+343.9473684210526
+ 33
+0.0
+ 14
+146.0
+ 24
+343.9473684210526
+ 34
+0.0
+ 50
+0.0
+100
+AcDbRotatedDimension
+1001
+ACAD
+1000
+DSTYLE
+1002
+{
+1070
+144
+1040
+1.0
+1070
+271
+1070
+0
+1070
+78
+1070
+0
+1070
+77
+1070
+1
+1070
+278
+1070
+46
+1070
+75
+1070
+0
+1070
+76
+1070
+0
+1070
+71
+1070
+1
+1070
+72
+1070
+0
+1070
+47
+1040
+0.1
+1070
+48
+1040
+0.1
+1070
+146
+1040
+1.0
+1070
+283
+1070
+1
+1070
+272
+1070
+2
+1070
+284
+1070
+0
+1002
+}
+  0
+DIMENSION
+  5
+2D8
+330
+17
+100
+AcDbEntity
+  8
+尺寸标注
+100
+AcDbDimension
+280
+0
+  2
+*D6
+  3
+GB-A2
+ 10
+60.0
+ 20
+129.0
+ 30
+0.0
+ 11
+75.5
+ 21
+132.6
+ 31
+0.0
+ 70
+32
+ 71
+5
+  1
+<>
+100
+AcDbAlignedDimension
+ 13
+60.0
+ 23
+160.05263157894737
+ 33
+0.0
+ 14
+91.0
+ 24
+180.0
+ 34
+0.0
+ 50
+0.0
+100
+AcDbRotatedDimension
+1001
+ACAD
+1000
+DSTYLE
+1002
+{
+1070
+144
+1040
+1.0
+1070
+271
+1070
+0
+1070
+78
+1070
+0
+1070
+77
+1070
+1
+1070
+278
+1070
+46
+1070
+75
+1070
+0
+1070
+76
+1070
+0
+1002
+}
+  0
+DIMENSION
+  5
+2E5
+330
+17
+100
+AcDbEntity
+  8
+尺寸标注
+100
+AcDbDimension
+280
+0
+  2
+*D7
+  3
+GB-A2
+ 10
+91.0
+ 20
+129.0
+ 30
+0.0
+ 11
+103.0
+ 21
+132.6
+ 31
+0.0
+ 70
+32
+ 71
+5
+  1
+<>
+100
+AcDbAlignedDimension
+ 13
+91.0
+ 23
+180.0
+ 33
+0.0
+ 14
+115.0
+ 24
+180.0
+ 34
+0.0
+ 50
+0.0
+100
+AcDbRotatedDimension
+1001
+ACAD
+1000
+DSTYLE
+1002
+{
+1070
+144
+1040
+1.0
+1070
+271
+1070
+0
+1070
+78
+1070
+0
+1070
+77
+1070
+1
+1070
+278
+1070
+46
+1070
+75
+1070
+1
+1070
+76
+1070
+0
+1002
+}
+  0
+LINE
+  5
+2F1
+330
+17
+100
+AcDbEntity
+  8
+表面结构
+100
+AcDbLine
+ 10
+88.11324865405187
+ 20
+350.4473684210526
+ 30
+0.0
+ 11
+91.0
+ 21
+345.4473684210526
+ 31
+0.0
+  0
+LINE
+  5
+2F2
+330
+17
+100
+AcDbEntity
+  8
+表面结构
+100
+AcDbLine
+ 10
+91.0
+ 20
+345.4473684210526
+ 30
+0.0
+ 11
+97.06217782649107
+ 21
+355.9473684210526
+ 31
+0.0
+  0
+LINE
+  5
+2F3
+330
+17
+100
+AcDbEntity
+  8
+表面结构
+100
+AcDbLine
+ 10
+97.06217782649107
+ 20
+355.9473684210526
+ 30
+0.0
+ 11
+111.5
+ 21
+355.9473684210526
+ 31
+0.0
+  0
+LINE
+  5
+2F4
+330
+17
+100
+AcDbEntity
+  8
+表面结构
+100
+AcDbLine
+ 10
+88.11324865405187
+ 20
+350.4473684210526
+ 30
+0.0
+ 11
+93.88675134594813
+ 21
+350.4473684210526
+ 31
+0.0
+  0
+TEXT
+  5
+2F5
+330
+17
+100
+AcDbEntity
+  8
+表面结构
+100
+AcDbText
+ 10
+103.93100000000001
+ 20
+351.7473684210526
+ 30
+0.0
+ 40
+3.5
+  1
+Ra 1.6
+  7
+ISO_DIM
+ 72
+1
+ 11
+103.93100000000001
+ 21
+351.7473684210526
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+LINE
+  5
+2F6
+330
+17
+100
+AcDbEntity
+  8
+表面结构
+100
+AcDbLine
+ 10
+83.11324865405187
+ 20
+222.0
+ 30
+0.0
+ 11
+86.0
+ 21
+217.0
+ 31
+0.0
+  0
+LINE
+  5
+2F7
+330
+17
+100
+AcDbEntity
+  8
+表面结构
+100
+AcDbLine
+ 10
+86.0
+ 20
+217.0
+ 30
+0.0
+ 11
+92.06217782649107
+ 21
+227.5
+ 31
+0.0
+  0
+LINE
+  5
+2F8
+330
+17
+100
+AcDbEntity
+  8
+表面结构
+100
+AcDbLine
+ 10
+92.06217782649107
+ 20
+227.5
+ 30
+0.0
+ 11
+106.5
+ 21
+227.5
+ 31
+0.0
+  0
+LINE
+  5
+2F9
+330
+17
+100
+AcDbEntity
+  8
+表面结构
+100
+AcDbLine
+ 10
+83.11324865405187
+ 20
+222.0
+ 30
+0.0
+ 11
+88.88675134594813
+ 21
+222.0
+ 31
+0.0
+  0
+TEXT
+  5
+2FA
+330
+17
+100
+AcDbEntity
+  8
+表面结构
+100
+AcDbText
+ 10
+98.93100000000001
+ 20
+223.3
+ 30
+0.0
+ 40
+3.5
+  1
+Ra 0.8
+  7
+ISO_DIM
+ 72
+1
+ 11
+98.93100000000001
+ 21
+223.3
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+LINE
+  5
+2FB
+330
+17
+100
+AcDbEntity
+  8
+表面结构
+100
+AcDbLine
+ 10
+55.0
+ 20
+288.11324865405186
+ 30
+0.0
+ 11
+60.0
+ 21
+291.0
+ 31
+0.0
+  0
+LINE
+  5
+2FC
+330
+17
+100
+AcDbEntity
+  8
+表面结构
+100
+AcDbLine
+ 10
+60.0
+ 20
+291.0
+ 30
+0.0
+ 11
+49.5
+ 21
+297.06217782649105
+ 31
+0.0
+  0
+LINE
+  5
+2FD
+330
+17
+100
+AcDbEntity
+  8
+表面结构
+100
+AcDbLine
+ 10
+49.5
+ 20
+297.06217782649105
+ 30
+0.0
+ 11
+49.5
+ 21
+311.5
+ 31
+0.0
+  0
+LINE
+  5
+2FE
+330
+17
+100
+AcDbEntity
+  8
+表面结构
+100
+AcDbLine
+ 10
+55.0
+ 20
+288.11324865405186
+ 30
+0.0
+ 11
+55.0
+ 21
+293.88675134594814
+ 31
+0.0
+  0
+TEXT
+  5
+2FF
+330
+17
+100
+AcDbEntity
+  8
+表面结构
+100
+AcDbText
+ 10
+53.7
+ 20
+303.931
+ 30
+0.0
+ 40
+3.5
+  1
+Ra 1.6
+ 50
+90.0
+  7
+ISO_DIM
+ 72
+1
+ 11
+53.7
+ 21
+303.931
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+LINE
+  5
+300
+330
+17
+100
+AcDbEntity
+  8
+尺寸标注
+100
+AcDbLine
+ 10
+61.5
+ 20
+345.4473684210526
+ 30
+0.0
+ 11
+77.5
+ 21
+361.4473684210526
+ 31
+0.0
+  0
+LINE
+  5
+301
+330
+17
+100
+AcDbEntity
+  8
+尺寸标注
+100
+AcDbLine
+ 10
+77.5
+ 20
+361.4473684210526
+ 30
+0.0
+ 11
+128.5
+ 21
+361.4473684210526
+ 31
+0.0
+  0
+LINE
+  5
+302
+330
+17
+100
+AcDbEntity
+  8
+尺寸标注
+100
+AcDbLine
+ 10
+128.5
+ 20
+361.4473684210526
+ 30
+0.0
+ 11
+144.5
+ 21
+345.4473684210526
+ 31
+0.0
+  0
+TEXT
+  5
+303
+330
+17
+100
+AcDbEntity
+  8
+尺寸标注
+100
+AcDbText
+ 10
+102.531
+ 20
+364.9473684210526
+ 30
+0.0
+ 40
+3.5
+  1
+C1.5
+  7
+ISO_DIM
+ 72
+1
+ 11
+102.531
+ 21
+364.9473684210526
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+LINE
+  5
+304
+330
+17
+100
+AcDbEntity
+  8
+尺寸标注
+100
+AcDbLine
+ 10
+61.0
+ 20
+217.0
+ 30
+0.0
+ 11
+78.0
+ 21
+234.0
+ 31
+0.0
+  0
+LINE
+  5
+305
+330
+17
+100
+AcDbEntity
+  8
+尺寸标注
+100
+AcDbLine
+ 10
+78.0
+ 20
+234.0
+ 30
+0.0
+ 11
+128.0
+ 21
+234.0
+ 31
+0.0
+  0
+LINE
+  5
+306
+330
+17
+100
+AcDbEntity
+  8
+尺寸标注
+100
+AcDbLine
+ 10
+128.0
+ 20
+234.0
+ 30
+0.0
+ 11
+145.0
+ 21
+217.0
+ 31
+0.0
+  0
+TEXT
+  5
+307
+330
+17
+100
+AcDbEntity
+  8
+尺寸标注
+100
+AcDbText
+ 10
+102.531
+ 20
+237.5
+ 30
+0.0
+ 40
+3.5
+  1
+C1
+  7
+ISO_DIM
+ 72
+1
+ 11
+102.531
+ 21
+237.5
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+DIMENSION
+  5
+308
+330
+17
+100
+AcDbEntity
+  8
+尺寸标注
+100
+AcDbDimension
+280
+0
+  2
+*D8
+  3
+GB-A2
+ 10
+118.0
+ 20
+324.0
+ 30
+0.0
+ 11
+134.0
+ 21
+317.5
+ 31
+0.0
+ 70
+36
+ 71
+5
+  1
+R<>
+100
+AcDbRadialDimension
+ 15
+115.87867965644035
+ 25
+326.12132034355966
+ 35
+0.0
+1001
+ACAD
+1000
+DSTYLE
+1002
+{
+1070
+144
+1040
+1.0
+1070
+271
+1070
+0
+1070
+78
+1070
+0
+1070
+77
+1070
+1
+1070
+278
+1070
+46
+1002
+}
+  0
+CIRCLE
+  5
+311
+330
+17
+100
+AcDbEntity
+  8
+轮廓线
+100
+AcDbCircle
+ 10
+279.0
+ 20
+252.0
+ 30
+0.0
+ 40
+93.44736842105263
+  0
+CIRCLE
+  5
+312
+330
+17
+100
+AcDbEntity
+  8
+中心线
+100
+AcDbCircle
+ 10
+279.0
+ 20
+252.0
+ 30
+0.0
+ 40
+90.94736842105263
+  0
+CIRCLE
+  5
+313
+330
+17
+100
+AcDbEntity
+  8
+齿形细线
+100
+AcDbCircle
+ 10
+279.0
+ 20
+252.0
+ 30
+0.0
+ 40
+87.82236842105263
+  0
+CIRCLE
+  5
+314
+330
+17
+100
+AcDbEntity
+  8
+轮廓线
+100
+AcDbCircle
+ 10
+279.0
+ 20
+252.0
+ 30
+0.0
+ 40
+75.0
+  0
+CIRCLE
+  5
+315
+330
+17
+100
+AcDbEntity
+  8
+中心线
+100
+AcDbCircle
+ 10
+279.0
+ 20
+252.0
+ 30
+0.0
+ 40
+63.0
+  0
+CIRCLE
+  5
+316
+330
+17
+100
+AcDbEntity
+  8
+轮廓线
+100
+AcDbCircle
+ 10
+279.0
+ 20
+252.0
+ 30
+0.0
+ 40
+51.0
+  0
+CIRCLE
+  5
+317
+330
+17
+100
+AcDbEntity
+  8
+轮廓线
+100
+AcDbCircle
+ 10
+342.0
+ 20
+252.0
+ 30
+0.0
+ 40
+6.5
+  0
+CIRCLE
+  5
+318
+330
+17
+100
+AcDbEntity
+  8
+轮廓线
+100
+AcDbCircle
+ 10
+279.0
+ 20
+315.0
+ 30
+0.0
+ 40
+6.5
+  0
+CIRCLE
+  5
+319
+330
+17
+100
+AcDbEntity
+  8
+轮廓线
+100
+AcDbCircle
+ 10
+216.0
+ 20
+252.0
+ 30
+0.0
+ 40
+6.5
+  0
+CIRCLE
+  5
+31A
+330
+17
+100
+AcDbEntity
+  8
+轮廓线
+100
+AcDbCircle
+ 10
+279.0
+ 20
+189.0
+ 30
+0.0
+ 40
+6.5
+  0
+LINE
+  5
+31B
+330
+17
+100
+AcDbEntity
+  8
+中心线
+100
+AcDbLine
+ 10
+182.55263157894737
+ 20
+252.0
+ 30
+0.0
+ 11
+377.4473684210526
+ 21
+252.0
+ 31
+0.0
+  0
+LINE
+  5
+31C
+330
+17
+100
+AcDbEntity
+  8
+中心线
+100
+AcDbLine
+ 10
+279.0
+ 20
+154.55263157894737
+ 30
+0.0
+ 11
+279.0
+ 21
+349.4473684210526
+ 31
+0.0
+  0
+DIMENSION
+  5
+31D
+330
+17
+100
+AcDbEntity
+  8
+尺寸标注
+100
+AcDbDimension
+280
+0
+  2
+*D9
+  3
+GB-A2
+ 10
+244.0
+ 20
+113.0
+ 30
+0.0
+ 11
+279.0
+ 21
+116.6
+ 31
+0.0
+ 70
+32
+ 71
+5
+  1
+%%c<> H7
+100
+AcDbAlignedDimension
+ 13
+244.0
+ 23
+252.0
+ 33
+0.0
+ 14
+314.0
+ 24
+252.0
+ 34
+0.0
+ 50
+0.0
+100
+AcDbRotatedDimension
+1001
+ACAD
+1000
+DSTYLE
+1002
+{
+1070
+144
+1040
+1.0
+1070
+271
+1070
+0
+1070
+78
+1070
+0
+1070
+77
+1070
+1
+1070
+278
+1070
+46
+1070
+75
+1070
+0
+1070
+76
+1070
+0
+1002
+}
+  0
+LINE
+  5
+32A
+330
+17
+100
+AcDbEntity
+  8
+形位公差
+100
+AcDbLine
+ 10
+314.0
+ 20
+110.0
+ 30
+0.0
+ 11
+314.0
+ 21
+116.0
+ 31
+0.0
+  0
+LINE
+  5
+32B
+330
+17
+100
+AcDbEntity
+  8
+形位公差
+100
+AcDbLine
+ 10
+314.0
+ 20
+116.0
+ 30
+0.0
+ 11
+318.0
+ 21
+113.0
+ 31
+0.0
+  0
+LINE
+  5
+32C
+330
+17
+100
+AcDbEntity
+  8
+形位公差
+100
+AcDbLine
+ 10
+318.0
+ 20
+113.0
+ 30
+0.0
+ 11
+314.0
+ 21
+110.0
+ 31
+0.0
+  0
+LINE
+  5
+32D
+330
+17
+100
+AcDbEntity
+  8
+形位公差
+100
+AcDbLine
+ 10
+318.0
+ 20
+113.0
+ 30
+0.0
+ 11
+323.0
+ 21
+113.0
+ 31
+0.0
+  0
+LINE
+  5
+32E
+330
+17
+100
+AcDbEntity
+  8
+形位公差
+100
+AcDbLine
+ 10
+323.0
+ 20
+108.0
+ 30
+0.0
+ 11
+333.0
+ 21
+108.0
+ 31
+0.0
+  0
+LINE
+  5
+32F
+330
+17
+100
+AcDbEntity
+  8
+形位公差
+100
+AcDbLine
+ 10
+333.0
+ 20
+108.0
+ 30
+0.0
+ 11
+333.0
+ 21
+118.0
+ 31
+0.0
+  0
+LINE
+  5
+330
+330
+17
+100
+AcDbEntity
+  8
+形位公差
+100
+AcDbLine
+ 10
+333.0
+ 20
+118.0
+ 30
+0.0
+ 11
+323.0
+ 21
+118.0
+ 31
+0.0
+  0
+LINE
+  5
+331
+330
+17
+100
+AcDbEntity
+  8
+形位公差
+100
+AcDbLine
+ 10
+323.0
+ 20
+118.0
+ 30
+0.0
+ 11
+323.0
+ 21
+108.0
+ 31
+0.0
+  0
+TEXT
+  5
+332
+330
+17
+100
+AcDbEntity
+  8
+形位公差
+100
+AcDbText
+ 10
+327.531
+ 20
+113.0
+ 30
+0.0
+ 40
+3.5
+  1
+A
+  7
+ISO_DIM
+ 72
+1
+ 11
+327.531
+ 21
+113.0
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+DIMENSION
+  5
+333
+330
+17
+100
+AcDbEntity
+  8
+尺寸标注
+100
+AcDbDimension
+280
+0
+  2
+*D10
+  3
+GB-A2
+ 10
+344.05548047910946
+ 20
+245.83355856267167
+ 30
+0.0
+ 11
+391.0
+ 21
+174.5
+ 31
+0.0
+ 70
+35
+ 71
+5
+  1
+4×%%c<> EQS
+100
+AcDbDiametricDimension
+ 15
+339.94451952089054
+ 25
+258.16644143732833
+ 35
+0.0
+1001
+ACAD
+1000
+DSTYLE
+1002
+{
+1070
+144
+1040
+1.0
+1070
+271
+1070
+0
+1070
+78
+1070
+0
+1070
+77
+1070
+1
+1070
+278
+1070
+46
+1002
+}
+  0
+ARC
+  5
+33C
+330
+17
+100
+AcDbEntity
+  8
+轮廓线
+100
+AcDbCircle
+ 10
+279.0
+ 20
+252.0
+ 30
+0.0
+ 40
+35.0
+100
+AcDbArc
+ 50
+106.60154959902023
+ 51
+433.39845040097975
+  0
+ARC
+  5
+33D
+330
+17
+100
+AcDbEntity
+  8
+轮廓线
+100
+AcDbCircle
+ 10
+279.0
+ 20
+252.0
+ 30
+0.0
+ 40
+36.0
+100
+AcDbArc
+ 50
+106.12762021316075
+ 51
+433.87237978683925
+  0
+LINE
+  5
+33E
+330
+17
+100
+AcDbEntity
+  8
+轮廓线
+100
+AcDbLine
+ 10
+269.3
+ 20
+291.9
+ 30
+0.0
+ 11
+288.7
+ 21
+291.9
+ 31
+0.0
+  0
+LINE
+  5
+33F
+330
+17
+100
+AcDbEntity
+  8
+轮廓线
+100
+AcDbLine
+ 10
+269.0
+ 20
+285.54101966249686
+ 30
+0.0
+ 11
+269.0
+ 21
+291.59999999999997
+ 31
+0.0
+  0
+ARC
+  5
+340
+330
+17
+100
+AcDbEntity
+  8
+轮廓线
+100
+AcDbCircle
+ 10
+269.3
+ 20
+291.59999999999997
+ 30
+0.0
+ 40
+0.3
+100
+AcDbArc
+ 50
+90.0
+ 51
+180.0
+  0
+LINE
+  5
+341
+330
+17
+100
+AcDbEntity
+  8
+轮廓线
+100
+AcDbLine
+ 10
+289.0
+ 20
+285.54101966249686
+ 30
+0.0
+ 11
+289.0
+ 21
+291.59999999999997
+ 31
+0.0
+  0
+ARC
+  5
+342
+330
+17
+100
+AcDbEntity
+  8
+轮廓线
+100
+AcDbCircle
+ 10
+288.7
+ 20
+291.59999999999997
+ 30
+0.0
+ 40
+0.3
+100
+AcDbArc
+ 50
+0.0
+ 51
+90.0
+  0
+CIRCLE
+  5
+343
+330
+17
+100
+AcDbEntity
+  8
+视图符号
+100
+AcDbCircle
+ 10
+269.3
+ 20
+291.59999999999997
+ 30
+0.0
+ 40
+2.3
+  0
+TEXT
+  5
+344
+330
+17
+100
+AcDbEntity
+  8
+视图符号
+100
+AcDbText
+ 10
+194.33
+ 20
+397.0
+ 30
+0.0
+ 40
+5.0
+  1
+I   (10 : 1)
+  7
+ISO_DIM
+ 72
+1
+ 11
+194.33
+ 21
+397.0
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+LINE
+  5
+345
+330
+17
+100
+AcDbEntity
+  8
+视图符号
+100
+AcDbLine
+ 10
+267.4
+ 20
+293.2
+ 30
+0.0
+ 11
+257.0
+ 21
+302.9
+ 31
+0.0
+  0
+LINE
+  5
+346
+330
+17
+100
+AcDbEntity
+  8
+视图符号
+100
+AcDbLine
+ 10
+257.0
+ 20
+302.9
+ 30
+0.0
+ 11
+229.0
+ 21
+302.9
+ 31
+0.0
+  0
+TEXT
+  5
+347
+330
+17
+100
+AcDbEntity
+  8
+视图符号
+100
+AcDbText
+ 10
+233.33
+ 20
+306.5
+ 30
+0.0
+ 40
+5.0
+  1
+I
+  7
+ISO_DIM
+ 72
+1
+ 11
+233.33
+ 21
+306.5
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+CIRCLE
+  5
+348
+330
+17
+100
+AcDbEntity
+  8
+视图符号
+100
+AcDbCircle
+ 10
+195.0
+ 20
+361.0
+ 30
+0.0
+ 40
+23.0
+  0
+LINE
+  5
+349
+330
+17
+100
+AcDbEntity
+  8
+轮廓线
+100
+AcDbLine
+ 10
+192.0
+ 20
+338.1964914980172
+ 30
+0.0
+ 11
+192.0
+ 21
+361.0
+ 31
+0.0
+  0
+ARC
+  5
+34A
+330
+17
+100
+AcDbEntity
+  8
+轮廓线
+100
+AcDbCircle
+ 10
+195.0
+ 20
+361.0
+ 30
+0.0
+ 40
+3.0
+100
+AcDbArc
+ 50
+90.0
+ 51
+180.0
+  0
+LINE
+  5
+34B
+330
+17
+100
+AcDbEntity
+  8
+轮廓线
+100
+AcDbLine
+ 10
+195.0
+ 20
+364.0
+ 30
+0.0
+ 11
+217.80350850198275
+ 21
+364.0
+ 31
+0.0
+  0
+DIMENSION
+  5
+34C
+330
+17
+100
+AcDbEntity
+  8
+尺寸标注
+100
+AcDbDimension
+280
+0
+  2
+*D11
+  3
+GB-A2
+ 10
+195.0
+ 20
+361.0
+ 30
+0.0
+ 11
+160.0
+ 21
+382.3
+ 31
+0.0
+ 70
+36
+ 71
+5
+  1
+R<>
+100
+AcDbRadialDimension
+ 15
+192.58747157560103
+ 25
+362.7831731832514
+ 35
+0.0
+1001
+ACAD
+1000
+DSTYLE
+1002
+{
+1070
+144
+1040
+0.1
+1070
+271
+1070
+1
+1070
+78
+1070
+0
+1070
+77
+1070
+1
+1070
+278
+1070
+46
+1070
+71
+1070
+1
+1070
+72
+1070
+0
+1070
+47
+1040
+0.1
+1070
+48
+1040
+0.05
+1070
+146
+1040
+0.71
+1070
+283
+1070
+1
+1070
+272
+1070
+2
+1070
+284
+1070
+0
+1002
+}
+  0
+DIMENSION
+  5
+357
+330
+17
+100
+AcDbEntity
+  8
+尺寸标注
+100
+AcDbDimension
+280
+0
+  2
+*D12
+  3
+GB-A2
+ 10
+269.0
+ 20
+377.0
+ 30
+0.0
+ 11
+279.0
+ 21
+380.6
+ 31
+0.0
+ 70
+32
+ 71
+5
+  1
+<> JS9
+100
+AcDbAlignedDimension
+ 13
+269.0
+ 23
+294.9
+ 33
+0.0
+ 14
+289.0
+ 24
+291.9
+ 34
+0.0
+ 50
+0.0
+100
+AcDbRotatedDimension
+1001
+ACAD
+1000
+DSTYLE
+1002
+{
+1070
+144
+1040
+1.0
+1070
+271
+1070
+0
+1070
+78
+1070
+0
+1070
+77
+1070
+1
+1070
+278
+1070
+46
+1070
+75
+1070
+1
+1070
+76
+1070
+1
+1002
+}
+  0
+LINE
+  5
+360
+330
+17
+100
+AcDbEntity
+  8
+尺寸标注
+100
+AcDbLine
+ 10
+269.0
+ 20
+294.9
+ 30
+0.0
+ 11
+269.0
+ 21
+307.5
+ 31
+0.0
+  0
+LINE
+  5
+361
+330
+17
+100
+AcDbEntity
+  8
+尺寸标注
+100
+AcDbLine
+ 10
+269.0
+ 20
+323.5
+ 30
+0.0
+ 11
+269.0
+ 21
+379.0
+ 31
+0.0
+  0
+LINE
+  5
+362
+330
+17
+100
+AcDbEntity
+  8
+尺寸标注
+100
+AcDbLine
+ 10
+289.0
+ 20
+291.9
+ 30
+0.0
+ 11
+289.0
+ 21
+307.5
+ 31
+0.0
+  0
+LINE
+  5
+363
+330
+17
+100
+AcDbEntity
+  8
+尺寸标注
+100
+AcDbLine
+ 10
+289.0
+ 20
+323.5
+ 30
+0.0
+ 11
+289.0
+ 21
+379.0
+ 31
+0.0
+  0
+DIMENSION
+  5
+364
+330
+17
+100
+AcDbEntity
+  8
+尺寸标注
+100
+AcDbDimension
+280
+0
+  2
+*D13
+  3
+GB-A2
+ 10
+407.0
+ 20
+217.0
+ 30
+0.0
+ 11
+402.2
+ 21
+254.45
+ 31
+0.0
+ 70
+32
+ 71
+5
+  1
+<>
+100
+AcDbAlignedDimension
+ 13
+279.0
+ 23
+217.0
+ 33
+0.0
+ 14
+290.0
+ 24
+291.9
+ 34
+0.0
+ 50
+90.0
+100
+AcDbRotatedDimension
+1001
+ACAD
+1000
+DSTYLE
+1002
+{
+1070
+144
+1040
+1.0
+1070
+271
+1070
+1
+1070
+78
+1070
+0
+1070
+77
+1070
+1
+1070
+278
+1070
+46
+1070
+75
+1070
+0
+1070
+76
+1070
+0
+1070
+71
+1070
+1
+1070
+72
+1070
+0
+1070
+47
+1040
+0.2
+1070
+48
+1040
+0.0
+1070
+146
+1040
+0.71
+1070
+283
+1070
+1
+1070
+272
+1070
+2
+1070
+284
+1070
+0
+1002
+}
+  0
+LINE
+  5
+373
+330
+17
+100
+AcDbEntity
+  8
+形位公差
+100
+AcDbLine
+ 10
+309.0
+ 20
+372.0
+ 30
+0.0
+ 11
+355.0
+ 21
+372.0
+ 31
+0.0
+  0
+LINE
+  5
+374
+330
+17
+100
+AcDbEntity
+  8
+形位公差
+100
+AcDbLine
+ 10
+355.0
+ 20
+372.0
+ 30
+0.0
+ 11
+355.0
+ 21
+382.0
+ 31
+0.0
+  0
+LINE
+  5
+375
+330
+17
+100
+AcDbEntity
+  8
+形位公差
+100
+AcDbLine
+ 10
+355.0
+ 20
+382.0
+ 30
+0.0
+ 11
+309.0
+ 21
+382.0
+ 31
+0.0
+  0
+LINE
+  5
+376
+330
+17
+100
+AcDbEntity
+  8
+形位公差
+100
+AcDbLine
+ 10
+309.0
+ 20
+382.0
+ 30
+0.0
+ 11
+309.0
+ 21
+372.0
+ 31
+0.0
+  0
+LINE
+  5
+377
+330
+17
+100
+AcDbEntity
+  8
+形位公差
+100
+AcDbLine
+ 10
+320.0
+ 20
+372.0
+ 30
+0.0
+ 11
+320.0
+ 21
+382.0
+ 31
+0.0
+  0
+LINE
+  5
+378
+330
+17
+100
+AcDbEntity
+  8
+形位公差
+100
+AcDbLine
+ 10
+340.0
+ 20
+372.0
+ 30
+0.0
+ 11
+340.0
+ 21
+382.0
+ 31
+0.0
+  0
+LINE
+  5
+379
+330
+17
+100
+AcDbEntity
+  8
+形位公差
+100
+AcDbLine
+ 10
+311.9
+ 20
+379.0
+ 30
+0.0
+ 11
+317.1
+ 21
+379.0
+ 31
+0.0
+  0
+LINE
+  5
+37A
+330
+17
+100
+AcDbEntity
+  8
+形位公差
+100
+AcDbLine
+ 10
+310.5
+ 20
+377.0
+ 30
+0.0
+ 11
+318.5
+ 21
+377.0
+ 31
+0.0
+  0
+LINE
+  5
+37B
+330
+17
+100
+AcDbEntity
+  8
+形位公差
+100
+AcDbLine
+ 10
+311.9
+ 20
+375.0
+ 30
+0.0
+ 11
+317.1
+ 21
+375.0
+ 31
+0.0
+  0
+TEXT
+  5
+37C
+330
+17
+100
+AcDbEntity
+  8
+形位公差
+100
+AcDbText
+ 10
+329.531
+ 20
+377.0
+ 30
+0.0
+ 40
+3.5
+  1
+0.030
+  7
+ISO_DIM
+ 72
+1
+ 11
+329.531
+ 21
+377.0
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+37D
+330
+17
+100
+AcDbEntity
+  8
+形位公差
+100
+AcDbText
+ 10
+347.031
+ 20
+377.0
+ 30
+0.0
+ 40
+3.5
+  1
+A
+  7
+ISO_DIM
+ 72
+1
+ 11
+347.031
+ 21
+377.0
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+LINE
+  5
+37E
+330
+17
+100
+AcDbEntity
+  8
+形位公差
+100
+AcDbLine
+ 10
+309.0
+ 20
+377.0
+ 30
+0.0
+ 11
+289.0
+ 21
+377.0
+ 31
+0.0
+  0
+SOLID
+  5
+37F
+330
+17
+100
+AcDbEntity
+  8
+形位公差
+100
+AcDbTrace
+ 10
+289.0
+ 20
+377.0
+ 30
+0.0
+ 11
+292.5
+ 21
+377.28
+ 31
+0.0
+ 12
+292.12
+ 22
+377.0
+ 32
+0.0
+ 13
+292.12
+ 23
+377.0
+ 33
+0.0
+  0
+SOLID
+  5
+380
+330
+17
+100
+AcDbEntity
+  8
+形位公差
+100
+AcDbTrace
+ 10
+289.0
+ 20
+377.0
+ 30
+0.0
+ 11
+292.5
+ 21
+376.72
+ 31
+0.0
+ 12
+292.12
+ 22
+377.0
+ 32
+0.0
+ 13
+292.12
+ 23
+377.0
+ 33
+0.0
+  0
+LINE
+  5
+381
+330
+17
+100
+AcDbEntity
+  8
+剖切位置
+100
+AcDbLine
+ 10
+279.0
+ 20
+349.4473684210526
+ 30
+0.0
+ 11
+279.0
+ 21
+357.4473684210526
+ 31
+0.0
+  0
+LINE
+  5
+382
+330
+17
+100
+AcDbEntity
+  8
+视图符号
+100
+AcDbLine
+ 10
+279.0
+ 20
+357.4473684210526
+ 30
+0.0
+ 11
+272.0
+ 21
+357.4473684210526
+ 31
+0.0
+  0
+SOLID
+  5
+383
+330
+17
+100
+AcDbEntity
+  8
+视图符号
+100
+AcDbTrace
+ 10
+272.0
+ 20
+357.4473684210526
+ 30
+0.0
+ 11
+275.5
+ 21
+358.0473684210526
+ 31
+0.0
+ 12
+275.12
+ 22
+357.4473684210526
+ 32
+0.0
+ 13
+275.12
+ 23
+357.4473684210526
+ 33
+0.0
+  0
+SOLID
+  5
+384
+330
+17
+100
+AcDbEntity
+  8
+视图符号
+100
+AcDbTrace
+ 10
+272.0
+ 20
+357.4473684210526
+ 30
+0.0
+ 11
+275.5
+ 21
+356.8473684210526
+ 31
+0.0
+ 12
+275.12
+ 22
+357.4473684210526
+ 32
+0.0
+ 13
+275.12
+ 23
+357.4473684210526
+ 33
+0.0
+  0
+TEXT
+  5
+385
+330
+17
+100
+AcDbEntity
+  8
+视图符号
+100
+AcDbText
+ 10
+283.531
+ 20
+353.4473684210526
+ 30
+0.0
+ 40
+3.5
+  1
+B
+  7
+ISO_DIM
+ 72
+1
+ 11
+283.531
+ 21
+353.4473684210526
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+LINE
+  5
+386
+330
+17
+100
+AcDbEntity
+  8
+剖切位置
+100
+AcDbLine
+ 10
+279.0
+ 20
+146.55263157894737
+ 30
+0.0
+ 11
+279.0
+ 21
+154.55263157894737
+ 31
+0.0
+  0
+LINE
+  5
+387
+330
+17
+100
+AcDbEntity
+  8
+视图符号
+100
+AcDbLine
+ 10
+279.0
+ 20
+146.55263157894737
+ 30
+0.0
+ 11
+272.0
+ 21
+146.55263157894737
+ 31
+0.0
+  0
+SOLID
+  5
+388
+330
+17
+100
+AcDbEntity
+  8
+视图符号
+100
+AcDbTrace
+ 10
+272.0
+ 20
+146.55263157894737
+ 30
+0.0
+ 11
+275.5
+ 21
+147.15263157894736
+ 31
+0.0
+ 12
+275.12
+ 22
+146.55263157894737
+ 32
+0.0
+ 13
+275.12
+ 23
+146.55263157894737
+ 33
+0.0
+  0
+SOLID
+  5
+389
+330
+17
+100
+AcDbEntity
+  8
+视图符号
+100
+AcDbTrace
+ 10
+272.0
+ 20
+146.55263157894737
+ 30
+0.0
+ 11
+275.5
+ 21
+145.95263157894738
+ 31
+0.0
+ 12
+275.12
+ 22
+146.55263157894737
+ 32
+0.0
+ 13
+275.12
+ 23
+146.55263157894737
+ 33
+0.0
+  0
+TEXT
+  5
+38A
+330
+17
+100
+AcDbEntity
+  8
+视图符号
+100
+AcDbText
+ 10
+283.531
+ 20
+150.55263157894737
+ 30
+0.0
+ 40
+3.5
+  1
+B
+  7
+ISO_DIM
+ 72
+1
+ 11
+283.531
+ 21
+150.55263157894737
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+38B
+330
+17
+100
+AcDbEntity
+  8
+视图符号
+100
+AcDbText
+ 10
+107.33
+ 20
+400.0
+ 30
+0.0
+ 40
+5.0
+  1
+B-B
+  7
+ISO_DIM
+ 72
+1
+ 11
+107.33
+ 21
+400.0
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+LINE
+  5
+38C
+330
+17
+100
+AcDbEntity
+  8
+形位公差
+100
+AcDbLine
+ 10
+359.0
+ 20
+337.0
+ 30
+0.0
+ 11
+405.0
+ 21
+337.0
+ 31
+0.0
+  0
+LINE
+  5
+38D
+330
+17
+100
+AcDbEntity
+  8
+形位公差
+100
+AcDbLine
+ 10
+405.0
+ 20
+337.0
+ 30
+0.0
+ 11
+405.0
+ 21
+347.0
+ 31
+0.0
+  0
+LINE
+  5
+38E
+330
+17
+100
+AcDbEntity
+  8
+形位公差
+100
+AcDbLine
+ 10
+405.0
+ 20
+347.0
+ 30
+0.0
+ 11
+359.0
+ 21
+347.0
+ 31
+0.0
+  0
+LINE
+  5
+38F
+330
+17
+100
+AcDbEntity
+  8
+形位公差
+100
+AcDbLine
+ 10
+359.0
+ 20
+347.0
+ 30
+0.0
+ 11
+359.0
+ 21
+337.0
+ 31
+0.0
+  0
+LINE
+  5
+390
+330
+17
+100
+AcDbEntity
+  8
+形位公差
+100
+AcDbLine
+ 10
+370.0
+ 20
+337.0
+ 30
+0.0
+ 11
+370.0
+ 21
+347.0
+ 31
+0.0
+  0
+LINE
+  5
+391
+330
+17
+100
+AcDbEntity
+  8
+形位公差
+100
+AcDbLine
+ 10
+390.0
+ 20
+337.0
+ 30
+0.0
+ 11
+390.0
+ 21
+347.0
+ 31
+0.0
+  0
+LINE
+  5
+392
+330
+17
+100
+AcDbEntity
+  8
+形位公差
+100
+AcDbLine
+ 10
+363.2
+ 20
+338.2
+ 30
+0.0
+ 11
+365.8
+ 21
+345.8
+ 31
+0.0
+  0
+SOLID
+  5
+393
+330
+17
+100
+AcDbEntity
+  8
+形位公差
+100
+AcDbTrace
+ 10
+365.8
+ 20
+345.8
+ 30
+0.0
+ 11
+365.31994627289737
+ 21
+342.2650815541098
+ 31
+0.0
+ 12
+364.7900944413235
+ 22
+342.84796836694557
+ 32
+0.0
+ 13
+364.7900944413235
+ 23
+342.84796836694557
+ 33
+0.0
+  0
+SOLID
+  5
+394
+330
+17
+100
+AcDbEntity
+  8
+形位公差
+100
+AcDbTrace
+ 10
+365.8
+ 20
+345.8
+ 30
+0.0
+ 11
+364.0142399736617
+ 21
+342.7117705512167
+ 31
+0.0
+ 12
+364.7900944413235
+ 22
+342.84796836694557
+ 32
+0.0
+ 13
+364.7900944413235
+ 23
+342.84796836694557
+ 33
+0.0
+  0
+TEXT
+  5
+395
+330
+17
+100
+AcDbEntity
+  8
+形位公差
+100
+AcDbText
+ 10
+379.531
+ 20
+342.0
+ 30
+0.0
+ 40
+3.5
+  1
+0.035
+  7
+ISO_DIM
+ 72
+1
+ 11
+379.531
+ 21
+342.0
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+396
+330
+17
+100
+AcDbEntity
+  8
+形位公差
+100
+AcDbText
+ 10
+397.031
+ 20
+342.0
+ 30
+0.0
+ 40
+3.5
+  1
+A
+  7
+ISO_DIM
+ 72
+1
+ 11
+397.031
+ 21
+342.0
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+LINE
+  5
+397
+330
+17
+100
+AcDbEntity
+  8
+形位公差
+100
+AcDbLine
+ 10
+359.0
+ 20
+342.0
+ 30
+0.0
+ 11
+354.0
+ 21
+342.0
+ 31
+0.0
+  0
+LINE
+  5
+398
+330
+17
+100
+AcDbEntity
+  8
+形位公差
+100
+AcDbLine
+ 10
+354.0
+ 20
+342.0
+ 30
+0.0
+ 11
+338.82354745285704
+ 21
+323.78825694342845
+ 31
+0.0
+  0
+SOLID
+  5
+399
+330
+17
+100
+AcDbEntity
+  8
+形位公差
+100
+AcDbTrace
+ 10
+338.82354745285704
+ 20
+323.78825694342845
+ 30
+0.0
+ 11
+340.84909089339544
+ 21
+326.6562830539253
+ 31
+0.0
+ 12
+340.82092277981025
+ 22
+326.1851073357723
+ 32
+0.0
+ 13
+340.82092277981025
+ 23
+326.1851073357723
+ 33
+0.0
+  0
+SOLID
+  5
+39A
+330
+17
+100
+AcDbEntity
+  8
+形位公差
+100
+AcDbTrace
+ 10
+338.82354745285704
+ 20
+323.78825694342845
+ 30
+0.0
+ 11
+341.27929480997
+ 21
+326.2977797901132
+ 31
+0.0
+ 12
+340.82092277981025
+ 22
+326.1851073357723
+ 32
+0.0
+ 13
+340.82092277981025
+ 23
+326.1851073357723
+ 33
+0.0
+  0
+LINE
+  5
+39B
+330
+17
+100
+AcDbEntity
+  8
+形位公差
+100
+AcDbLine
+ 10
+116.0
+ 20
+110.0
+ 30
+0.0
+ 11
+162.0
+ 21
+110.0
+ 31
+0.0
+  0
+LINE
+  5
+39C
+330
+17
+100
+AcDbEntity
+  8
+形位公差
+100
+AcDbLine
+ 10
+162.0
+ 20
+110.0
+ 30
+0.0
+ 11
+162.0
+ 21
+120.0
+ 31
+0.0
+  0
+LINE
+  5
+39D
+330
+17
+100
+AcDbEntity
+  8
+形位公差
+100
+AcDbLine
+ 10
+162.0
+ 20
+120.0
+ 30
+0.0
+ 11
+116.0
+ 21
+120.0
+ 31
+0.0
+  0
+LINE
+  5
+39E
+330
+17
+100
+AcDbEntity
+  8
+形位公差
+100
+AcDbLine
+ 10
+116.0
+ 20
+120.0
+ 30
+0.0
+ 11
+116.0
+ 21
+110.0
+ 31
+0.0
+  0
+LINE
+  5
+39F
+330
+17
+100
+AcDbEntity
+  8
+形位公差
+100
+AcDbLine
+ 10
+127.0
+ 20
+110.0
+ 30
+0.0
+ 11
+127.0
+ 21
+120.0
+ 31
+0.0
+  0
+LINE
+  5
+3A0
+330
+17
+100
+AcDbEntity
+  8
+形位公差
+100
+AcDbLine
+ 10
+147.0
+ 20
+110.0
+ 30
+0.0
+ 11
+147.0
+ 21
+120.0
+ 31
+0.0
+  0
+LINE
+  5
+3A1
+330
+17
+100
+AcDbEntity
+  8
+形位公差
+100
+AcDbLine
+ 10
+120.2
+ 20
+111.2
+ 30
+0.0
+ 11
+122.8
+ 21
+118.8
+ 31
+0.0
+  0
+SOLID
+  5
+3A2
+330
+17
+100
+AcDbEntity
+  8
+形位公差
+100
+AcDbTrace
+ 10
+122.8
+ 20
+118.8
+ 30
+0.0
+ 11
+122.31994627289734
+ 21
+115.26508155410978
+ 31
+0.0
+ 12
+121.79009444132348
+ 22
+115.84796836694552
+ 32
+0.0
+ 13
+121.79009444132348
+ 23
+115.84796836694552
+ 33
+0.0
+  0
+SOLID
+  5
+3A3
+330
+17
+100
+AcDbEntity
+  8
+形位公差
+100
+AcDbTrace
+ 10
+122.8
+ 20
+118.8
+ 30
+0.0
+ 11
+121.01423997366172
+ 21
+115.7117705512167
+ 31
+0.0
+ 12
+121.79009444132348
+ 22
+115.84796836694552
+ 32
+0.0
+ 13
+121.79009444132348
+ 23
+115.84796836694552
+ 33
+0.0
+  0
+TEXT
+  5
+3A4
+330
+17
+100
+AcDbEntity
+  8
+形位公差
+100
+AcDbText
+ 10
+136.531
+ 20
+115.0
+ 30
+0.0
+ 40
+3.5
+  1
+0.025
+  7
+ISO_DIM
+ 72
+1
+ 11
+136.531
+ 21
+115.0
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+3A5
+330
+17
+100
+AcDbEntity
+  8
+形位公差
+100
+AcDbText
+ 10
+154.031
+ 20
+115.0
+ 30
+0.0
+ 40
+3.5
+  1
+A
+  7
+ISO_DIM
+ 72
+1
+ 11
+154.031
+ 21
+115.0
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+LINE
+  5
+3A6
+330
+17
+100
+AcDbEntity
+  8
+形位公差
+100
+AcDbLine
+ 10
+162.0
+ 20
+115.0
+ 30
+0.0
+ 11
+175.0
+ 21
+115.0
+ 31
+0.0
+  0
+LINE
+  5
+3A7
+330
+17
+100
+AcDbEntity
+  8
+形位公差
+100
+AcDbLine
+ 10
+175.0
+ 20
+115.0
+ 30
+0.0
+ 11
+175.0
+ 21
+208.0
+ 31
+0.0
+  0
+LINE
+  5
+3A8
+330
+17
+100
+AcDbEntity
+  8
+形位公差
+100
+AcDbLine
+ 10
+175.0
+ 20
+208.0
+ 30
+0.0
+ 11
+146.0
+ 21
+208.0
+ 31
+0.0
+  0
+SOLID
+  5
+3A9
+330
+17
+100
+AcDbEntity
+  8
+形位公差
+100
+AcDbTrace
+ 10
+146.0
+ 20
+208.0
+ 30
+0.0
+ 11
+149.5
+ 21
+208.28
+ 31
+0.0
+ 12
+149.12
+ 22
+208.0
+ 32
+0.0
+ 13
+149.12
+ 23
+208.0
+ 33
+0.0
+  0
+SOLID
+  5
+3AA
+330
+17
+100
+AcDbEntity
+  8
+形位公差
+100
+AcDbTrace
+ 10
+146.0
+ 20
+208.0
+ 30
+0.0
+ 11
+149.5
+ 21
+207.72
+ 31
+0.0
+ 12
+149.12
+ 22
+208.0
+ 32
+0.0
+ 13
+149.12
+ 23
+208.0
+ 33
+0.0
+  0
+LINE
+  5
+3AB
+330
+17
+100
+AcDbEntity
+  8
+表面结构
+100
+AcDbLine
+ 10
+528.1132486540519
+ 20
+75.0
+ 30
+0.0
+ 11
+531.0
+ 21
+70.0
+ 31
+0.0
+  0
+LINE
+  5
+3AC
+330
+17
+100
+AcDbEntity
+  8
+表面结构
+100
+AcDbLine
+ 10
+531.0
+ 20
+70.0
+ 30
+0.0
+ 11
+537.062177826491
+ 21
+80.5
+ 31
+0.0
+  0
+LINE
+  5
+3AD
+330
+17
+100
+AcDbEntity
+  8
+表面结构
+100
+AcDbLine
+ 10
+537.062177826491
+ 20
+80.5
+ 30
+0.0
+ 11
+551.5
+ 21
+80.5
+ 31
+0.0
+  0
+LINE
+  5
+3AE
+330
+17
+100
+AcDbEntity
+  8
+表面结构
+100
+AcDbLine
+ 10
+528.1132486540519
+ 20
+75.0
+ 30
+0.0
+ 11
+533.8867513459481
+ 21
+75.0
+ 31
+0.0
+  0
+TEXT
+  5
+3AF
+330
+17
+100
+AcDbEntity
+  8
+表面结构
+100
+AcDbText
+ 10
+543.9309999999999
+ 20
+76.3
+ 30
+0.0
+ 40
+3.5
+  1
+Ra 6.3
+  7
+ISO_DIM
+ 72
+1
+ 11
+543.9309999999999
+ 21
+76.3
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+3B0
+330
+17
+100
+AcDbEntity
+  8
+表面结构
+100
+AcDbText
+ 10
+555.33
+ 20
+75.0
+ 30
+0.0
+ 40
+5.0
+  1
+(
+  7
+ISO_DIM
+ 72
+1
+ 11
+555.33
+ 21
+75.0
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+3B1
+330
+17
+100
+AcDbEntity
+  8
+表面结构
+100
+AcDbText
+ 10
+572.33
+ 20
+75.0
+ 30
+0.0
+ 40
+5.0
+  1
+)
+  7
+ISO_DIM
+ 72
+1
+ 11
+572.33
+ 21
+75.0
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+LINE
+  5
+3B2
+330
+17
+100
+AcDbEntity
+  8
+表面结构
+100
+AcDbLine
+ 10
+560.0
+ 20
+75.0
+ 30
+0.0
+ 11
+562.89
+ 21
+70.0
+ 31
+0.0
+  0
+LINE
+  5
+3B3
+330
+17
+100
+AcDbEntity
+  8
+表面结构
+100
+AcDbLine
+ 10
+562.89
+ 20
+70.0
+ 30
+0.0
+ 11
+568.95
+ 21
+80.5
+ 31
+0.0
+  0
+LINE
+  5
+3B4
+330
+17
+100
+AcDbEntity
+  8
+表格粗线
+100
+AcDbLine
+ 10
+422.0
+ 20
+184.89999999999998
+ 30
+0.0
+ 11
+574.0
+ 21
+184.89999999999998
+ 31
+0.0
+  0
+LINE
+  5
+3B5
+330
+17
+100
+AcDbEntity
+  8
+表格粗线
+100
+AcDbLine
+ 10
+574.0
+ 20
+184.89999999999998
+ 30
+0.0
+ 11
+574.0
+ 21
+397.0
+ 31
+0.0
+  0
+LINE
+  5
+3B6
+330
+17
+100
+AcDbEntity
+  8
+表格粗线
+100
+AcDbLine
+ 10
+574.0
+ 20
+397.0
+ 30
+0.0
+ 11
+422.0
+ 21
+397.0
+ 31
+0.0
+  0
+LINE
+  5
+3B7
+330
+17
+100
+AcDbEntity
+  8
+表格粗线
+100
+AcDbLine
+ 10
+422.0
+ 20
+397.0
+ 30
+0.0
+ 11
+422.0
+ 21
+184.89999999999998
+ 31
+0.0
+  0
+TEXT
+  5
+3B8
+330
+17
+100
+AcDbEntity
+  8
+表格文字
+100
+AcDbText
+ 10
+498.0
+ 20
+390.5
+ 30
+0.0
+ 40
+3.70068359375
+  1
+低速级大齿轮  z4
+  7
+ZH
+ 72
+1
+ 11
+498.0
+ 21
+390.5
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+LINE
+  5
+3B9
+330
+17
+100
+AcDbEntity
+  8
+表格细线
+100
+AcDbLine
+ 10
+482.0
+ 20
+184.89999999999998
+ 30
+0.0
+ 11
+482.0
+ 21
+384.0
+ 31
+0.0
+  0
+LINE
+  5
+3BA
+330
+17
+100
+AcDbEntity
+  8
+表格细线
+100
+AcDbLine
+ 10
+516.0
+ 20
+184.89999999999998
+ 30
+0.0
+ 11
+516.0
+ 21
+384.0
+ 31
+0.0
+  0
+LINE
+  5
+3BB
+330
+17
+100
+AcDbEntity
+  8
+表格粗线
+100
+AcDbLine
+ 10
+422.0
+ 20
+384.0
+ 30
+0.0
+ 11
+574.0
+ 21
+384.0
+ 31
+0.0
+  0
+TEXT
+  5
+3BC
+330
+17
+100
+AcDbEntity
+  8
+表格文字
+100
+AcDbText
+ 10
+425.0
+ 20
+379.475
+ 30
+0.0
+ 40
+2.79296875
+  1
+法向模数
+  7
+ZH
+ 11
+425.0
+ 21
+379.475
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+3BD
+330
+17
+100
+AcDbEntity
+  8
+表格文字
+100
+AcDbText
+ 10
+496.581
+ 20
+379.475
+ 30
+0.0
+ 40
+3.5
+  1
+m
+  7
+ISO_DIM
+ 72
+1
+ 11
+496.581
+ 21
+379.475
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+3BE
+330
+17
+100
+AcDbEntity
+  8
+表格文字
+100
+AcDbText
+ 10
+501.065
+ 20
+378.27500000000003
+ 30
+0.0
+ 40
+2.5
+  1
+n
+  7
+ISO_DIM
+ 72
+1
+ 11
+501.065
+ 21
+378.27500000000003
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+3BF
+330
+17
+100
+AcDbEntity
+  8
+表格文字
+100
+AcDbText
+ 10
+544.531
+ 20
+379.475
+ 30
+0.0
+ 40
+3.5
+  1
+2.5
+  7
+ISO_DIM
+ 72
+1
+ 11
+544.531
+ 21
+379.475
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+LINE
+  5
+3C0
+330
+17
+100
+AcDbEntity
+  8
+表格细线
+100
+AcDbLine
+ 10
+422.0
+ 20
+374.95
+ 30
+0.0
+ 11
+574.0
+ 21
+374.95
+ 31
+0.0
+  0
+TEXT
+  5
+3C1
+330
+17
+100
+AcDbEntity
+  8
+表格文字
+100
+AcDbText
+ 10
+425.0
+ 20
+370.425
+ 30
+0.0
+ 40
+2.79296875
+  1
+齿数
+  7
+ZH
+ 11
+425.0
+ 21
+370.425
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+3C2
+330
+17
+100
+AcDbEntity
+  8
+表格文字
+100
+AcDbText
+ 10
+498.531
+ 20
+370.425
+ 30
+0.0
+ 40
+3.5
+  1
+z
+  7
+ISO_DIM
+ 72
+1
+ 11
+498.531
+ 21
+370.425
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+3C3
+330
+17
+100
+AcDbEntity
+  8
+表格文字
+100
+AcDbText
+ 10
+544.531
+ 20
+370.425
+ 30
+0.0
+ 40
+3.5
+  1
+72
+  7
+ISO_DIM
+ 72
+1
+ 11
+544.531
+ 21
+370.425
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+LINE
+  5
+3C4
+330
+17
+100
+AcDbEntity
+  8
+表格细线
+100
+AcDbLine
+ 10
+422.0
+ 20
+365.9
+ 30
+0.0
+ 11
+574.0
+ 21
+365.9
+ 31
+0.0
+  0
+TEXT
+  5
+3C5
+330
+17
+100
+AcDbEntity
+  8
+表格文字
+100
+AcDbText
+ 10
+425.0
+ 20
+361.375
+ 30
+0.0
+ 40
+2.79296875
+  1
+法向压力角
+  7
+ZH
+ 11
+425.0
+ 21
+361.375
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+3C6
+330
+17
+100
+AcDbEntity
+  8
+表格文字
+100
+AcDbText
+ 10
+496.581
+ 20
+361.375
+ 30
+0.0
+ 40
+3.5
+  1
+α
+  7
+ISO_DIM
+ 72
+1
+ 11
+496.581
+ 21
+361.375
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+3C7
+330
+17
+100
+AcDbEntity
+  8
+表格文字
+100
+AcDbText
+ 10
+501.065
+ 20
+360.175
+ 30
+0.0
+ 40
+2.5
+  1
+n
+  7
+ISO_DIM
+ 72
+1
+ 11
+501.065
+ 21
+360.175
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+3C8
+330
+17
+100
+AcDbEntity
+  8
+表格文字
+100
+AcDbText
+ 10
+544.531
+ 20
+361.375
+ 30
+0.0
+ 40
+3.5
+  1
+20°
+  7
+ISO_DIM
+ 72
+1
+ 11
+544.531
+ 21
+361.375
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+LINE
+  5
+3C9
+330
+17
+100
+AcDbEntity
+  8
+表格细线
+100
+AcDbLine
+ 10
+422.0
+ 20
+356.84999999999997
+ 30
+0.0
+ 11
+574.0
+ 21
+356.84999999999997
+ 31
+0.0
+  0
+TEXT
+  5
+3CA
+330
+17
+100
+AcDbEntity
+  8
+表格文字
+100
+AcDbText
+ 10
+425.0
+ 20
+352.325
+ 30
+0.0
+ 40
+2.79296875
+  1
+齿顶高系数
+  7
+ZH
+ 11
+425.0
+ 21
+352.325
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+3CB
+330
+17
+100
+AcDbEntity
+  8
+表格文字
+100
+AcDbText
+ 10
+496.581
+ 20
+352.325
+ 30
+0.0
+ 40
+3.5
+  1
+h
+  7
+ISO_DIM
+ 72
+1
+ 11
+496.581
+ 21
+352.325
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+3CC
+330
+17
+100
+AcDbEntity
+  8
+表格文字
+100
+AcDbText
+ 10
+501.065
+ 20
+351.125
+ 30
+0.0
+ 40
+2.5
+  1
+a
+  7
+ISO_DIM
+ 72
+1
+ 11
+501.065
+ 21
+351.125
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+3CD
+330
+17
+100
+AcDbEntity
+  8
+表格文字
+100
+AcDbText
+ 10
+501.065
+ 20
+353.925
+ 30
+0.0
+ 40
+2.5
+  1
+*
+  7
+ISO_DIM
+ 72
+1
+ 11
+501.065
+ 21
+353.925
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+3CE
+330
+17
+100
+AcDbEntity
+  8
+表格文字
+100
+AcDbText
+ 10
+544.531
+ 20
+352.325
+ 30
+0.0
+ 40
+3.5
+  1
+1.00
+  7
+ISO_DIM
+ 72
+1
+ 11
+544.531
+ 21
+352.325
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+LINE
+  5
+3CF
+330
+17
+100
+AcDbEntity
+  8
+表格细线
+100
+AcDbLine
+ 10
+422.0
+ 20
+347.79999999999995
+ 30
+0.0
+ 11
+574.0
+ 21
+347.79999999999995
+ 31
+0.0
+  0
+TEXT
+  5
+3D0
+330
+17
+100
+AcDbEntity
+  8
+表格文字
+100
+AcDbText
+ 10
+425.0
+ 20
+343.275
+ 30
+0.0
+ 40
+2.79296875
+  1
+顶隙系数
+  7
+ZH
+ 11
+425.0
+ 21
+343.275
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+3D1
+330
+17
+100
+AcDbEntity
+  8
+表格文字
+100
+AcDbText
+ 10
+496.581
+ 20
+343.275
+ 30
+0.0
+ 40
+3.5
+  1
+c
+  7
+ISO_DIM
+ 72
+1
+ 11
+496.581
+ 21
+343.275
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+3D2
+330
+17
+100
+AcDbEntity
+  8
+表格文字
+100
+AcDbText
+ 10
+501.065
+ 20
+344.875
+ 30
+0.0
+ 40
+2.5
+  1
+*
+  7
+ISO_DIM
+ 72
+1
+ 11
+501.065
+ 21
+344.875
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+3D3
+330
+17
+100
+AcDbEntity
+  8
+表格文字
+100
+AcDbText
+ 10
+544.531
+ 20
+343.275
+ 30
+0.0
+ 40
+3.5
+  1
+0.25
+  7
+ISO_DIM
+ 72
+1
+ 11
+544.531
+ 21
+343.275
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+LINE
+  5
+3D4
+330
+17
+100
+AcDbEntity
+  8
+表格细线
+100
+AcDbLine
+ 10
+422.0
+ 20
+338.74999999999994
+ 30
+0.0
+ 11
+574.0
+ 21
+338.74999999999994
+ 31
+0.0
+  0
+TEXT
+  5
+3D5
+330
+17
+100
+AcDbEntity
+  8
+表格文字
+100
+AcDbText
+ 10
+425.0
+ 20
+334.22499999999997
+ 30
+0.0
+ 40
+2.79296875
+  1
+法向变位系数
+  7
+ZH
+ 11
+425.0
+ 21
+334.22499999999997
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+3D6
+330
+17
+100
+AcDbEntity
+  8
+表格文字
+100
+AcDbText
+ 10
+496.581
+ 20
+334.22499999999997
+ 30
+0.0
+ 40
+3.5
+  1
+x
+  7
+ISO_DIM
+ 72
+1
+ 11
+496.581
+ 21
+334.22499999999997
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+3D7
+330
+17
+100
+AcDbEntity
+  8
+表格文字
+100
+AcDbText
+ 10
+501.065
+ 20
+333.025
+ 30
+0.0
+ 40
+2.5
+  1
+n
+  7
+ISO_DIM
+ 72
+1
+ 11
+501.065
+ 21
+333.025
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+3D8
+330
+17
+100
+AcDbEntity
+  8
+表格文字
+100
+AcDbText
+ 10
+544.531
+ 20
+334.22499999999997
+ 30
+0.0
+ 40
+3.5
+  1
+0
+  7
+ISO_DIM
+ 72
+1
+ 11
+544.531
+ 21
+334.22499999999997
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+LINE
+  5
+3D9
+330
+17
+100
+AcDbEntity
+  8
+表格细线
+100
+AcDbLine
+ 10
+422.0
+ 20
+329.69999999999993
+ 30
+0.0
+ 11
+574.0
+ 21
+329.69999999999993
+ 31
+0.0
+  0
+TEXT
+  5
+3DA
+330
+17
+100
+AcDbEntity
+  8
+表格文字
+100
+AcDbText
+ 10
+425.0
+ 20
+325.17499999999995
+ 30
+0.0
+ 40
+2.79296875
+  1
+螺旋角
+  7
+ZH
+ 11
+425.0
+ 21
+325.17499999999995
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+3DB
+330
+17
+100
+AcDbEntity
+  8
+表格文字
+100
+AcDbText
+ 10
+498.531
+ 20
+325.17499999999995
+ 30
+0.0
+ 40
+3.5
+  1
+β
+  7
+ISO_DIM
+ 72
+1
+ 11
+498.531
+ 21
+325.17499999999995
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+3DC
+330
+17
+100
+AcDbEntity
+  8
+表格文字
+100
+AcDbText
+ 10
+544.531
+ 20
+325.17499999999995
+ 30
+0.0
+ 40
+3.5
+  1
+8°16′38″
+  7
+ISO_DIM
+ 72
+1
+ 11
+544.531
+ 21
+325.17499999999995
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+LINE
+  5
+3DD
+330
+17
+100
+AcDbEntity
+  8
+表格细线
+100
+AcDbLine
+ 10
+422.0
+ 20
+320.6499999999999
+ 30
+0.0
+ 11
+574.0
+ 21
+320.6499999999999
+ 31
+0.0
+  0
+TEXT
+  5
+3DE
+330
+17
+100
+AcDbEntity
+  8
+表格文字
+100
+AcDbText
+ 10
+425.0
+ 20
+316.12499999999994
+ 30
+0.0
+ 40
+2.79296875
+  1
+旋向
+  7
+ZH
+ 11
+425.0
+ 21
+316.12499999999994
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+3DF
+330
+17
+100
+AcDbEntity
+  8
+表格文字
+100
+AcDbText
+ 10
+545.0
+ 20
+316.12499999999994
+ 30
+0.0
+ 40
+2.9326171875
+  1
+右旋
+  7
+ZH
+ 72
+1
+ 11
+545.0
+ 21
+316.12499999999994
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+LINE
+  5
+3E0
+330
+17
+100
+AcDbEntity
+  8
+表格粗线
+100
+AcDbLine
+ 10
+422.0
+ 20
+311.5999999999999
+ 30
+0.0
+ 11
+574.0
+ 21
+311.5999999999999
+ 31
+0.0
+  0
+TEXT
+  5
+3E1
+330
+17
+100
+AcDbEntity
+  8
+表格文字
+100
+AcDbText
+ 10
+425.0
+ 20
+307.07499999999993
+ 30
+0.0
+ 40
+2.79296875
+  1
+分度圆直径
+  7
+ZH
+ 11
+425.0
+ 21
+307.07499999999993
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+3E2
+330
+17
+100
+AcDbEntity
+  8
+表格文字
+100
+AcDbText
+ 10
+498.531
+ 20
+307.07499999999993
+ 30
+0.0
+ 40
+3.5
+  1
+d
+  7
+ISO_DIM
+ 72
+1
+ 11
+498.531
+ 21
+307.07499999999993
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+3E3
+330
+17
+100
+AcDbEntity
+  8
+表格文字
+100
+AcDbText
+ 10
+544.531
+ 20
+307.07499999999993
+ 30
+0.0
+ 40
+3.5
+  1
+181.895
+  7
+ISO_DIM
+ 72
+1
+ 11
+544.531
+ 21
+307.07499999999993
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+LINE
+  5
+3E4
+330
+17
+100
+AcDbEntity
+  8
+表格细线
+100
+AcDbLine
+ 10
+422.0
+ 20
+302.5499999999999
+ 30
+0.0
+ 11
+574.0
+ 21
+302.5499999999999
+ 31
+0.0
+  0
+TEXT
+  5
+3E5
+330
+17
+100
+AcDbEntity
+  8
+表格文字
+100
+AcDbText
+ 10
+425.0
+ 20
+298.0249999999999
+ 30
+0.0
+ 40
+2.79296875
+  1
+齿根圆直径
+  7
+ZH
+ 11
+425.0
+ 21
+298.0249999999999
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+3E6
+330
+17
+100
+AcDbEntity
+  8
+表格文字
+100
+AcDbText
+ 10
+496.581
+ 20
+298.0249999999999
+ 30
+0.0
+ 40
+3.5
+  1
+d
+  7
+ISO_DIM
+ 72
+1
+ 11
+496.581
+ 21
+298.0249999999999
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+3E7
+330
+17
+100
+AcDbEntity
+  8
+表格文字
+100
+AcDbText
+ 10
+501.065
+ 20
+296.82499999999993
+ 30
+0.0
+ 40
+2.5
+  1
+f
+  7
+ISO_DIM
+ 72
+1
+ 11
+501.065
+ 21
+296.82499999999993
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+3E8
+330
+17
+100
+AcDbEntity
+  8
+表格文字
+100
+AcDbText
+ 10
+544.531
+ 20
+298.0249999999999
+ 30
+0.0
+ 40
+3.5
+  1
+175.645
+  7
+ISO_DIM
+ 72
+1
+ 11
+544.531
+ 21
+298.0249999999999
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+LINE
+  5
+3E9
+330
+17
+100
+AcDbEntity
+  8
+表格细线
+100
+AcDbLine
+ 10
+422.0
+ 20
+293.4999999999999
+ 30
+0.0
+ 11
+574.0
+ 21
+293.4999999999999
+ 31
+0.0
+  0
+TEXT
+  5
+3EA
+330
+17
+100
+AcDbEntity
+  8
+表格文字
+100
+AcDbText
+ 10
+425.0
+ 20
+288.9749999999999
+ 30
+0.0
+ 40
+2.79296875
+  1
+齿宽
+  7
+ZH
+ 11
+425.0
+ 21
+288.9749999999999
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+3EB
+330
+17
+100
+AcDbEntity
+  8
+表格文字
+100
+AcDbText
+ 10
+498.531
+ 20
+288.9749999999999
+ 30
+0.0
+ 40
+3.5
+  1
+b
+  7
+ISO_DIM
+ 72
+1
+ 11
+498.531
+ 21
+288.9749999999999
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+3EC
+330
+17
+100
+AcDbEntity
+  8
+表格文字
+100
+AcDbText
+ 10
+544.531
+ 20
+288.9749999999999
+ 30
+0.0
+ 40
+3.5
+  1
+86
+  7
+ISO_DIM
+ 72
+1
+ 11
+544.531
+ 21
+288.9749999999999
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+LINE
+  5
+3ED
+330
+17
+100
+AcDbEntity
+  8
+表格细线
+100
+AcDbLine
+ 10
+422.0
+ 20
+284.4499999999999
+ 30
+0.0
+ 11
+574.0
+ 21
+284.4499999999999
+ 31
+0.0
+  0
+TEXT
+  5
+3EE
+330
+17
+100
+AcDbEntity
+  8
+表格文字
+100
+AcDbText
+ 10
+425.0
+ 20
+279.9249999999999
+ 30
+0.0
+ 40
+2.79296875
+  1
+中心距
+  7
+ZH
+ 11
+425.0
+ 21
+279.9249999999999
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+3EF
+330
+17
+100
+AcDbEntity
+  8
+表格文字
+100
+AcDbText
+ 10
+498.531
+ 20
+279.9249999999999
+ 30
+0.0
+ 40
+3.5
+  1
+a
+  7
+ISO_DIM
+ 72
+1
+ 11
+498.531
+ 21
+279.9249999999999
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+3F0
+330
+17
+100
+AcDbEntity
+  8
+表格文字
+100
+AcDbText
+ 10
+544.531
+ 20
+279.9249999999999
+ 30
+0.0
+ 40
+3.5
+  1
+120 ±0.027
+  7
+ISO_DIM
+ 72
+1
+ 11
+544.531
+ 21
+279.9249999999999
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+LINE
+  5
+3F1
+330
+17
+100
+AcDbEntity
+  8
+表格细线
+100
+AcDbLine
+ 10
+422.0
+ 20
+275.39999999999986
+ 30
+0.0
+ 11
+574.0
+ 21
+275.39999999999986
+ 31
+0.0
+  0
+TEXT
+  5
+3F2
+330
+17
+100
+AcDbEntity
+  8
+表格文字
+100
+AcDbText
+ 10
+425.0
+ 20
+270.8749999999999
+ 30
+0.0
+ 40
+2.79296875
+  1
+配对图号、齿数
+  7
+ZH
+ 11
+425.0
+ 21
+270.8749999999999
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+3F3
+330
+17
+100
+AcDbEntity
+  8
+表格文字
+100
+AcDbText
+ 10
+544.531
+ 20
+270.8749999999999
+ 30
+0.0
+ 40
+3.5
+  1
+T401-03    23
+  7
+ISO_DIM
+ 72
+1
+ 11
+544.531
+ 21
+270.8749999999999
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+LINE
+  5
+3F4
+330
+17
+100
+AcDbEntity
+  8
+表格粗线
+100
+AcDbLine
+ 10
+422.0
+ 20
+266.34999999999985
+ 30
+0.0
+ 11
+574.0
+ 21
+266.34999999999985
+ 31
+0.0
+  0
+TEXT
+  5
+3F5
+330
+17
+100
+AcDbEntity
+  8
+表格文字
+100
+AcDbText
+ 10
+425.0
+ 20
+261.8249999999999
+ 30
+0.0
+ 40
+2.79296875
+  1
+精度等级
+  7
+ZH
+ 11
+425.0
+ 21
+261.8249999999999
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+3F6
+330
+17
+100
+AcDbEntity
+  8
+表格文字
+100
+AcDbText
+ 10
+545.0
+ 20
+261.8249999999999
+ 30
+0.0
+ 40
+2.9326171875
+  1
+6 级
+  7
+ZH
+ 72
+1
+ 11
+545.0
+ 21
+261.8249999999999
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+LINE
+  5
+3F7
+330
+17
+100
+AcDbEntity
+  8
+表格细线
+100
+AcDbLine
+ 10
+422.0
+ 20
+257.29999999999984
+ 30
+0.0
+ 11
+574.0
+ 21
+257.29999999999984
+ 31
+0.0
+  0
+TEXT
+  5
+3F8
+330
+17
+100
+AcDbEntity
+  8
+表格文字
+100
+AcDbText
+ 10
+425.0
+ 20
+252.77499999999984
+ 30
+0.0
+ 40
+2.79296875
+  1
+单个齿距偏差
+  7
+ZH
+ 11
+425.0
+ 21
+252.77499999999984
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+3F9
+330
+17
+100
+AcDbEntity
+  8
+表格文字
+100
+AcDbText
+ 10
+496.581
+ 20
+252.77499999999984
+ 30
+0.0
+ 40
+3.5
+  1
+f
+  7
+ISO_DIM
+ 72
+1
+ 11
+496.581
+ 21
+252.77499999999984
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+3FA
+330
+17
+100
+AcDbEntity
+  8
+表格文字
+100
+AcDbText
+ 10
+501.065
+ 20
+251.57499999999985
+ 30
+0.0
+ 40
+2.5
+  1
+pt
+  7
+ISO_DIM
+ 72
+1
+ 11
+501.065
+ 21
+251.57499999999985
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+3FB
+330
+17
+100
+AcDbEntity
+  8
+表格文字
+100
+AcDbText
+ 10
+544.531
+ 20
+252.77499999999984
+ 30
+0.0
+ 40
+3.5
+  1
+±0.0090
+  7
+ISO_DIM
+ 72
+1
+ 11
+544.531
+ 21
+252.77499999999984
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+LINE
+  5
+3FC
+330
+17
+100
+AcDbEntity
+  8
+表格细线
+100
+AcDbLine
+ 10
+422.0
+ 20
+248.24999999999983
+ 30
+0.0
+ 11
+574.0
+ 21
+248.24999999999983
+ 31
+0.0
+  0
+TEXT
+  5
+3FD
+330
+17
+100
+AcDbEntity
+  8
+表格文字
+100
+AcDbText
+ 10
+425.0
+ 20
+243.72499999999982
+ 30
+0.0
+ 40
+2.79296875
+  1
+齿距累积总偏差
+  7
+ZH
+ 11
+425.0
+ 21
+243.72499999999982
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+3FE
+330
+17
+100
+AcDbEntity
+  8
+表格文字
+100
+AcDbText
+ 10
+496.581
+ 20
+243.72499999999982
+ 30
+0.0
+ 40
+3.5
+  1
+F
+  7
+ISO_DIM
+ 72
+1
+ 11
+496.581
+ 21
+243.72499999999982
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+3FF
+330
+17
+100
+AcDbEntity
+  8
+表格文字
+100
+AcDbText
+ 10
+501.065
+ 20
+242.52499999999984
+ 30
+0.0
+ 40
+2.5
+  1
+p
+  7
+ISO_DIM
+ 72
+1
+ 11
+501.065
+ 21
+242.52499999999984
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+400
+330
+17
+100
+AcDbEntity
+  8
+表格文字
+100
+AcDbText
+ 10
+544.531
+ 20
+243.72499999999982
+ 30
+0.0
+ 40
+3.5
+  1
+0.035
+  7
+ISO_DIM
+ 72
+1
+ 11
+544.531
+ 21
+243.72499999999982
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+LINE
+  5
+401
+330
+17
+100
+AcDbEntity
+  8
+表格细线
+100
+AcDbLine
+ 10
+422.0
+ 20
+239.19999999999982
+ 30
+0.0
+ 11
+574.0
+ 21
+239.19999999999982
+ 31
+0.0
+  0
+TEXT
+  5
+402
+330
+17
+100
+AcDbEntity
+  8
+表格文字
+100
+AcDbText
+ 10
+425.0
+ 20
+234.6749999999998
+ 30
+0.0
+ 40
+2.79296875
+  1
+齿廓总偏差
+  7
+ZH
+ 11
+425.0
+ 21
+234.6749999999998
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+403
+330
+17
+100
+AcDbEntity
+  8
+表格文字
+100
+AcDbText
+ 10
+496.581
+ 20
+234.6749999999998
+ 30
+0.0
+ 40
+3.5
+  1
+F
+  7
+ISO_DIM
+ 72
+1
+ 11
+496.581
+ 21
+234.6749999999998
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+404
+330
+17
+100
+AcDbEntity
+  8
+表格文字
+100
+AcDbText
+ 10
+501.065
+ 20
+233.47499999999982
+ 30
+0.0
+ 40
+2.5
+  1
+α
+  7
+ISO_DIM
+ 72
+1
+ 11
+501.065
+ 21
+233.47499999999982
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+405
+330
+17
+100
+AcDbEntity
+  8
+表格文字
+100
+AcDbText
+ 10
+544.531
+ 20
+234.6749999999998
+ 30
+0.0
+ 40
+3.5
+  1
+0.013
+  7
+ISO_DIM
+ 72
+1
+ 11
+544.531
+ 21
+234.6749999999998
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+LINE
+  5
+406
+330
+17
+100
+AcDbEntity
+  8
+表格细线
+100
+AcDbLine
+ 10
+422.0
+ 20
+230.1499999999998
+ 30
+0.0
+ 11
+574.0
+ 21
+230.1499999999998
+ 31
+0.0
+  0
+TEXT
+  5
+407
+330
+17
+100
+AcDbEntity
+  8
+表格文字
+100
+AcDbText
+ 10
+425.0
+ 20
+225.6249999999998
+ 30
+0.0
+ 40
+2.79296875
+  1
+螺旋线总偏差
+  7
+ZH
+ 11
+425.0
+ 21
+225.6249999999998
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+408
+330
+17
+100
+AcDbEntity
+  8
+表格文字
+100
+AcDbText
+ 10
+496.581
+ 20
+225.6249999999998
+ 30
+0.0
+ 40
+3.5
+  1
+F
+  7
+ISO_DIM
+ 72
+1
+ 11
+496.581
+ 21
+225.6249999999998
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+409
+330
+17
+100
+AcDbEntity
+  8
+表格文字
+100
+AcDbText
+ 10
+501.065
+ 20
+224.4249999999998
+ 30
+0.0
+ 40
+2.5
+  1
+β
+  7
+ISO_DIM
+ 72
+1
+ 11
+501.065
+ 21
+224.4249999999998
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+40A
+330
+17
+100
+AcDbEntity
+  8
+表格文字
+100
+AcDbText
+ 10
+544.531
+ 20
+225.6249999999998
+ 30
+0.0
+ 40
+3.5
+  1
+0.015
+  7
+ISO_DIM
+ 72
+1
+ 11
+544.531
+ 21
+225.6249999999998
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+LINE
+  5
+40B
+330
+17
+100
+AcDbEntity
+  8
+表格细线
+100
+AcDbLine
+ 10
+422.0
+ 20
+221.0999999999998
+ 30
+0.0
+ 11
+574.0
+ 21
+221.0999999999998
+ 31
+0.0
+  0
+TEXT
+  5
+40C
+330
+17
+100
+AcDbEntity
+  8
+表格文字
+100
+AcDbText
+ 10
+425.0
+ 20
+216.5749999999998
+ 30
+0.0
+ 40
+2.79296875
+  1
+径向跳动
+  7
+ZH
+ 11
+425.0
+ 21
+216.5749999999998
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+40D
+330
+17
+100
+AcDbEntity
+  8
+表格文字
+100
+AcDbText
+ 10
+496.581
+ 20
+216.5749999999998
+ 30
+0.0
+ 40
+3.5
+  1
+F
+  7
+ISO_DIM
+ 72
+1
+ 11
+496.581
+ 21
+216.5749999999998
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+40E
+330
+17
+100
+AcDbEntity
+  8
+表格文字
+100
+AcDbText
+ 10
+501.065
+ 20
+215.3749999999998
+ 30
+0.0
+ 40
+2.5
+  1
+r
+  7
+ISO_DIM
+ 72
+1
+ 11
+501.065
+ 21
+215.3749999999998
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+40F
+330
+17
+100
+AcDbEntity
+  8
+表格文字
+100
+AcDbText
+ 10
+544.531
+ 20
+216.5749999999998
+ 30
+0.0
+ 40
+3.5
+  1
+0.028
+  7
+ISO_DIM
+ 72
+1
+ 11
+544.531
+ 21
+216.5749999999998
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+LINE
+  5
+410
+330
+17
+100
+AcDbEntity
+  8
+表格粗线
+100
+AcDbLine
+ 10
+422.0
+ 20
+212.04999999999978
+ 30
+0.0
+ 11
+574.0
+ 21
+212.04999999999978
+ 31
+0.0
+  0
+TEXT
+  5
+411
+330
+17
+100
+AcDbEntity
+  8
+表格文字
+100
+AcDbText
+ 10
+425.0
+ 20
+207.52499999999978
+ 30
+0.0
+ 40
+2.79296875
+  1
+跨齿数
+  7
+ZH
+ 11
+425.0
+ 21
+207.52499999999978
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+412
+330
+17
+100
+AcDbEntity
+  8
+表格文字
+100
+AcDbText
+ 10
+498.531
+ 20
+207.52499999999978
+ 30
+0.0
+ 40
+3.5
+  1
+k
+  7
+ISO_DIM
+ 72
+1
+ 11
+498.531
+ 21
+207.52499999999978
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+413
+330
+17
+100
+AcDbEntity
+  8
+表格文字
+100
+AcDbText
+ 10
+544.531
+ 20
+207.52499999999978
+ 30
+0.0
+ 40
+3.5
+  1
+9
+  7
+ISO_DIM
+ 72
+1
+ 11
+544.531
+ 21
+207.52499999999978
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+LINE
+  5
+414
+330
+17
+100
+AcDbEntity
+  8
+表格细线
+100
+AcDbLine
+ 10
+422.0
+ 20
+202.99999999999977
+ 30
+0.0
+ 11
+574.0
+ 21
+202.99999999999977
+ 31
+0.0
+  0
+TEXT
+  5
+415
+330
+17
+100
+AcDbEntity
+  8
+表格文字
+100
+AcDbText
+ 10
+425.0
+ 20
+198.47499999999977
+ 30
+0.0
+ 40
+2.79296875
+  1
+理论公法线长度
+  7
+ZH
+ 11
+425.0
+ 21
+198.47499999999977
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+416
+330
+17
+100
+AcDbEntity
+  8
+表格文字
+100
+AcDbText
+ 10
+496.581
+ 20
+198.47499999999977
+ 30
+0.0
+ 40
+3.5
+  1
+W
+  7
+ISO_DIM
+ 72
+1
+ 11
+496.581
+ 21
+198.47499999999977
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+417
+330
+17
+100
+AcDbEntity
+  8
+表格文字
+100
+AcDbText
+ 10
+501.065
+ 20
+197.27499999999978
+ 30
+0.0
+ 40
+2.5
+  1
+k
+  7
+ISO_DIM
+ 72
+1
+ 11
+501.065
+ 21
+197.27499999999978
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+418
+330
+17
+100
+AcDbEntity
+  8
+表格文字
+100
+AcDbText
+ 10
+544.531
+ 20
+198.47499999999977
+ 30
+0.0
+ 40
+3.5
+  1
+65.330
+  7
+ISO_DIM
+ 72
+1
+ 11
+544.531
+ 21
+198.47499999999977
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+LINE
+  5
+419
+330
+17
+100
+AcDbEntity
+  8
+表格细线
+100
+AcDbLine
+ 10
+422.0
+ 20
+193.94999999999976
+ 30
+0.0
+ 11
+574.0
+ 21
+193.94999999999976
+ 31
+0.0
+  0
+TEXT
+  5
+41A
+330
+17
+100
+AcDbEntity
+  8
+表格文字
+100
+AcDbText
+ 10
+425.0
+ 20
+189.42499999999976
+ 30
+0.0
+ 40
+2.79296875
+  1
+公法线极限偏差
+  7
+ZH
+ 11
+425.0
+ 21
+189.42499999999976
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+41B
+330
+17
+100
+AcDbEntity
+  8
+表格文字
+100
+AcDbText
+ 10
+499.0
+ 20
+189.42499999999976
+ 30
+0.0
+ 40
+2.79296875
+  1
+Ebs、Ebi
+  7
+ZH
+ 72
+1
+ 11
+499.0
+ 21
+189.42499999999976
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+41C
+330
+17
+100
+AcDbEntity
+  8
+表格文字
+100
+AcDbText
+ 10
+544.9055303030302
+ 20
+191.22499999999977
+ 30
+0.0
+ 40
+2.5
+  1
+-0.110
+  7
+ISO_DIM
+ 72
+1
+ 11
+544.9055303030302
+ 21
+191.22499999999977
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+41D
+330
+17
+100
+AcDbEntity
+  8
+表格文字
+100
+AcDbText
+ 10
+545.165
+ 20
+187.62499999999974
+ 30
+0.0
+ 40
+2.5
+  1
+-0.160
+  7
+ISO_DIM
+ 72
+1
+ 11
+545.165
+ 21
+187.62499999999974
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+41E
+330
+17
+100
+AcDbEntity
+  8
+技术说明
+100
+AcDbText
+ 10
+422.0
+ 20
+172.0
+ 30
+0.0
+ 40
+3.70068359375
+  1
+检验要求
+  7
+ZH
+ 11
+422.0
+ 21
+172.0
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+41F
+330
+17
+100
+AcDbEntity
+  8
+技术说明
+100
+AcDbText
+ 10
+422.0
+ 20
+159.0
+ 30
+0.0
+ 40
+3.2119140624999996
+  1
+1. 按 GB/T 10095.1、10095.2（2008）6 级检验。
+  7
+ZH
+ 11
+422.0
+ 21
+159.0
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+420
+330
+17
+100
+AcDbEntity
+  8
+技术说明
+100
+AcDbText
+ 10
+422.0
+ 20
+148.0
+ 30
+0.0
+ 40
+3.2119140624999996
+  1
+2. 以孔轴线 A 为回转基准，精加工后检验。
+  7
+ZH
+ 11
+422.0
+ 21
+148.0
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+421
+330
+17
+100
+AcDbEntity
+  8
+技术说明
+100
+AcDbText
+ 10
+422.0
+ 20
+137.0
+ 30
+0.0
+ 40
+3.2119140624999996
+  1
+3. 跨 9 齿量公法线，按表列极限偏差验收。
+  7
+ZH
+ 11
+422.0
+ 21
+137.0
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+422
+330
+17
+100
+AcDbEntity
+  8
+技术说明
+100
+AcDbText
+ 10
+422.0
+ 20
+126.0
+ 30
+0.0
+ 40
+3.2119140624999996
+  1
+4. 与 T401-03 配对，法向侧隙不小于 0.15。
+  7
+ZH
+ 11
+422.0
+ 21
+126.0
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+423
+330
+17
+100
+AcDbEntity
+  8
+技术说明
+100
+AcDbText
+ 10
+422.0
+ 20
+115.0
+ 30
+0.0
+ 40
+3.2119140624999996
+  1
+5. 轻载试转，检查整周啮合及齿面接触斑点。
+  7
+ZH
+ 11
+422.0
+ 21
+115.0
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+424
+330
+17
+100
+AcDbEntity
+  8
+技术说明
+100
+AcDbText
+ 10
+422.0
+ 20
+104.0
+ 30
+0.0
+ 40
+3.2119140624999996
+  1
+6. 轮齿应无裂纹、崩刃、烧伤和明显磕碰。
+  7
+ZH
+ 11
+422.0
+ 21
+104.0
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+425
+330
+17
+100
+AcDbEntity
+  8
+技术说明
+100
+AcDbText
+ 10
+42.0
+ 20
+111.0
+ 30
+0.0
+ 40
+3.70068359375
+  1
+技术要求
+  7
+ZH
+ 11
+42.0
+ 21
+111.0
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+426
+330
+17
+100
+AcDbEntity
+  8
+技术说明
+100
+AcDbText
+ 10
+42.0
+ 20
+98.0
+ 30
+0.0
+ 40
+3.2119140624999996
+  1
+1. 20CrMnTi，齿面渗碳淬火，齿面硬度 58～62 HRC。
+  7
+ZH
+ 11
+42.0
+ 21
+98.0
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+427
+330
+17
+100
+AcDbEntity
+  8
+技术说明
+100
+AcDbText
+ 10
+42.0
+ 20
+87.0
+ 30
+0.0
+ 40
+3.2119140624999996
+  1
+2. 齿面 Ra 0.8，右端面 Ra 1.6。两侧环槽根部圆角均为 R3。
+  7
+ZH
+ 11
+42.0
+ 21
+87.0
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+428
+330
+17
+100
+AcDbEntity
+  8
+技术说明
+100
+AcDbText
+ 10
+42.0
+ 20
+76.0
+ 30
+0.0
+ 40
+3.2119140624999996
+  1
+3. 键槽两侧 Ra 1.6，槽底 Ra 3.2。
+  7
+ZH
+ 11
+42.0
+ 21
+76.0
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+429
+330
+17
+100
+AcDbEntity
+  8
+技术说明
+100
+AcDbText
+ 10
+42.0
+ 20
+65.0
+ 30
+0.0
+ 40
+3.2119140624999996
+  1
+4. 以精加工内孔和端面定位，热处理后复查孔径及端面跳动。
+  7
+ZH
+ 11
+42.0
+ 21
+65.0
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+42A
+330
+17
+100
+AcDbEntity
+  8
+技术说明
+100
+AcDbText
+ 10
+42.0
+ 20
+54.0
+ 30
+0.0
+ 40
+3.2119140624999996
+  1
+5. 未注线性尺寸公差按 GB/T 1804-m。去毛刺，锐边倒钝。
+  7
+ZH
+ 11
+42.0
+ 21
+54.0
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+42B
+330
+17
+100
+AcDbEntity
+  8
+技术说明
+100
+AcDbText
+ 10
+42.0
+ 20
+43.0
+ 30
+0.0
+ 40
+3.2119140624999996
+  1
+6. 腹板一孔的中心位于键槽对称面内，四孔均布。清洗后涂防锈油。
+  7
+ZH
+ 11
+42.0
+ 21
+43.0
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+42C
+330
+17
+100
+AcDbEntity
+  8
+技术说明
+100
+AcDbText
+ 10
+229.0
+ 20
+105.0
+ 30
+0.0
+ 40
+3.630859375
+  1
+公差明细     单位 mm
+  7
+ZH
+ 11
+229.0
+ 21
+105.0
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+LINE
+  5
+42D
+330
+17
+100
+AcDbEntity
+  8
+表格粗线
+100
+AcDbLine
+ 10
+228.0
+ 20
+29.0
+ 30
+0.0
+ 11
+395.0
+ 21
+29.0
+ 31
+0.0
+  0
+LINE
+  5
+42E
+330
+17
+100
+AcDbEntity
+  8
+表格粗线
+100
+AcDbLine
+ 10
+395.0
+ 20
+29.0
+ 30
+0.0
+ 11
+395.0
+ 21
+99.0
+ 31
+0.0
+  0
+LINE
+  5
+42F
+330
+17
+100
+AcDbEntity
+  8
+表格粗线
+100
+AcDbLine
+ 10
+395.0
+ 20
+99.0
+ 30
+0.0
+ 11
+228.0
+ 21
+99.0
+ 31
+0.0
+  0
+LINE
+  5
+430
+330
+17
+100
+AcDbEntity
+  8
+表格粗线
+100
+AcDbLine
+ 10
+228.0
+ 20
+99.0
+ 30
+0.0
+ 11
+228.0
+ 21
+29.0
+ 31
+0.0
+  0
+LINE
+  5
+431
+330
+17
+100
+AcDbEntity
+  8
+表格细线
+100
+AcDbLine
+ 10
+228.0
+ 20
+85.0
+ 30
+0.0
+ 11
+395.0
+ 21
+85.0
+ 31
+0.0
+  0
+LINE
+  5
+432
+330
+17
+100
+AcDbEntity
+  8
+表格细线
+100
+AcDbLine
+ 10
+228.0
+ 20
+71.0
+ 30
+0.0
+ 11
+395.0
+ 21
+71.0
+ 31
+0.0
+  0
+LINE
+  5
+433
+330
+17
+100
+AcDbEntity
+  8
+表格细线
+100
+AcDbLine
+ 10
+228.0
+ 20
+57.0
+ 30
+0.0
+ 11
+395.0
+ 21
+57.0
+ 31
+0.0
+  0
+LINE
+  5
+434
+330
+17
+100
+AcDbEntity
+  8
+表格细线
+100
+AcDbLine
+ 10
+228.0
+ 20
+43.0
+ 30
+0.0
+ 11
+395.0
+ 21
+43.0
+ 31
+0.0
+  0
+LINE
+  5
+435
+330
+17
+100
+AcDbEntity
+  8
+表格细线
+100
+AcDbLine
+ 10
+299.0
+ 20
+29.0
+ 30
+0.0
+ 11
+299.0
+ 21
+99.0
+ 31
+0.0
+  0
+LINE
+  5
+436
+330
+17
+100
+AcDbEntity
+  8
+表格细线
+100
+AcDbLine
+ 10
+347.0
+ 20
+29.0
+ 30
+0.0
+ 11
+347.0
+ 21
+99.0
+ 31
+0.0
+  0
+TEXT
+  5
+437
+330
+17
+100
+AcDbEntity
+  8
+表格文字
+100
+AcDbText
+ 10
+263.0
+ 20
+92.0
+ 30
+0.0
+ 40
+3.0722656250000004
+  1
+尺寸
+  7
+ZH
+ 72
+1
+ 11
+263.0
+ 21
+92.0
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+438
+330
+17
+100
+AcDbEntity
+  8
+表格文字
+100
+AcDbText
+ 10
+323.0
+ 20
+92.0
+ 30
+0.0
+ 40
+3.0722656250000004
+  1
+上偏差
+  7
+ZH
+ 72
+1
+ 11
+323.0
+ 21
+92.0
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+439
+330
+17
+100
+AcDbEntity
+  8
+表格文字
+100
+AcDbText
+ 10
+371.0
+ 20
+92.0
+ 30
+0.0
+ 40
+3.0722656250000004
+  1
+下偏差
+  7
+ZH
+ 72
+1
+ 11
+371.0
+ 21
+92.0
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+43A
+330
+17
+100
+AcDbEntity
+  8
+表格文字
+100
+AcDbText
+ 10
+262.531
+ 20
+78.0
+ 30
+0.0
+ 40
+3.5
+  1
+⌀70 H7
+  7
+ISO_DIM
+ 72
+1
+ 11
+262.531
+ 21
+78.0
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+43B
+330
+17
+100
+AcDbEntity
+  8
+表格文字
+100
+AcDbText
+ 10
+322.531
+ 20
+78.0
+ 30
+0.0
+ 40
+3.5
+  1
++0.030
+  7
+ISO_DIM
+ 72
+1
+ 11
+322.531
+ 21
+78.0
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+43C
+330
+17
+100
+AcDbEntity
+  8
+表格文字
+100
+AcDbText
+ 10
+370.531
+ 20
+78.0
+ 30
+0.0
+ 40
+3.5
+  1
+0
+  7
+ISO_DIM
+ 72
+1
+ 11
+370.531
+ 21
+78.0
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+43D
+330
+17
+100
+AcDbEntity
+  8
+表格文字
+100
+AcDbText
+ 10
+262.531
+ 20
+64.0
+ 30
+0.0
+ 40
+3.5
+  1
+20 JS9
+  7
+ISO_DIM
+ 72
+1
+ 11
+262.531
+ 21
+64.0
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+43E
+330
+17
+100
+AcDbEntity
+  8
+表格文字
+100
+AcDbText
+ 10
+322.531
+ 20
+64.0
+ 30
+0.0
+ 40
+3.5
+  1
++0.026
+  7
+ISO_DIM
+ 72
+1
+ 11
+322.531
+ 21
+64.0
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+43F
+330
+17
+100
+AcDbEntity
+  8
+表格文字
+100
+AcDbText
+ 10
+370.531
+ 20
+64.0
+ 30
+0.0
+ 40
+3.5
+  1
+-0.026
+  7
+ISO_DIM
+ 72
+1
+ 11
+370.531
+ 21
+64.0
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+440
+330
+17
+100
+AcDbEntity
+  8
+表格文字
+100
+AcDbText
+ 10
+262.531
+ 20
+50.0
+ 30
+0.0
+ 40
+3.5
+  1
+⌀186.895 h9
+  7
+ISO_DIM
+ 72
+1
+ 11
+262.531
+ 21
+50.0
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+441
+330
+17
+100
+AcDbEntity
+  8
+表格文字
+100
+AcDbText
+ 10
+322.531
+ 20
+50.0
+ 30
+0.0
+ 40
+3.5
+  1
+0
+  7
+ISO_DIM
+ 72
+1
+ 11
+322.531
+ 21
+50.0
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+442
+330
+17
+100
+AcDbEntity
+  8
+表格文字
+100
+AcDbText
+ 10
+370.531
+ 20
+50.0
+ 30
+0.0
+ 40
+3.5
+  1
+-0.115
+  7
+ISO_DIM
+ 72
+1
+ 11
+370.531
+ 21
+50.0
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+443
+330
+17
+100
+AcDbEntity
+  8
+表格文字
+100
+AcDbText
+ 10
+263.0
+ 20
+36.0
+ 30
+0.0
+ 40
+3.0722656250000004
+  1
+键槽量高 74.9
+  7
+ZH
+ 72
+1
+ 11
+263.0
+ 21
+36.0
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+444
+330
+17
+100
+AcDbEntity
+  8
+表格文字
+100
+AcDbText
+ 10
+322.531
+ 20
+36.0
+ 30
+0.0
+ 40
+3.5
+  1
++0.20
+  7
+ISO_DIM
+ 72
+1
+ 11
+322.531
+ 21
+36.0
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+445
+330
+17
+100
+AcDbEntity
+  8
+表格文字
+100
+AcDbText
+ 10
+370.531
+ 20
+36.0
+ 30
+0.0
+ 40
+3.5
+  1
+0
+  7
+ISO_DIM
+ 72
+1
+ 11
+370.531
+ 21
+36.0
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+ENDSEC
+  0
+SECTION
+  2
+OBJECTS
+  0
+DICTIONARY
+  5
+A
+330
+0
+100
+AcDbDictionary
+281
+1
+  3
+ACAD_COLOR
+350
+B
+  3
+ACAD_GROUP
+350
+C
+  3
+ACAD_LAYOUT
+350
+D
+  3
+ACAD_MATERIAL
+350
+E
+  3
+ACAD_MLEADERSTYLE
+350
+F
+  3
+ACAD_MLINESTYLE
+350
+10
+  3
+ACAD_PLOTSETTINGS
+350
+11
+  3
+ACAD_PLOTSTYLENAME
+350
+12
+  3
+ACAD_SCALELIST
+350
+14
+  3
+ACAD_TABLESTYLE
+350
+15
+  3
+ACAD_VISUALSTYLE
+350
+16
+  3
+EZDXF_META
+350
+2D
+  0
+DICTIONARY
+  5
+B
+330
+A
+100
+AcDbDictionary
+281
+1
+  0
+DICTIONARY
+  5
+C
+330
+A
+100
+AcDbDictionary
+281
+1
+  0
+DICTIONARY
+  5
+D
+330
+A
+100
+AcDbDictionary
+281
+1
+  3
+Model
+350
+1A
+  3
+Layout1
+350
+1E
+  0
+DICTIONARY
+  5
+E
+330
+A
+100
+AcDbDictionary
+281
+1
+  3
+ByBlock
+350
+1F
+  3
+ByLayer
+350
+20
+  3
+Global
+350
+21
+  0
+DICTIONARY
+  5
+F
+330
+A
+100
+AcDbDictionary
+281
+1
+  3
+Standard
+350
+2C
+  0
+DICTIONARY
+  5
+10
+330
+A
+100
+AcDbDictionary
+281
+1
+  3
+Standard
+350
+22
+  0
+DICTIONARY
+  5
+11
+330
+A
+100
+AcDbDictionary
+281
+1
+  0
+ACDBDICTIONARYWDFLT
+  5
+12
+330
+A
+100
+AcDbDictionary
+281
+1
+  3
+Normal
+350
+13
+100
+AcDbDictionaryWithDefault
+340
+13
+  0
+ACDBPLACEHOLDER
+  5
+13
+330
+12
+  0
+DICTIONARY
+  5
+14
+330
+A
+100
+AcDbDictionary
+281
+1
+  0
+DICTIONARY
+  5
+15
+330
+A
+100
+AcDbDictionary
+281
+1
+  0
+DICTIONARY
+  5
+16
+330
+A
+100
+AcDbDictionary
+281
+1
+  3
+2dWireframe
+350
+5A
+  3
+Basic
+350
+5B
+  3
+Brighten
+350
+5C
+  3
+ColorChange
+350
+5D
+  3
+Conceptual
+350
+5E
+  3
+Dim
+350
+5F
+  3
+EdgeColorOff
+350
+60
+  3
+Facepattern
+350
+61
+  3
+Flat
+350
+62
+  3
+FlatWithEdges
+350
+63
+  3
+Gouraud
+350
+64
+  3
+GouraudWithEdges
+350
+65
+  3
+Hidden
+350
+66
+  3
+JitterOff
+350
+67
+  3
+Linepattern
+350
+68
+  3
+Modeling
+350
+69
+  3
+OverhangOff
+350
+6A
+  3
+Realistic
+350
+6B
+  3
+Shaded
+350
+6C
+  3
+Shaded with edges
+350
+6D
+  3
+Shades of Gray
+350
+6E
+  3
+Sketchy
+350
+6F
+  3
+Thicken
+350
+70
+  3
+Wireframe
+350
+71
+  3
+X-Ray
+350
+72
+  0
+LAYOUT
+  5
+1A
+330
+D
+100
+AcDbPlotSettings
+  1
+
+  4
+A3
+  6
+
+ 40
+7.5
+ 41
+20.0
+ 42
+7.5
+ 43
+20.0
+ 44
+420.0
+ 45
+297.0
+ 46
+0.0
+ 47
+0.0
+ 48
+0.0
+ 49
+0.0
+140
+0.0
+141
+0.0
+142
+1.0
+143
+1.0
+ 70
+1024
+ 72
+1
+ 73
+0
+ 74
+5
+  7
+
+ 75
+16
+ 76
+0
+ 77
+2
+ 78
+300
+147
+1.0
+148
+0.0
+149
+0.0
+100
+AcDbLayout
+  1
+Model
+ 70
+1
+ 71
+0
+ 10
+0.0
+ 20
+0.0
+ 11
+420.0
+ 21
+297.0
+ 12
+0.0
+ 22
+0.0
+ 32
+0.0
+ 14
+1e+20
+ 24
+1e+20
+ 34
+1e+20
+ 15
+-1e+20
+ 25
+-1e+20
+ 35
+-1e+20
+146
+0.0
+ 13
+0.0
+ 23
+0.0
+ 33
+0.0
+ 16
+1.0
+ 26
+0.0
+ 36
+0.0
+ 17
+0.0
+ 27
+1.0
+ 37
+0.0
+ 76
+1
+330
+17
+  0
+LAYOUT
+  5
+1E
+330
+D
+100
+AcDbPlotSettings
+  1
+
+  4
+A3
+  6
+
+ 40
+7.5
+ 41
+20.0
+ 42
+7.5
+ 43
+20.0
+ 44
+420.0
+ 45
+297.0
+ 46
+0.0
+ 47
+0.0
+ 48
+0.0
+ 49
+0.0
+140
+0.0
+141
+0.0
+142
+1.0
+143
+1.0
+ 70
+0
+ 72
+1
+ 73
+0
+ 74
+5
+  7
+
+ 75
+16
+ 76
+0
+ 77
+2
+ 78
+300
+147
+1.0
+148
+0.0
+149
+0.0
+100
+AcDbLayout
+  1
+Layout1
+ 70
+1
+ 71
+1
+ 10
+0.0
+ 20
+0.0
+ 11
+420.0
+ 21
+297.0
+ 12
+0.0
+ 22
+0.0
+ 32
+0.0
+ 14
+1e+20
+ 24
+1e+20
+ 34
+1e+20
+ 15
+-1e+20
+ 25
+-1e+20
+ 35
+-1e+20
+146
+0.0
+ 13
+0.0
+ 23
+0.0
+ 33
+0.0
+ 16
+1.0
+ 26
+0.0
+ 36
+0.0
+ 17
+0.0
+ 27
+1.0
+ 37
+0.0
+ 76
+1
+330
+1B
+  0
+MATERIAL
+  5
+1F
+102
+{ACAD_REACTORS
+330
+E
+102
+}
+330
+E
+100
+AcDbMaterial
+  1
+ByBlock
+  2
+
+ 70
+0
+ 40
+1.0
+ 71
+1
+ 41
+1.0
+ 91
+-1023410177
+ 42
+1.0
+ 72
+1
+  3
+
+ 73
+1
+ 74
+1
+ 75
+1
+ 44
+0.5
+ 73
+0
+ 45
+1.0
+ 46
+1.0
+ 77
+1
+  4
+
+ 78
+1
+ 79
+1
+170
+1
+ 48
+1.0
+171
+1
+  6
+
+172
+1
+173
+1
+174
+1
+140
+1.0
+141
+1.0
+175
+1
+  7
+
+176
+1
+177
+1
+178
+1
+143
+1.0
+179
+1
+  8
+
+270
+1
+271
+1
+272
+1
+145
+1.0
+146
+1.0
+273
+1
+  9
+
+274
+1
+275
+1
+276
+1
+ 42
+1.0
+ 72
+1
+  3
+
+ 73
+1
+ 74
+1
+ 75
+1
+ 94
+63
+  0
+MATERIAL
+  5
+20
+102
+{ACAD_REACTORS
+330
+E
+102
+}
+330
+E
+100
+AcDbMaterial
+  1
+ByLayer
+  2
+
+ 70
+0
+ 40
+1.0
+ 71
+1
+ 41
+1.0
+ 91
+-1023410177
+ 42
+1.0
+ 72
+1
+  3
+
+ 73
+1
+ 74
+1
+ 75
+1
+ 44
+0.5
+ 73
+0
+ 45
+1.0
+ 46
+1.0
+ 77
+1
+  4
+
+ 78
+1
+ 79
+1
+170
+1
+ 48
+1.0
+171
+1
+  6
+
+172
+1
+173
+1
+174
+1
+140
+1.0
+141
+1.0
+175
+1
+  7
+
+176
+1
+177
+1
+178
+1
+143
+1.0
+179
+1
+  8
+
+270
+1
+271
+1
+272
+1
+145
+1.0
+146
+1.0
+273
+1
+  9
+
+274
+1
+275
+1
+276
+1
+ 42
+1.0
+ 72
+1
+  3
+
+ 73
+1
+ 74
+1
+ 75
+1
+ 94
+63
+  0
+MATERIAL
+  5
+21
+102
+{ACAD_REACTORS
+330
+E
+102
+}
+330
+E
+100
+AcDbMaterial
+  1
+Global
+  2
+
+ 70
+0
+ 40
+1.0
+ 71
+1
+ 41
+1.0
+ 91
+-1023410177
+ 42
+1.0
+ 72
+1
+  3
+
+ 73
+1
+ 74
+1
+ 75
+1
+ 44
+0.5
+ 73
+0
+ 45
+1.0
+ 46
+1.0
+ 77
+1
+  4
+
+ 78
+1
+ 79
+1
+170
+1
+ 48
+1.0
+171
+1
+  6
+
+172
+1
+173
+1
+174
+1
+140
+1.0
+141
+1.0
+175
+1
+  7
+
+176
+1
+177
+1
+178
+1
+143
+1.0
+179
+1
+  8
+
+270
+1
+271
+1
+272
+1
+145
+1.0
+146
+1.0
+273
+1
+  9
+
+274
+1
+275
+1
+276
+1
+ 42
+1.0
+ 72
+1
+  3
+
+ 73
+1
+ 74
+1
+ 75
+1
+ 94
+63
+  0
+MLINESTYLE
+  5
+22
+102
+{ACAD_REACTORS
+330
+10
+102
+}
+330
+10
+100
+AcDbMlineStyle
+  2
+Standard
+ 70
+0
+  3
+
+ 62
+256
+ 51
+90.0
+ 52
+90.0
+ 71
+2
+ 49
+0.5
+ 62
+256
+  6
+BYLAYER
+ 49
+-0.5
+ 62
+256
+  6
+BYLAYER
+  0
+MLEADERSTYLE
+  5
+2C
+102
+{ACAD_REACTORS
+330
+F
+102
+}
+330
+F
+100
+AcDbMLeaderStyle
+179
+2
+170
+2
+171
+1
+172
+0
+ 90
+2
+ 40
+0.0
+ 41
+0.0
+173
+1
+ 91
+-1056964608
+ 92
+-2
+290
+1
+ 42
+2.0
+291
+1
+ 43
+8.0
+  3
+Standard
+ 44
+4.0
+300
+
+342
+29
+174
+1
+175
+1
+176
+0
+178
+1
+ 93
+-1056964608
+ 45
+4.0
+292
+0
+297
+0
+ 46
+4.0
+ 94
+-1056964608
+ 47
+1.0
+ 49
+1.0
+140
+1.0
+294
+1
+141
+0.0
+177
+0
+142
+1.0
+295
+0
+296
+0
+143
+3.75
+271
+0
+272
+9
+273
+9
+  0
+DICTIONARY
+  5
+2D
+330
+A
+100
+AcDbDictionary
+280
+1
+281
+1
+  3
+CREATED_BY_EZDXF
+350
+2E
+  3
+WRITTEN_BY_EZDXF
+350
+252
+  0
+DICTIONARYVAR
+  5
+2E
+330
+2D
+100
+DictionaryVariables
+280
+0
+  1
+1.4.5 @ 2026-12-26T05:18:10.428700+00:00
+  0
+VISUALSTYLE
+  5
+5A
+102
+{ACAD_REACTORS
+330
+16
+102
+}
+330
+16
+100
+AcDbVisualStyle
+  2
+2dWireframe
+ 70
+4
+ 90
+0
+ 40
+0.6
+ 62
+7
+290
+0
+291
+0
+  0
+VISUALSTYLE
+  5
+5B
+102
+{ACAD_REACTORS
+330
+16
+102
+}
+330
+16
+100
+AcDbVisualStyle
+  2
+Basic
+ 70
+7
+ 90
+1
+ 40
+0.6
+ 62
+7
+290
+0
+291
+1
+  0
+VISUALSTYLE
+  5
+5C
+102
+{ACAD_REACTORS
+330
+16
+102
+}
+330
+16
+100
+AcDbVisualStyle
+  2
+Brighten
+ 70
+12
+ 90
+2
+ 40
+0.6
+ 62
+7
+290
+0
+291
+1
+  0
+VISUALSTYLE
+  5
+5D
+102
+{ACAD_REACTORS
+330
+16
+102
+}
+330
+16
+100
+AcDbVisualStyle
+  2
+ColorChange
+ 70
+16
+ 90
+2
+ 40
+0.6
+ 62
+8
+290
+0
+291
+1
+  0
+VISUALSTYLE
+  5
+5E
+102
+{ACAD_REACTORS
+330
+16
+102
+}
+330
+16
+100
+AcDbVisualStyle
+  2
+Conceptual
+ 70
+9
+ 90
+3
+ 40
+0.6
+ 62
+7
+290
+0
+291
+0
+  0
+VISUALSTYLE
+  5
+5F
+102
+{ACAD_REACTORS
+330
+16
+102
+}
+330
+16
+100
+AcDbVisualStyle
+  2
+Dim
+ 70
+11
+ 90
+2
+ 40
+0.6
+ 62
+7
+290
+0
+291
+1
+  0
+VISUALSTYLE
+  5
+60
+102
+{ACAD_REACTORS
+330
+16
+102
+}
+330
+16
+100
+AcDbVisualStyle
+  2
+EdgeColorOff
+ 70
+22
+ 90
+2
+ 40
+0.6
+ 62
+7
+290
+0
+291
+1
+  0
+VISUALSTYLE
+  5
+61
+102
+{ACAD_REACTORS
+330
+16
+102
+}
+330
+16
+100
+AcDbVisualStyle
+  2
+Facepattern
+ 70
+15
+ 90
+2
+ 40
+0.6
+ 62
+7
+290
+0
+291
+1
+  0
+VISUALSTYLE
+  5
+62
+102
+{ACAD_REACTORS
+330
+16
+102
+}
+330
+16
+100
+AcDbVisualStyle
+  2
+Flat
+ 70
+0
+ 90
+2
+ 40
+0.6
+ 62
+7
+290
+0
+291
+1
+  0
+VISUALSTYLE
+  5
+63
+102
+{ACAD_REACTORS
+330
+16
+102
+}
+330
+16
+100
+AcDbVisualStyle
+  2
+FlatWithEdges
+ 70
+1
+ 90
+2
+ 40
+0.6
+ 62
+7
+290
+0
+291
+1
+  0
+VISUALSTYLE
+  5
+64
+102
+{ACAD_REACTORS
+330
+16
+102
+}
+330
+16
+100
+AcDbVisualStyle
+  2
+Gouraud
+ 70
+2
+ 90
+2
+ 40
+0.6
+ 62
+7
+290
+0
+291
+1
+  0
+VISUALSTYLE
+  5
+65
+102
+{ACAD_REACTORS
+330
+16
+102
+}
+330
+16
+100
+AcDbVisualStyle
+  2
+GouraudWithEdges
+ 70
+3
+ 90
+2
+ 40
+0.6
+ 62
+7
+290
+0
+291
+1
+  0
+VISUALSTYLE
+  5
+66
+102
+{ACAD_REACTORS
+330
+16
+102
+}
+330
+16
+100
+AcDbVisualStyle
+  2
+Hidden
+ 70
+6
+ 90
+1
+ 40
+0.6
+ 62
+7
+290
+0
+291
+0
+  0
+VISUALSTYLE
+  5
+67
+102
+{ACAD_REACTORS
+330
+16
+102
+}
+330
+16
+100
+AcDbVisualStyle
+  2
+JitterOff
+ 70
+20
+ 90
+2
+ 40
+0.6
+ 62
+7
+290
+0
+291
+1
+  0
+VISUALSTYLE
+  5
+68
+102
+{ACAD_REACTORS
+330
+16
+102
+}
+330
+16
+100
+AcDbVisualStyle
+  2
+Linepattern
+ 70
+14
+ 90
+2
+ 40
+0.6
+ 62
+7
+290
+0
+291
+1
+  0
+VISUALSTYLE
+  5
+69
+102
+{ACAD_REACTORS
+330
+16
+102
+}
+330
+16
+100
+AcDbVisualStyle
+  2
+Modeling
+ 70
+10
+ 90
+2
+ 40
+0.6
+ 62
+7
+290
+0
+291
+0
+  0
+VISUALSTYLE
+  5
+6A
+102
+{ACAD_REACTORS
+330
+16
+102
+}
+330
+16
+100
+AcDbVisualStyle
+  2
+OverhangOff
+ 70
+21
+ 90
+2
+ 40
+0.6
+ 62
+7
+290
+0
+291
+1
+  0
+VISUALSTYLE
+  5
+6B
+102
+{ACAD_REACTORS
+330
+16
+102
+}
+330
+16
+100
+AcDbVisualStyle
+  2
+Realistic
+ 70
+8
+ 90
+2
+ 40
+0.6
+ 62
+7
+290
+0
+291
+0
+  0
+VISUALSTYLE
+  5
+6C
+102
+{ACAD_REACTORS
+330
+16
+102
+}
+330
+16
+100
+AcDbVisualStyle
+  2
+Shaded
+ 70
+27
+ 90
+2
+ 40
+0.6
+ 62
+7
+290
+0
+291
+0
+  0
+VISUALSTYLE
+  5
+6D
+102
+{ACAD_REACTORS
+330
+16
+102
+}
+330
+16
+100
+AcDbVisualStyle
+  2
+Shaded with edges
+ 70
+26
+ 90
+2
+ 40
+0.6
+ 62
+7
+290
+0
+291
+0
+  0
+VISUALSTYLE
+  5
+6E
+102
+{ACAD_REACTORS
+330
+16
+102
+}
+330
+16
+100
+AcDbVisualStyle
+  2
+Shades of Gray
+ 70
+23
+ 90
+2
+ 40
+0.6
+ 62
+7
+290
+0
+291
+0
+  0
+VISUALSTYLE
+  5
+6F
+102
+{ACAD_REACTORS
+330
+16
+102
+}
+330
+16
+100
+AcDbVisualStyle
+  2
+Sketchy
+ 70
+24
+ 90
+1
+ 40
+0.6
+ 62
+7
+290
+0
+291
+0
+  0
+VISUALSTYLE
+  5
+70
+102
+{ACAD_REACTORS
+330
+16
+102
+}
+330
+16
+100
+AcDbVisualStyle
+  2
+Thicken
+ 70
+13
+ 90
+2
+ 40
+0.6
+ 62
+7
+290
+0
+291
+1
+  0
+VISUALSTYLE
+  5
+71
+102
+{ACAD_REACTORS
+330
+16
+102
+}
+330
+16
+100
+AcDbVisualStyle
+  2
+Wireframe
+ 70
+5
+ 90
+0
+ 40
+0.6
+ 62
+7
+290
+0
+291
+0
+  0
+VISUALSTYLE
+  5
+72
+102
+{ACAD_REACTORS
+330
+16
+102
+}
+330
+16
+100
+AcDbVisualStyle
+  2
+X-Ray
+ 70
+25
+ 90
+2
+ 40
+0.5
+ 62
+7
+290
+0
+291
+0
+  0
+DICTIONARYVAR
+  5
+252
+330
+2D
+100
+DictionaryVariables
+280
+0
+  1
+1.4.5 @ 2026-12-27T14:01:44.913558+00:00
+  0
+ENDSEC
+  0
+EOF

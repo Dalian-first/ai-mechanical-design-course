@@ -1,0 +1,46 @@
+{
+ "id": "T301",
+ "assemblies": [
+  {
+   "file": "T301_带式运输机传动总成.SLDASM",
+   "components": 231,
+   "mass_kg": 366.32247867181536,
+   "initial_interference": 0,
+   "references_inside": true
+  },
+  {
+   "file": "T301_展开式二级斜齿减速器.SLDASM",
+   "components": 200,
+   "mass_kg": 118.5425441297631,
+   "initial_interference": 0,
+   "references_inside": true
+  }
+ ],
+ "drawings": [
+  {
+   "file": "T301_展开式二级斜齿减速器.SLDDRW",
+   "views": 3,
+   "dimensions": 6,
+   "model": "T301_展开式二级斜齿减速器.SLDASM"
+  },
+  {
+   "file": "T301_98_下箱座.SLDDRW",
+   "views": 3,
+   "dimensions": 7,
+   "model": "T301_98_下箱座.SLDPRT"
+  },
+  {
+   "file": "T301_02_中间齿轮轴23.SLDDRW",
+   "views": 2,
+   "dimensions": 2,
+   "model": "T301_02_中间齿轮轴23.SLDPRT"
+  },
+  {
+   "file": "T301_05_低速大齿轮68.SLDDRW",
+   "views": 2,
+   "dimensions": 4,
+   "model": "T301_05_低速大齿轮68.SLDPRT"
+  }
+ ],
+ "version": "32.5.0"
+}
